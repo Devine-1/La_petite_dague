@@ -167,7 +167,7 @@ const BUTIN_DATA = {
       "jet": 24,
       "rarete": "Ordinaire",
       "nom": "Recette de Fiole de sombrefumée",
-      "description": "Lors d'un acte de pause, vous pouvez cozher un Stress pour fabriquer une Fiole de sombrefumée,"
+      "description": "Lors d'un acte de pause, vous pouvez cocher un Stress pour fabriquer une Fiole de sombrefumée,"
     },
     {
       "source": "Livre de règle (2026)",
@@ -223,14 +223,14 @@ const BUTIN_DATA = {
       "jet": 32,
       "rarete": "Inhabituel",
       "nom": "Anneau de résistance",
-      "description": "Une fois par long repos, vous pouvez activer cet ar neau après une attaque réussie contre vous pour éduire les dégâts de maitie."
+      "description": "Une fois par long repos, vous pouvez activer cet anneau après une attaque réussie contre vous pour réduire les dégâts de maitie."
     },
     {
       "source": "Livre de règle (2026)",
       "jet": 33,
       "rarete": "Inhabituel",
       "nom": "Plume de phénix",
-      "description": "Si vous avez au moins une Plume de phénox sur vous lorsque vous tombez inconscient, vous gagnez un bonus de -1 au jet visant à détermir er si vous obtenez une cicatrice,"
+      "description": "Si vous avez au moins une Plume de phénix sur vous lorsque vous tombez inconscient, vous gagnez un bonus de -1 au jet visant à détermir er si vous obtenez une cicatrice,"
     },
     {
       "source": "Livre de règle (2026)",
@@ -650,7 +650,7 @@ const BUTIN_DATA = {
       "jet": 33,
       "rarete": "Inhabituel",
       "nom": "Sac à dos de Gadiman",
-      "description": "Une fois par repos, vous pouvez dépenser un Espoir pour conjurer, à l'intérieur de cette besace, un objet ordinaire pouvant atteindre un pied cube."
+      "description": "Une fois par repos, vous pouvez dépenser un Espoir pour conjurer, à l'intérieur de cette besace, un objet ordinaire pouvant atteindre un mètre cube."
     },
     {
       "source": "Espoir et Peur (2027)",

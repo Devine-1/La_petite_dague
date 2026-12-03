@@ -194,6 +194,59 @@ body { font-family:var(--font-body); background:var(--bg); color:var(--text); ov
 ::-webkit-scrollbar-thumb { background:var(--border); border-radius:3px; }
 ::-webkit-scrollbar-thumb:hover { background:var(--accent); }
 
+/* DAGGERHEART : fiches de token */
+body:not(.sys-daggerheart) .dh-only { display:none !important; }
+.dh-sheet { border:1px solid var(--border); border-radius:10px; padding:0.6rem 0.7rem; margin-bottom:0.75rem; background:rgba(255,255,255,0.03); font-size:0.8rem; }
+.dh-sheet h4 { margin:0 0 0.3rem; font-size:0.9rem; color:var(--accent); }
+.dh-badges { display:flex; flex-wrap:wrap; gap:0.3rem; margin-bottom:0.4rem; }
+.dh-badge { border:1px solid var(--border); border-radius:999px; padding:0.05rem 0.5rem; font-size:0.7rem; color:var(--text-muted); }
+.dh-desc, .dh-mot { color:var(--text-muted); font-style:italic; margin-bottom:0.3rem; line-height:1.4; }
+.dh-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:0.3rem; margin:0.4rem 0; }
+.dh-stat { text-align:center; border:1px solid var(--border); border-radius:8px; padding:0.2rem 0; }
+.dh-stat b { display:block; font-size:1rem; color:var(--text); }
+.dh-stat span { font-size:0.62rem; text-transform:uppercase; color:var(--text-muted); }
+.dh-esquive { display:flex; align-items:center; gap:0.5rem; margin:0.3rem 0 0.5rem; padding:0.35rem 0.6rem; border:1px solid var(--accent); border-radius:10px; }
+.dh-esquive b { font-size:1.4rem; color:var(--text); }
+.dh-piste { display:flex; align-items:center; gap:0.5rem; margin:0.35rem 0; }
+.dh-piste-label { width:4.2rem; flex-shrink:0; text-transform:uppercase; font-size:0.68rem; letter-spacing:0.05em; color:var(--text-muted); }
+.dh-piste-boxes { display:flex; flex-wrap:wrap; gap:4px; }
+.dh-box { -webkit-appearance:none; appearance:none; width:18px; height:18px; margin:0; border:2px solid var(--c); border-radius:4px; background:transparent; cursor:pointer; }
+.dh-box:checked { background:var(--c); box-shadow:0 0 6px var(--c); }
+.dh-box.dh-b { --c:#ff5c7a; } .dh-box.dh-s { --c:#ffb347; } .dh-box.dh-a { --c:#8fb4ff; }
+.dh-atk { margin:0.4rem 0; }
+.dh-apt { margin-top:0.35rem; line-height:1.4; }
+.dh-apt-nom { font-weight:700; color:var(--text); }
+.dh-apt-tag { color:var(--text-muted); font-size:0.7rem; }
+.dh-src { margin-top:0.4rem; font-size:0.65rem; color:var(--text-muted); }
+.dh-btn { background:var(--bg-lighter); border:1px solid var(--border); color:var(--text); border-radius:6px; padding:0.3rem 0.6rem; font-size:0.75rem; cursor:pointer; }
+.dh-btn:hover:not(:disabled) { border-color:var(--accent); }
+.dh-btn:disabled { opacity:0.4; cursor:not-allowed; }
+.dh-src-row { display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.4rem 0; }
+.dh-current { font-size:0.8rem; color:var(--accent); }
+.dh-note { font-size:0.7rem; color:var(--text-muted); font-style:italic; margin-top:0.2rem; }
+.dh-mini { display:block; font-size:0.68rem; color:var(--text-muted); }
+#dhMonstreSelect { width:100%; margin-top:0.3rem; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; }
+#dhMonstreSearch { width:100%; }
+/* SESSION EN LIGNE */
+.token.token-cache { opacity:0.45; outline:2px dashed #ff5c7a; outline-offset:2px; }
+body.mode-joueur .toolbar, body.mode-joueur #sidebar, body.mode-joueur #sidebarToggle,
+body.mode-joueur .grid-settings, body.mode-joueur #uploadOverlay, body.mode-joueur #markerDetail,
+body.mode-joueur #tokenDetail { display:none !important; }
+.sess-panel { position:fixed; left:12px; bottom:12px; z-index:60; width:230px; padding:0.6rem 0.7rem; border-radius:12px; border:1px solid var(--border); background:rgba(10,12,24,0.88); color:var(--text); font-size:0.8rem; display:flex; flex-direction:column; gap:0.45rem; }
+.sess-panel input[type=text] { width:100%; box-sizing:border-box; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.3rem 0.5rem; }
+.sess-panel button { flex:1; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.3rem; cursor:pointer; font-size:0.75rem; }
+.sess-panel button:hover { border-color:var(--accent); }
+.sess-btns { display:flex; gap:0.35rem; }
+.sess-titre { color:var(--accent); font-weight:700; letter-spacing:0.05em; }
+.sess-statut { color:var(--text-muted); font-size:0.72rem; }
+.sess-statut.err { color:#ff5c7a; }
+.sess-code { font-size:2rem; font-weight:800; letter-spacing:0.3em; text-align:center; color:var(--accent); margin:0.4rem 0; }
+.sess-row { display:flex; gap:0.4rem; margin-bottom:0.5rem; }
+.sess-row input { flex:1; min-width:0; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.3rem 0.5rem; }
+.sess-p { font-size:0.8rem; color:var(--text-muted); line-height:1.4; margin:0.4rem 0; display:block; }
+.sess-err { color:#ff5c7a; font-size:0.8rem; }
+.sess-joueurs { margin:0.5rem 0; }
+.sess-joueur { padding:0.2rem 0; color:var(--text-muted); } .sess-joueur.on { color:var(--text); }
 /* TOKENS */
 .token { position:absolute; transform:translate(-50%,-50%); border-radius:50%; cursor:grab; z-index:15; user-select:none; transition:transform 0.15s, box-shadow 0.15s; box-shadow:0 0 8px var(--border-color), 0 2px 8px rgba(0,0,0,0.5); background-size:cover; background-position:center; background-repeat:no-repeat; }
 .token:hover { transform:translate(-50%,-50%) scale(1.15); box-shadow:0 0 16px var(--border-color), 0 4px 16px rgba(0,0,0,0.7); z-index:20; }
@@ -414,6 +467,12 @@ body { font-family:var(--font-body); background:var(--bg); color:var(--text); ov
     <option value="horreur">HORREUR</option>
   </select>
   <div class="toolbar-sep"></div>
+  <button class="toolbar-btn" id="btnSession" title="Session en ligne : inviter des joueurs"><span class="btn-text">SESSION</span></button>
+  <select id="systemSelect" class="toolbar-btn theme-select" title="Système de jeu de cette carte (active les fonctions propres au système)">
+    <option value="generique">SYSTÈME : GÉNÉRIQUE</option>
+    <option value="daggerheart">SYSTÈME : DAGGERHEART</option>
+  </select>
+  <div class="toolbar-sep"></div>
   <button class="toolbar-btn" id="btnSaveImage" title="Extraire PNG (Ctrl+S)">💾 <span class="btn-text">EXPORT</span></button>
 </div>
 
@@ -481,6 +540,7 @@ body { font-family:var(--font-body); background:var(--bg); color:var(--text); ov
         <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.2rem;">Bordure : <span id="tokenDetailBorder" style="display:inline-block; width:14px; height:14px; border-radius:50%; vertical-align:middle; border:1px solid var(--border);"></span></div>
       </div>
     </div>
+    <div id="tokenDhSheet" class="dh-only"></div>
     <div style="display:flex; gap:0.5rem; margin-bottom:0.75rem;">
       <button class="btn-secondary" id="btnEditToken" style="flex:1; padding:0.4rem; font-size:0.8rem; border-radius:6px; border:1px solid var(--border); background:var(--bg-lighter); color:var(--text); cursor:pointer;">✏️ ÉDITER</button>
       <button class="btn-secondary" id="btnDuplicateToken" title="Ajouter un autre token identique (numéroté) sur la carte" style="flex:0 0 auto; padding:0.4rem 0.7rem; font-size:0.9rem; font-weight:700; border-radius:6px; border:1px solid var(--accent); background:rgba(0,229,255,0.12); color:var(--accent); cursor:pointer;">➕</button>
@@ -639,6 +699,25 @@ body { font-family:var(--font-body); background:var(--bg); color:var(--text); ov
         </div>
       </div>
     </div>
+    <div class="form-group">
+      <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer;"><input type="checkbox" id="tokenModalCache"> Caché aux joueurs (session en ligne)</label>
+    </div>
+    <div class="form-group dh-only" id="tokenDhGroup">
+      <label>Fiche Daggerheart</label>
+      <div class="dh-current" id="tokenDhCurrent">Aucune fiche liée</div>
+      <div class="dh-src-row">
+        <button type="button" class="dh-btn" id="dhBtnMonstre">Monstre du Compendium</button>
+        <button type="button" class="dh-btn" id="dhBtnFiche">Fiche de personnage active</button>
+        <button type="button" class="dh-btn" id="dhBtnFichier">Fichier de fiche...</button>
+        <button type="button" class="dh-btn" id="dhBtnRetirer">Retirer la fiche</button>
+      </div>
+      <input type="file" id="dhFicheFile" accept=".json,application/json" style="display:none;">
+      <div id="dhMonstrePicker" style="display:none;">
+        <input type="text" id="dhMonstreSearch" placeholder="Rechercher un monstre...">
+        <select id="dhMonstreSelect" size="7"></select>
+      </div>
+      <div class="dh-note" id="dhNote"></div>
+    </div>
     <div class="modal-actions">
       <button class="btn-secondary" id="tokenModalCancel">Annuler</button>
       <button class="btn-danger" id="tokenModalDelete" style="display:none;">Supprimer</button>
@@ -730,6 +809,8 @@ body { font-family:var(--font-body); background:var(--bg); color:var(--text); ov
   </div>
 </div>
 
+<script src="assets/JS/acces.js"></script>
+<script>window.MODE_JOUEUR = /[?&]session=/.test(location.search); if(window.MODE_JOUEUR) document.body.classList.add('mode-joueur');</script>
 <script>
 // ==================== CONFIG ====================
 const BASE_TYPE_COLORS = {
@@ -791,6 +872,7 @@ const state = {
   labelFontSize:12,
   markerIconSize:24,
   theme:'cybermonde',
+  systeme:'generique',
   mapWidth:0, mapHeight:0,
   selectedMarkerId:null, movingMarkerId:null,
   measureStart:null, measureEnd:null,
@@ -1177,6 +1259,7 @@ function duplicateToken(tokenId){
     x: clamp(src.x+offset, 0, state.mapWidth||src.x+offset),
     y: clamp(src.y+offset, 0, state.mapHeight||src.y+offset)
   };
+  if(clone.dh) clone.dh = dhNouvellesCases(clone.dh);
   state.tokens.push(clone);
   state.selectedTokenId = clone.id;
   renderTokens();
@@ -1188,7 +1271,7 @@ function duplicateToken(tokenId){
 
 function createTokenEl(token){
   const el = document.createElement('div');
-  el.className = 'token'+(token.id===state.selectedTokenId?' selected':'')+(token.id===state.draggingTokenId?' dragging':'');
+  el.className = 'token'+(token.id===state.selectedTokenId?' selected':'')+(token.id===state.draggingTokenId?' dragging':'')+(token.cache?' token-cache':'');
   el.dataset.id = token.id;
   el.style.left = token.x+'px';
   el.style.top = token.y+'px';
@@ -1208,6 +1291,11 @@ function createTokenEl(token){
   label.textContent = token.name;
   el.appendChild(label);
   el.addEventListener('mousedown', e=>{
+    if(window.MODE_JOUEUR){
+      // Joueur : seul son propre token se déplace ; sur les autres, le glisser déplace la carte
+      if(token.owner && token.owner===window.SESSION_MON_ID){ e.stopPropagation(); state.draggingTokenId = token.id; }
+      return;
+    }
     e.stopPropagation();
     if(state.tool==='select' || state.tool==='token'){
       state.draggingTokenId = token.id;
@@ -1243,6 +1331,7 @@ function renderTokenList(){
       <div class="token-item-dot" style="background:${token.image?'var(--bg-lighter)':(token.fillColor||token.borderColor)}; border-color:${token.borderColor};"></div>
       <div class="token-item-info">
         <div class="token-item-name">${token.name}</div>
+        ${state.systeme==='daggerheart' && token.dh ? '<span class="dh-mini">'+dhResumeLigne(token.dh)+'</span>' : ''}
       </div>
     `;
     item.addEventListener('click', ()=>{
@@ -1251,7 +1340,8 @@ function renderTokenList(){
       hideMarkerDetail();
       showTokenDetail(token.id);
       centerOnToken(token);
-      setSidebarCollapsed(true);
+      // Un token avec fiche Daggerheart garde la barre latérale ouverte : on y coche les cases en jeu
+      setSidebarCollapsed(!(state.systeme==='daggerheart' && token.dh));
       renderTokens();
       renderTokenList();
     });
@@ -1294,6 +1384,7 @@ function showTokenDetail(tid){
     preview.style.backgroundImage = 'none';
     preview.style.backgroundColor = token.fillColor || token.borderColor;
   }
+  renderTokenDhSheet(token);
 }
 function hideTokenDetail(){
   $('tokenDetail').classList.remove('open','full');
@@ -1318,6 +1409,8 @@ function openTokenModal(isEdit, tokenOrPos){
     $('tokenModalSize').value = token.size;
     $('tokenModalSizeVal').textContent = token.size+'px';
     tokenModalImageData = token.image || null;
+    tokenModalDh = token.dh || null; dhDernierNomAuto = '';
+    $('tokenModalCache').checked = !!token.cache;
     $('tokenModalDelete').style.display = 'block';
     if(token.image){
       loadTokenEditorImage(token.image);
@@ -1337,11 +1430,14 @@ function openTokenModal(isEdit, tokenOrPos){
     $('tokenModalSize').value = 40;
     $('tokenModalSizeVal').textContent = '40px';
     tokenModalImageData = null;
+    tokenModalDh = null; dhDernierNomAuto = '';
+    $('tokenModalCache').checked = false;
     $('tokenModalImage').value = '';
     $('tokenModalDelete').style.display = 'none';
     $('tokenEditorWrap').style.display = 'none';
     $('tokenEditorNoImage').style.display = 'block';
   }
+  dhOuvrirModal();
   $('tokenModalOverlay').classList.add('show');
   $('tokenModalName').focus();
 }
@@ -1357,12 +1453,14 @@ function saveToken(){
       token.name = name; token.borderColor = borderColor;
       token.fillColor = fillColor; token.size = size;
       if(tokenModalImageData !== undefined) token.image = tokenModalImageData;
+      if(tokenModalDh) token.dh = tokenModalDh; else delete token.dh;
+      if($('tokenModalCache').checked) token.cache = true; else delete token.cache;
     }
     state.editingTokenId = null;
   } else if(state.tempTokenPos){
     state.tokens.push({
       id:genTokenId(), name, x:state.tempTokenPos.x, y:state.tempTokenPos.y,
-      borderColor, fillColor, size, image:tokenModalImageData
+      borderColor, fillColor, size, image:tokenModalImageData, dh:tokenModalDh||undefined, cache:$('tokenModalCache').checked||undefined
     });
     state.tempTokenPos = null;
   }
@@ -1491,7 +1589,8 @@ function saveToStorage(){
     tokens:state.tokens,
     labelFontSize:state.labelFontSize,
     markerIconSize:state.markerIconSize,
-    theme:state.theme
+    theme:state.theme,
+    systeme:state.systeme
   };
   localStorage.setItem('cyber_map_data', JSON.stringify(data));
 }
@@ -1504,6 +1603,8 @@ function loadFromStorage(){
       mapImage.src = data.mapImage;
       state.mapWidth = data.mapWidth||0; state.mapHeight = data.mapHeight||0;
       state.markers = data.markers||[];
+      // Les tokens étaient enregistrés mais jamais relus au rechargement de la page
+      state.tokens = Array.isArray(data.tokens) ? data.tokens : [];
       state.gridColor = data.gridColor||'#d4a853';
       state.gridOpacity = data.gridOpacity!==undefined?data.gridOpacity:0.15;
       state.gridSize = data.gridSize||100;
@@ -1513,6 +1614,7 @@ function loadFromStorage(){
       applyMarkerIconSize(data.markerIconSize||24);
       $('markerIconSize').value = state.markerIconSize;
       applyTheme(data.theme||'cybermonde', false);
+      applySysteme(dhSystemeDe(data), false);
       if(data.scale){
         state.scale = data.scale;
       }
@@ -1555,7 +1657,7 @@ function buildExportPayload(scope){
   // scope 'full' : sauvegarde/restauration complète de la carte
   return { ...base, type:'full', markers:state.markers, mapWidth:state.mapWidth, mapHeight:state.mapHeight,
     gridColor:state.gridColor, gridOpacity:state.gridOpacity, gridSize:state.gridSize,
-    customTypes:state.customTypes, scale:state.scale, tokens:state.tokens, labelFontSize:state.labelFontSize, markerIconSize:state.markerIconSize, theme:state.theme };
+    customTypes:state.customTypes, scale:state.scale, tokens:state.tokens, labelFontSize:state.labelFontSize, markerIconSize:state.markerIconSize, theme:state.theme, systeme:state.systeme };
 }
 function downloadJSON(data, filenamePrefix){
   const blob = new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
@@ -1619,6 +1721,7 @@ function importJSON(file){
         if(data.labelFontSize){ applyLabelFontSize(data.labelFontSize); $('labelFontSize').value = data.labelFontSize; }
         if(data.markerIconSize){ applyMarkerIconSize(data.markerIconSize); $('markerIconSize').value = data.markerIconSize; }
         if(data.theme) applyTheme(data.theme);
+        applySysteme(dhSystemeDe(data), false);
         renderMarkers(); renderTokenList(); renderSidebar(); renderFilters(); renderTypeSelect(); hideMarkerDetail(); saveToStorage();
         if(data.markers) alert('✅ '+data.markers.length+' signaux importés !');
       }
@@ -2135,6 +2238,7 @@ $('importFile').addEventListener('change', e=>{ if(e.target.files[0]) importJSON
 
 // ==================== KEYBOARD ====================
 window.addEventListener('keydown', e=>{
+  if(window.MODE_JOUEUR && e.key!=='+' && e.key!=='-' && e.key!=='0') return;
   if(e.target.tagName==='INPUT' || e.target.tagName==='TEXTAREA') return;
   switch(e.key){
     case '+': case 'Add': e.preventDefault(); { const r=mapContainer.getBoundingClientRect(); zoomTo(state.zoom*1.3, r.left+r.width/2, r.top+r.height/2); } break;
@@ -2298,7 +2402,7 @@ renderTokenList();
 // Cacher explicitement les panneaux de détail au démarrage
 $('markerDetail').style.display = 'none';
 $('tokenDetail').style.display = 'none';
-if(loadFromStorage()){
+if(!window.MODE_JOUEUR && loadFromStorage()){
   uploadOverlay.classList.add('hidden');
   $('gridColor').value = state.gridColor;
   $('gridOpacity').value = Math.round(state.gridOpacity*100);
@@ -2310,7 +2414,7 @@ if(loadFromStorage()){
   mapImage.onload = ()=>{
     state.mapWidth = mapImage.naturalWidth; state.mapHeight = mapImage.naturalHeight;
     gridCanvas.width = state.mapWidth; gridCanvas.height = state.mapHeight;
-    resetView(); renderMarkers(); renderSidebar();
+    resetView(); renderMarkers(); renderSidebar(); renderTokenList();
   };
   if(mapImage.complete && mapImage.naturalWidth) mapImage.onload();
 }
@@ -2327,7 +2431,218 @@ window.addEventListener('resize', ()=>{
 
 // ==================== TOKEN INIT ====================
 renderTokenList();
+
+// ==================== DAGGERHEART : SYSTÈME ET FICHES DE TOKEN ====================
+// La carte sert à plusieurs systèmes : ces fonctions ne s'affichent que si le
+// système de la carte est "Daggerheart" (réglage dans la barre d'outils, enregistré
+// avec la carte et ses exports). Une carte qui contient déjà des tokens avec fiche
+// est reconnue comme Daggerheart au chargement.
+const LS_COMPENDIUM = 'daggerheart-compendium-autosave-v1';
+const LS_FICHE_RESUME = 'daggerheart-fiche-resume-v1';
+let tokenModalDh = null, dhDernierNomAuto = '';
+
+function dhEsc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function dhEstMJ(){ try{ return !!(window.DHAcces && window.DHAcces.estMJ()); }catch(e){ return false; } }
+function dhSystemeDe(data){
+  if(data && data.systeme) return data.systeme;
+  return (data && Array.isArray(data.tokens) && data.tokens.some(t=>t && t.dh)) ? 'daggerheart' : 'generique';
+}
+function applySysteme(v, persist){
+  state.systeme = (v==='daggerheart') ? 'daggerheart' : 'generique';
+  document.body.classList.toggle('sys-daggerheart', state.systeme==='daggerheart');
+  $('systemSelect').value = state.systeme;
+  if(persist!==false) saveToStorage();
+  renderTokenList();
+  if(state.selectedTokenId && $('tokenDetail').classList.contains('open')) showTokenDetail(state.selectedTokenId);
+}
+$('systemSelect').addEventListener('change', e=>applySysteme(e.target.value));
+
+// ---- données de pistes ----
+function dhCases(n){ n = Math.max(0, Math.min(30, parseInt(n,10)||0)); return Array.from({length:n}, ()=>false); }
+function dhMarques(p){
+  const total = Math.max(0, Math.min(30, parseInt(p && p.total,10)||0));
+  const m = Math.min(total, Math.max(0, parseInt(p && p.marques,10)||0));
+  return Array.from({length:total}, (_,i)=>i<m);
+}
+function dhNouvellesCases(dh){
+  const c = JSON.parse(JSON.stringify(dh));
+  ['blessure','stress','armure'].forEach(k=>{ if(Array.isArray(c[k])) c[k] = c[k].map(()=>false); });
+  return c;
+}
+function dhCompte(arr){ return Array.isArray(arr) ? arr.filter(Boolean).length : 0; }
+function dhResumeLigne(dh){
+  let t = 'Blessure '+dhCompte(dh.blessure)+'/'+(dh.blessure||[]).length+' · Stress '+dhCompte(dh.stress)+'/'+(dh.stress||[]).length;
+  if(dh.kind==='pj' && dh.armure && dh.armure.length) t += ' · Armure '+dhCompte(dh.armure)+'/'+dh.armure.length;
+  return dhEsc(t);
+}
+function dhDepuisMonstre(adv){
+  const snap = JSON.parse(JSON.stringify(adv));
+  return { kind:'adv', adv:snap, blessure:dhCases(adv.blessure), stress:dhCases(adv.stress) };
+}
+function dhDepuisResume(r){
+  return { kind:'pj', fiche:{ nom:String(r.nom||''), esquive:(r.esquive==null?null:r.esquive) },
+    blessure:dhMarques(r.blessure), stress:dhMarques(r.stress), armure:dhMarques(r.armure) };
+}
+function dhLireResumeActif(){
+  try{ const r = JSON.parse(localStorage.getItem(LS_FICHE_RESUME)||'null'); return (r && r.v===1) ? r : null; }catch(e){ return null; }
+}
+
+// ---- bestiaire (chargé seulement à la demande, réservé au MJ) ----
+function dhChargerBestiaire(cb){
+  if(typeof BESTIAIRE_DATA!=='undefined') return cb(true);
+  let sc = document.getElementById('dhBestiaireScript');
+  if(!sc){ sc = document.createElement('script'); sc.id='dhBestiaireScript'; sc.src='assets/JS/bestiaire.js'; document.head.appendChild(sc); }
+  sc.addEventListener('load', ()=>cb(true));
+  sc.addEventListener('error', ()=>cb(false));
+}
+function dhListeAdversaires(){
+  const base = (typeof BESTIAIRE_DATA!=='undefined' && BESTIAIRE_DATA.adversaires) ? BESTIAIRE_DATA.adversaires : [];
+  let perso = [];
+  try{
+    const d = JSON.parse(localStorage.getItem(LS_COMPENDIUM)||'null');
+    if(d && Array.isArray(d.bestiaireCustom)) perso = d.bestiaireCustom.filter(a=>a && a.id && a.nom);
+  }catch(e){}
+  const ids = new Set(base.map(a=>a.id));
+  return base.map(a=>({a, perso:false}))
+    .concat(perso.filter(a=>!ids.has(a.id)).map(a=>({a, perso:true})))
+    .sort((x,y)=>String(x.a.nom).localeCompare(String(y.a.nom),'fr',{sensitivity:'base'}));
+}
+function dhRemplirMonstres(){
+  const q = ($('dhMonstreSearch').value||'').trim().toLowerCase();
+  $('dhMonstreSelect').innerHTML = dhListeAdversaires()
+    .filter(o=>!q || String(o.a.nom).toLowerCase().includes(q))
+    .map(o=>'<option value="'+dhEsc(o.a.id)+'">'+(o.perso?'★ ':'')+dhEsc(o.a.nom)+' (P'+dhEsc(o.a.palier)+' · '+dhEsc(o.a.type||'')+')</option>').join('');
+}
+
+// ---- modal token ----
+function dhMajNom(nom){
+  const champ = $('tokenModalName');
+  const v = champ.value.trim();
+  if(!nom) return;
+  if(!v || v===dhDernierNomAuto){ champ.value = nom; dhDernierNomAuto = nom; }
+}
+function dhMajModal(){
+  const el = $('tokenDhCurrent');
+  const d = tokenModalDh;
+  if(!d) el.textContent = 'Aucune fiche liée';
+  else if(d.kind==='adv') el.textContent = 'Monstre : '+d.adv.nom+' (palier '+d.adv.palier+')';
+  else el.textContent = 'Personnage : '+(d.fiche.nom||'sans nom')+(d.fiche.esquive!=null?' · esquive '+d.fiche.esquive:'');
+  const mj = dhEstMJ();
+  $('dhBtnMonstre').disabled = !mj;
+  $('dhBtnMonstre').title = mj ? '' : 'Réservé au MJ';
+  if(!mj) $('dhMonstrePicker').style.display = 'none';
+  $('dhNote').textContent = mj ? '' : 'Le choix d\'un monstre est réservé au MJ (clé MJ à saisir sur une autre page du site).';
+}
+function dhOuvrirModal(){
+  $('dhMonstrePicker').style.display = 'none';
+  $('dhMonstreSearch').value = '';
+  dhMajModal();
+}
+$('dhBtnMonstre').addEventListener('click', ()=>{
+  if(!dhEstMJ()) return;
+  const picker = $('dhMonstrePicker');
+  if(picker.style.display!=='none'){ picker.style.display = 'none'; return; }
+  $('dhNote').textContent = 'Chargement du bestiaire...';
+  dhChargerBestiaire(ok=>{
+    if(!ok){ $('dhNote').textContent = 'Bestiaire introuvable (assets/JS/bestiaire.js).'; return; }
+    $('dhNote').textContent = '';
+    picker.style.display = '';
+    dhRemplirMonstres();
+    $('dhMonstreSearch').focus();
+  });
+});
+$('dhMonstreSearch').addEventListener('input', dhRemplirMonstres);
+$('dhMonstreSelect').addEventListener('change', e=>{
+  const o = dhListeAdversaires().find(x=>x.a.id===e.target.value);
+  if(!o) return;
+  tokenModalDh = dhDepuisMonstre(o.a);
+  dhMajNom(o.a.nom);
+  dhMajModal();
+});
+$('dhBtnFiche').addEventListener('click', ()=>{
+  const r = dhLireResumeActif();
+  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.\nOuvrez d\'abord la page Fiche (mise à jour), ou importez un fichier de fiche.'); return; }
+  tokenModalDh = dhDepuisResume(r);
+  dhMajNom(r.nom);
+  dhMajModal();
+});
+$('dhBtnFichier').addEventListener('click', ()=>$('dhFicheFile').click());
+$('dhFicheFile').addEventListener('change', e=>{
+  const f = e.target.files[0]; e.target.value = '';
+  if(!f) return;
+  const rd = new FileReader();
+  rd.onload = ev=>{
+    try{
+      const data = JSON.parse(ev.target.result);
+      const r = data && data.etat && data.etat.resume;
+      if(!r || r.v!==1){ alert('Cette sauvegarde ne contient pas le résumé de fiche.\nOuvrez-la dans la fiche mise à jour, puis sauvegardez-la à nouveau.'); return; }
+      tokenModalDh = dhDepuisResume(r);
+      dhMajNom(r.nom);
+      dhMajModal();
+    }catch(err){ alert('Fichier de fiche invalide.'); }
+  };
+  rd.readAsText(f);
+});
+$('dhBtnRetirer').addEventListener('click', ()=>{ tokenModalDh = null; dhMajModal(); });
+
+// ---- fiche dans le panneau de détail du token ----
+function dhPiste(label, cle, arr, cls){
+  if(!arr || !arr.length) return '';
+  return '<div class="dh-piste"><span class="dh-piste-label">'+label+'</span><span class="dh-piste-boxes">'+
+    arr.map((v,i)=>'<input type="checkbox" class="dh-box '+cls+'" data-piste="'+cle+'" data-i="'+i+'"'+(v?' checked':'')+' title="'+label+' '+(i+1)+'">').join('')+
+    '</span></div>';
+}
+function renderTokenDhSheet(token){
+  const box = $('tokenDhSheet');
+  if(!box) return;
+  const d = token && token.dh;
+  if(!d){ box.innerHTML = ''; return; }
+  let h = '<div class="dh-sheet">';
+  if(d.kind==='adv'){
+    const a = d.adv, sg = n=>(n==null?'-':dhEsc(n));
+    h += '<h4>'+dhEsc(a.nom)+'</h4><div class="dh-badges"><span class="dh-badge">Palier '+dhEsc(a.palier)+'</span>'+
+      (a.type?'<span class="dh-badge">'+dhEsc(a.type)+'</span>':'')+(a.categorie?'<span class="dh-badge">'+dhEsc(a.categorie)+'</span>':'')+'</div>';
+    if(a.description) h += '<div class="dh-desc">'+dhEsc(a.description)+'</div>';
+    if(a.motivation) h += '<div class="dh-mot"><b>Motivation :</b> '+dhEsc(a.motivation)+'</div>';
+    h += '<div class="dh-stats"><div class="dh-stat"><b>'+sg(a.difficulte)+'</b><span>Diff.</span></div><div class="dh-stat"><b>'+sg(a.seuilMineur)+'</b><span>Mineur</span></div><div class="dh-stat"><b>'+sg(a.seuilMajeur)+'</b><span>Majeur</span></div><div class="dh-stat"><b>'+((a.modAttaque||0)>=0?'+':'')+dhEsc(a.modAttaque||0)+'</b><span>Attaque</span></div></div>';
+    h += dhPiste('Blessure','blessure',d.blessure,'dh-b') + dhPiste('Stress','stress',d.stress,'dh-s');
+    if(a.attaqueStandard) h += '<div class="dh-atk"><b>Attaque :</b> '+dhEsc(a.attaqueStandard)+'</div>';
+    if(a.experience) h += '<div class="dh-atk"><b>Expérience :</b> '+dhEsc(a.experience)+'</div>';
+    (a.aptitudes||[]).forEach(ap=>{
+      if(!ap || !ap.nom) return;
+      h += '<div class="dh-apt"><span class="dh-apt-nom">'+dhEsc(ap.nom)+'</span> '+(ap.tag?'<span class="dh-apt-tag">('+dhEsc(ap.tag)+')</span>':'')+'<div>'+dhEsc(ap.texte||'')+'</div></div>';
+    });
+    if(a.source) h += '<div class="dh-src">'+dhEsc(a.source)+'</div>';
+  } else {
+    const f = d.fiche || {};
+    h += '<h4>'+dhEsc(f.nom||'Personnage')+'</h4>';
+    h += '<div class="dh-esquive"><span>ESQUIVE</span><b>'+(f.esquive==null?'-':dhEsc(f.esquive))+'</b></div>';
+    h += dhPiste('Blessure','blessure',d.blessure,'dh-b') + dhPiste('Stress','stress',d.stress,'dh-s') + dhPiste('Armure','armure',d.armure,'dh-a');
+    h += '<button type="button" class="dh-btn" data-act="resync" title="Relit la fiche active de ce navigateur">↻ Resynchroniser avec la fiche active</button>';
+  }
+  h += '</div>';
+  box.innerHTML = h;
+}
+$('tokenDhSheet').addEventListener('change', e=>{
+  const t = e.target;
+  if(!t.classList || !t.classList.contains('dh-box')) return;
+  const token = state.tokens.find(x=>x.id===state.selectedTokenId);
+  if(!token || !token.dh || !Array.isArray(token.dh[t.dataset.piste])) return;
+  token.dh[t.dataset.piste][+t.dataset.i] = t.checked;
+  saveToStorage(); renderTokenList();
+});
+$('tokenDhSheet').addEventListener('click', e=>{
+  if(!e.target.dataset || e.target.dataset.act!=='resync') return;
+  const token = state.tokens.find(x=>x.id===state.selectedTokenId);
+  if(!token || !token.dh || token.dh.kind!=='pj') return;
+  const r = dhLireResumeActif();
+  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.'); return; }
+  if(token.dh.fiche.nom && r.nom && token.dh.fiche.nom!==r.nom && !confirm('La fiche active est "'+r.nom+'", ce token est "'+token.dh.fiche.nom+'". Remplacer ses données ?')) return;
+  token.dh = dhDepuisResume(r);
+  saveToStorage(); renderTokenList(); renderTokenDhSheet(token);
+});
 </script>
+<script src="assets/JS/session.js"></script>
 </body>
 
 </html>

@@ -444,6 +444,16 @@
           <li><b>Hors de portée</b> : hors de la carte de combat</li>
         </ul>
       </div>
+      <div class="memo-carte">
+        <h3>Déplacement</h3>
+        <p>En temps normal, un personnage peut effectuer un <b>déplacement court (6 cases)</b> pendant son tour.</p>
+        <p>Il peut aussi utiliser <b>toute son action</b> pour effectuer un <b>déplacement long</b>.</p>
+      </div>
+      <div class="memo-carte">
+        <h3>Se déplacer loin</h3>
+        <p>Vous n'êtes pas en plein jet d'action et vous voulez dépasser la portée courte (<b>6 cases</b>) : faites un <b>jet d'Agilité</b> pour le faire sans risque. Le MJ choisit la difficulté en fonction de la situation.</p>
+        <p class="memo-note">En cas d'échec : vous ne parcourez peut-être qu'une partie de la distance voulue, un adversaire peut agir avant que vous n'arriviez à destination, ou un danger vous empêche tout simplement de bouger.</p>
+      </div>
     </div>
 
     <!-- REPOS -->
@@ -983,8 +993,45 @@ function lancerDesPersonnalises(){
 // ============================================================
 // ADVERSAIRES (assets/JS/bestiaire.js, déjà présent dans le Compendium)
 // ============================================================
+// Créatures personnalisées : lues directement dans la sauvegarde automatique du Compendium
+// (même clé que Compendium.html), sans avoir à charger de fichier.
+const LS_CLE_COMPENDIUM = 'daggerheart-compendium-autosave-v1';
+const FILTRE_PERSO = '__perso__';
+let adversairesPerso = [];
+function chargerAdversairesPerso(){
+  adversairesPerso = [];
+  try{
+    const brut = localStorage.getItem(LS_CLE_COMPENDIUM);
+    if(!brut) return;
+    const data = JSON.parse(brut);
+    if(data && Array.isArray(data.bestiaireCustom)){
+      adversairesPerso = data.bestiaireCustom.filter(a => a && a.id);
+    }
+  }catch(e){ adversairesPerso = []; }
+}
+function estAdversairePerso(id){
+  return adversairesPerso.some(a => a.id === id);
+}
+function rafraichirAdversairesPerso(){
+  const avant = JSON.stringify(adversairesPerso);
+  chargerAdversairesPerso();
+  if(JSON.stringify(adversairesPerso) === avant) return;
+  peuplerFiltresAdv();
+  renderListeAdv();
+}
+// Mise à jour automatique quand on revient d'un autre onglet (ex. le Compendium)
+window.addEventListener('storage', function(e){
+  if(e.key === LS_CLE_COMPENDIUM || e.key === null) rafraichirAdversairesPerso();
+});
+window.addEventListener('focus', rafraichirAdversairesPerso);
+document.addEventListener('visibilitychange', function(){
+  if(!document.hidden) rafraichirAdversairesPerso();
+});
+
 function tousLesAdversaires(){
-  return (typeof BESTIAIRE_DATA !== 'undefined' && BESTIAIRE_DATA.adversaires) ? BESTIAIRE_DATA.adversaires : [];
+  const base = (typeof BESTIAIRE_DATA !== 'undefined' && BESTIAIRE_DATA.adversaires) ? BESTIAIRE_DATA.adversaires : [];
+  const idsBase = new Set(base.map(a => a.id));
+  return base.concat(adversairesPerso.filter(a => !idsBase.has(a.id)));
 }
 function peuplerFiltresAdv(){
   const items = tousLesAdversaires();
@@ -996,8 +1043,11 @@ function peuplerFiltresAdv(){
   selPalier.value = valPalier;
   const selCat = document.getElementById('adv-filtre-categorie');
   const valCat = selCat.value;
-  selCat.innerHTML = '<option value="">Toutes catégories</option>' + categories.map(c=>'<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+'</option>').join('');
+  selCat.innerHTML = '<option value="">Toutes catégories</option>' +
+    (adversairesPerso.length ? '<option value="' + FILTRE_PERSO + '">★ Mes créatures (perso)</option>' : '') +
+    categories.map(c=>'<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+'</option>').join('');
   selCat.value = valCat;
+  advEtat.categorie = selCat.value;
 }
 function onRechercheAdvChange(v){ advEtat.recherche = v.trim().toLowerCase(); renderListeAdv(); }
 function onFiltreAdvChange(){
@@ -1008,7 +1058,8 @@ function onFiltreAdvChange(){
 function adversairesFiltres(){
   let items = tousLesAdversaires();
   if(advEtat.palier !== '') items = items.filter(a => String(a.palier) === String(advEtat.palier));
-  if(advEtat.categorie !== '') items = items.filter(a => a.categorie === advEtat.categorie);
+  if(advEtat.categorie === FILTRE_PERSO) items = items.filter(a => estAdversairePerso(a.id));
+  else if(advEtat.categorie !== '') items = items.filter(a => a.categorie === advEtat.categorie);
   if(advEtat.recherche) items = items.filter(a => (a.nom||'').toLowerCase().includes(advEtat.recherche));
   return items.sort((a,b) => ((a.palier||0) - (b.palier||0)) || (a.nom||'').localeCompare(b.nom||''));
 }
@@ -1024,7 +1075,7 @@ function renderListeAdv(){
     return '<button type="button" class="fiche-item' + actif + '" onclick="toggleBlocAdversaire(\'' + a.id + '\')">' +
       '<span class="fiche-item-check"></span>' +
       '<span class="fiche-item-texte"><span class="fiche-item-nom">' + escapeHtml(a.nom) + '</span>' +
-      '<span class="fiche-item-meta">Palier ' + a.palier + ' &middot; ' + escapeHtml(a.categorie||a.type||'') + '</span></span>' +
+      '<span class="fiche-item-meta">Palier ' + a.palier + ' &middot; ' + escapeHtml(a.categorie||a.type||'') + (estAdversairePerso(a.id) ? ' &middot; ★ perso' : '') + '</span></span>' +
       '</button>';
   }).join('');
 }
@@ -1393,6 +1444,7 @@ function restaurerSauvegardeAutoEcranMJ(){
 // INITIALISATION
 // ============================================================
 function initialiser(){
+  chargerAdversairesPerso();
   peuplerFiltresAdv();
   peuplerFiltresEnv();
   renderListeAdv();

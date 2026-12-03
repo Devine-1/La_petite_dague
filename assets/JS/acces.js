@@ -50,6 +50,8 @@
     } catch (e) { /* stockage indisponible : l'accès MJ ne sera pas mémorisé */ }
   }
   function estMJ() { return lire() === norm(CLE_MJ); }
+  // Exposé pour les pages qui réservent une fonction au MJ (ex. carte interactive)
+  window.DHAcces = { estMJ: estMJ };
 
   // ---------- PAGE COURANTE ----------
   function pageCourante() {
