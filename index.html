@@ -1645,6 +1645,9 @@
         margin-bottom: 8px;
       }
 
+      .rejoindre-aide { font-size: 0.85rem; line-height: 1.4; margin: 0 0 10px; opacity: 0.85; }
+      .rejoindre-champ { width: 100%; box-sizing: border-box; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--rule); background: rgba(255, 255, 255, 0.06); color: var(--ink); font-family: inherit; font-size: 0.9rem; }
+      .rejoindre-erreur { min-height: 1.2em; margin: 6px 0 8px; font-size: 0.8rem; color: #ff9aa8; }
       /* --- Modale Export --- */
       .modal-export-box {
         max-width: 360px;
@@ -3306,6 +3309,10 @@
           onclick="ouvrirAssistantMixte()"
         >
           Ascendance mixte…
+        </button>
+        <div class="bandeau-separateur"></div>
+        <button type="button" class="bandeau-btn" onclick="ouvrirModalRejoindre()" title="Rejoindre la session d'un MJ avec cette fiche">
+          Rejoindre
         </button>
         <div class="bandeau-separateur"></div>
         <button type="button" class="bandeau-btn" onclick="ouvrirModalExport()">
@@ -6416,6 +6423,23 @@
           >
             Charger une fiche
           </button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal-overlay"
+      id="modal-rejoindre-overlay"
+      onclick="if (event.target === this) fermerModalRejoindre();"
+    >
+      <div class="modal-box modal-export-box">
+        <button type="button" class="modal-close-btn" onclick="fermerModalRejoindre()" title="fermer">×</button>
+        <div class="modal-title">Rejoindre une session</div>
+        <p class="rejoindre-aide">Colle le lien envoyé par ton MJ. La carte s'ouvre dans un nouvel onglet et reçoit ta fiche directement.</p>
+        <input type="text" id="rejoindre-lien" class="rejoindre-champ" placeholder="Lien de la session (ou code)" autocomplete="off" onkeydown="if (event.key === 'Enter') rejoindreSession();" />
+        <div class="rejoindre-erreur" id="rejoindre-erreur"></div>
+        <div class="export-choix">
+          <button type="button" class="export-choix-btn" onclick="rejoindreSession()">Rejoindre</button>
         </div>
       </div>
     </div>
@@ -11153,10 +11177,80 @@
           date: new Date().toISOString(),
         };
       }
+      // Carte ouverte par « Rejoindre » : elle reçoit le résumé directement (postMessage),
+      // sans dépendre du stockage du navigateur, et se met à jour à chaque modification.
+      let fenetreCarte = null;
+      function cibleMessage() {
+        return location.origin === "null" ? "*" : location.origin;
+      }
+      function envoyerResumeCarte() {
+        if (!fenetreCarte || fenetreCarte.closed) return;
+        try {
+          fenetreCarte.postMessage(
+            { t: "dh-resume", resume: resumeFiche() },
+            cibleMessage(),
+          );
+        } catch (e) {}
+      }
+      window.addEventListener("message", function (e) {
+        if (
+          e.source === fenetreCarte &&
+          e.origin === location.origin &&
+          e.data &&
+          e.data.t === "dh-pret"
+        )
+          envoyerResumeCarte();
+      });
+      function ouvrirModalRejoindre() {
+        document.getElementById("rejoindre-erreur").textContent = "";
+        document
+          .getElementById("modal-rejoindre-overlay")
+          .classList.add("active");
+        document.getElementById("rejoindre-lien").focus();
+      }
+      function fermerModalRejoindre() {
+        document
+          .getElementById("modal-rejoindre-overlay")
+          .classList.remove("active");
+      }
+      function rejoindreSession() {
+        const brut = document.getElementById("rejoindre-lien").value.trim();
+        const err = document.getElementById("rejoindre-erreur");
+        err.textContent = "";
+        let code = "",
+          essai = false;
+        try {
+          const u = new URL(brut);
+          code = u.searchParams.get("session") || "";
+          essai = u.searchParams.get("essai") === "local";
+        } catch (e) {
+          code = brut;
+        }
+        code = code.toUpperCase().replace(/[^A-Z0-9]/g, "");
+        if (code.length < 4) {
+          err.textContent = "Lien ou code de session invalide.";
+          return;
+        }
+        const url = new URL("carte_interactive.html", location.href);
+        url.searchParams.set("session", code);
+        if (essai) url.searchParams.set("essai", "local");
+        ecrireResumeFiche();
+        fenetreCarte = window.open(url.toString(), "_blank");
+        if (!fenetreCarte) {
+          err.textContent =
+            "Le navigateur a bloqué l'ouverture de l'onglet : autorisez les fenêtres pour ce site.";
+          return;
+        }
+        fermerModalRejoindre();
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") fermerModalRejoindre();
+      });
       function ecrireResumeFiche() {
         try {
           localStorage.setItem(LS_CLE_RESUME, JSON.stringify(resumeFiche()));
         } catch (e) {}
+        envoyerResumeCarte();
       }
       function collecterFiche() {
         const champs = [];

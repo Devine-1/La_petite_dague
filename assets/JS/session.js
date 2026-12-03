@@ -154,6 +154,13 @@
   }
   function planifierDiffusion() { if (!hote) return; clearTimeout(timerDiff); timerDiff = setTimeout(diffuser, 150); }
 
+  // Image du token choisie par le joueur (petite image carrée, déjà redimensionnée chez lui)
+  function appliquerAvatar(pid, img) {
+    if (typeof img !== 'string' || img.indexOf('data:image/') !== 0 || img.length > 250000) return;
+    var j = joueurs[pid]; if (j) j.avatar = img;
+    var t = state.tokens.find(function (x) { return x.owner === pid; });
+    if (t) { t.image = img; renderTokens(); renderTokenList(); saveToStorage(); }
+  }
   function appliquerFiche(pid, r) {
     if (!r || r.v !== 1) return;
     var j = joueurs[pid], dh = dhDepuisResume(r);
@@ -161,6 +168,7 @@
     if (!t) {
       var n = state.tokens.filter(function (x) { return x.owner; }).length;
       t = { id: genTokenId(), name: r.nom || (j && j.nom) || 'Joueur', x: Math.min(state.mapWidth || 200, (state.mapWidth || 200) / 2 + n * 50), y: (state.mapHeight || 200) / 2, borderColor: '#8fb4ff', fillColor: '#8fb4ff', size: 40, owner: pid, dh: dh };
+      if (j && j.avatar) t.image = j.avatar;
       state.tokens.push(t);
     } else { t.dh = dh; if (!t.name) t.name = r.nom; }
     if (state.systeme !== 'daggerheart') applySysteme('daggerheart', false);
@@ -178,6 +186,7 @@
         diffuser(); renderMJ();
       } else if (!pid) return;
       else if (m.t === 'fiche') appliquerFiche(pid, m.resume);
+      else if (m.t === 'avatar') appliquerAvatar(pid, m.image);
       else if (m.t === 'move') {
         var t = state.tokens.find(function (x) { return x.owner === pid; });
         if (t && isFinite(m.x) && isFinite(m.y)) { t.x = clamp(+m.x, 0, state.mapWidth); t.y = clamp(+m.y, 0, state.mapHeight); renderTokens(); saveToStorage(); }
@@ -238,7 +247,7 @@
   // ============================================================
   // CÔTÉ JOUEUR
   // ============================================================
-  var canalMJ = null, monId = '', pending = null, ficheSuivie = false, premiereCarte = true, cleCarte = '', imgs = {}, panneau;
+  var derniereResume = null, canalMJ = null, monId = '', pending = null, ficheSuivie = false, premiereCarte = true, cleCarte = '', imgs = {}, panneau;
   function pidLocal() {
     var p = null; try { p = localStorage.getItem('dh_session_pid'); } catch (e) {}
     if (!p) { p = 'p' + alea(12, 'abcdefghijklmnopqrstuvwxyz0123456789'); try { localStorage.setItem('dh_session_pid', p); } catch (e) {} }
@@ -267,10 +276,13 @@
       };
       c.surFermeture = function () { canalMJ = null; statut('Déconnecté du MJ : rechargez la page pour vous reconnecter', true); };
       dire({ t: 'hello', pid: pidLocal(), nom: $('sessNom').value.trim() || 'Joueur' });
-      if (ficheSuivie && lireResume()) dire({ t: 'fiche', resume: lireResume() });
+      var av = null; try { av = localStorage.getItem('dh_session_avatar'); } catch (e) {}
+      if (av) dire({ t: 'avatar', image: av });
+      if (derniereResume) dire({ t: 'fiche', resume: derniereResume });
+      else if (ficheSuivie && lireResume()) dire({ t: 'fiche', resume: lireResume() });
     }, function (msg) { statut(msg, true); });
   }
-  function envoyerFiche(r) { if (!r) { alert('Aucune fiche active trouvée sur ce navigateur.\nOuvrez votre fiche dans un autre onglet, ou importez un fichier de fiche.'); return; } dire({ t: 'fiche', resume: r }); }
+  function envoyerFiche(r) { if (!r) { alert('Aucune fiche trouvée.\nRejoignez plutôt la session avec le bouton « Rejoindre » de votre fiche, ou importez un fichier de fiche.'); return; } dire({ t: 'fiche', resume: r }); }
   function initJoueur() {
     document.body.classList.add('mode-joueur');
     setSidebarCollapsed(true);
@@ -283,6 +295,7 @@
     panneau = el('div', 'sess-panel');
     panneau.innerHTML = '<div class="sess-titre">Session <b></b></div><input type="text" id="sessNom" maxlength="30" placeholder="Votre nom"><div id="sessStatut" class="sess-statut"></div>' +
       '<div class="sess-btns"><button id="sessFiche">Charger ma fiche</button><button id="sessFichier">Fichier de fiche...</button></div>' +
+      '<div class="sess-btns"><button id="sessImg">Image de mon token...</button></div><input type="file" id="sessImgFile" accept="image/*" style="display:none">' +
       '<div class="sess-btns"><button id="sessZ1">+</button><button id="sessZ2">−</button><button id="sessZ0">⌂</button></div><input type="file" id="sessFile" accept=".json,application/json" style="display:none">';
     panneau.querySelector('b').textContent = CODE_URL;
     document.body.appendChild(panneau);
@@ -296,6 +309,37 @@
       rd.onload = function (ev) { try { var d = JSON.parse(ev.target.result); var r = d && d.etat && d.etat.resume; if (!r || r.v !== 1) { alert('Cette sauvegarde ne contient pas le résumé de fiche.\nOuvrez-la dans la fiche mise à jour, puis sauvegardez-la à nouveau.'); return; } ficheSuivie = false; envoyerFiche(r); } catch (err) { alert('Fichier de fiche invalide.'); } };
       rd.readAsText(f);
     };
+    // Image du token : recadrée en carré 128 px, gardée sur cet appareil et envoyée au MJ
+    $('sessImg').onclick = function () { $('sessImgFile').click(); };
+    $('sessImgFile').onchange = function (e) {
+      var f = e.target.files[0]; e.target.value = ''; if (!f) return;
+      var rd = new FileReader();
+      rd.onload = function (ev) {
+        var im = new Image();
+        im.onload = function () {
+          var cv = document.createElement('canvas'); cv.width = cv.height = 128;
+          var side = Math.min(im.width, im.height);
+          cv.getContext('2d').drawImage(im, (im.width - side) / 2, (im.height - side) / 2, side, side, 0, 0, 128, 128);
+          var data = cv.toDataURL('image/png');
+          try { localStorage.setItem('dh_session_avatar', data); } catch (err) {}
+          dire({ t: 'avatar', image: data });
+          $('sessImg').textContent = 'Changer l\'image du token';
+        };
+        im.onerror = function () { alert('Image illisible.'); };
+        im.src = ev.target.result;
+      };
+      rd.readAsDataURL(f);
+    };
+    // Venu du bouton « Rejoindre » de la fiche : elle envoie son résumé directement, et à chaque changement
+    window.addEventListener('message', function (e) {
+      if (e.source !== window.opener || e.origin !== location.origin) return;
+      var d = e.data; if (!d || d.t !== 'dh-resume' || !d.resume || d.resume.v !== 1) return;
+      derniereResume = d.resume; ficheSuivie = true;
+      var nom = $('sessNom');
+      if (!nom.value.trim() && d.resume.nom) { nom.value = d.resume.nom; dire({ t: 'hello', pid: pidLocal(), nom: d.resume.nom }); }
+      dire({ t: 'fiche', resume: d.resume });
+    });
+    if (window.opener) { try { window.opener.postMessage({ t: 'dh-pret' }, location.origin === 'null' ? '*' : location.origin); } catch (err) {} }
     var cx = function () { var r = mapContainer.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
     $('sessZ1').onclick = function () { var c = cx(); zoomTo(state.zoom * 1.3, c[0], c[1]); };
     $('sessZ2').onclick = function () { var c = cx(); zoomTo(state.zoom / 1.3, c[0], c[1]); };
