@@ -227,6 +227,59 @@ body:not(.sys-daggerheart) .dh-only { display:none !important; }
 .dh-mini { display:block; font-size:0.68rem; color:var(--text-muted); }
 #dhMonstreSelect { width:100%; margin-top:0.3rem; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; }
 #dhMonstreSearch { width:100%; }
+
+/* D&D 5E : fiches de token et initiative */
+body:not(.sys-dnd5) .dnd-only { display:none !important; }
+.dnd-sheet { border:1px solid var(--border); border-radius:10px; padding:0.6rem 0.7rem; margin-bottom:0.75rem; background:rgba(255,255,255,0.03); font-size:0.8rem; }
+.dnd-head { display:flex; align-items:center; justify-content:space-between; gap:0.4rem; margin-bottom:0.3rem; }
+.dnd-head h4 { margin:0; font-size:0.9rem; color:var(--accent); }
+.dnd-pvbar { position:relative; height:20px; border:1px solid var(--border); border-radius:6px; background:rgba(0,0,0,0.35); overflow:hidden; margin:0.3rem 0; }
+.dnd-pvbar i { position:absolute; left:0; top:0; bottom:0; }
+.dnd-pvbar u { position:absolute; top:0; bottom:0; background:#8fb4ff; text-decoration:none; }
+.dnd-pvbar span { position:relative; display:block; text-align:center; font-size:0.72rem; line-height:20px; color:#fff; text-shadow:0 0 3px #000; }
+.dnd-row { display:flex; gap:0.4rem; margin:0.35rem 0; align-items:flex-end; }
+.dnd-champ { flex:1; min-width:0; display:flex; flex-direction:column; gap:2px; }
+.dnd-champ span { font-size:0.62rem; text-transform:uppercase; color:var(--text-muted); }
+.dnd-champ input, #dndMontant { width:100%; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.25rem 0.35rem; font-size:0.85rem; }
+.dnd-montant-row #dndMontant { width:4.5rem; flex:0 0 auto; }
+.dnd-degats { border-color:#ff2a6d; color:#ff5c7a; }
+.dnd-soin { border-color:#05ffa1; color:#05ffa1; }
+.dnd-cases { margin:0.3rem 0 0.5rem; color:var(--text-muted); }
+.dnd-cases b { color:var(--text); }
+.dnd-ini { margin-top:0.5rem; padding-top:0.4rem; border-top:1px dashed var(--border); }
+.dnd-ini-val { margin-bottom:0.3rem; }
+#dndMonstreSelect { width:100%; margin-top:0.3rem; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; }
+#dndMonstreSearch { width:100%; }
+.token-pv { position:absolute; left:0; right:0; top:-9px; height:5px; border-radius:3px; background:rgba(0,0,0,0.6); border:1px solid rgba(0,0,0,0.8); overflow:hidden; pointer-events:none; }
+.token-pv i { position:absolute; left:0; top:0; bottom:0; }
+.token-pv u { position:absolute; top:0; bottom:0; background:#8fb4ff; }
+.token.token-ko { filter:grayscale(1); opacity:0.6; }
+.token-ini { position:absolute; right:-9px; top:-9px; min-width:20px; height:20px; padding:0 4px; border-radius:10px; background:var(--accent); color:var(--bg); font-size:0.7rem; font-weight:700; line-height:20px; text-align:center; pointer-events:none; box-shadow:0 0 6px rgba(0,0,0,0.7); }
+.token.token-tour { outline:3px solid var(--accent-tertiary); outline-offset:3px; animation:iniPulse 1.4s ease-in-out infinite; }
+@keyframes iniPulse { 0%,100% { box-shadow:0 0 6px var(--accent-tertiary); } 50% { box-shadow:0 0 22px var(--accent-tertiary); } }
+.init-panel { position:fixed; right:12px; top:12px; width:290px; max-height:calc(100vh - 80px); z-index:1100; display:none; flex-direction:column; gap:0.4rem; padding:0.6rem 0.7rem; border-radius:12px; border:1px solid var(--accent); background:rgba(10,10,18,0.94); color:var(--text); font-size:0.8rem; box-shadow:var(--glow-cyan), 0 4px 24px rgba(0,0,0,0.6); backdrop-filter:blur(8px); }
+.init-panel.open { display:flex; }
+.init-head { display:flex; align-items:center; gap:0.5rem; }
+.init-head b { color:var(--accent); letter-spacing:0.08em; font-family:var(--font-mono); }
+.init-head span { flex:1; color:var(--text-muted); font-size:0.72rem; }
+.init-x { background:transparent; border:none; color:var(--text-muted); font-size:1.1rem; cursor:pointer; padding:0 0.3rem; }
+.init-x:hover { color:var(--danger); }
+#initList { overflow-y:auto; display:flex; flex-direction:column; gap:3px; min-height:2rem; }
+.init-vide { color:var(--text-muted); font-style:italic; padding:0.3rem 0; }
+.init-row { display:flex; align-items:center; gap:0.4rem; padding:0.2rem 0.35rem; border:1px solid var(--border); border-radius:8px; background:rgba(255,255,255,0.03); }
+.init-row.tour { border-color:var(--accent-tertiary); background:rgba(240,232,0,0.1); }
+.init-row.ko { opacity:0.55; }
+.init-fleche { width:0.8rem; color:var(--accent-tertiary); font-size:0.7rem; }
+.init-val { width:3.6rem; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.15rem 0.25rem; font-size:0.85rem; }
+.init-val-txt { width:2.2rem; text-align:center; font-size:1rem; color:var(--accent); }
+.init-dot { width:14px; height:14px; border-radius:50%; border:2px solid; flex-shrink:0; }
+.init-nom { flex:1; min-width:0; cursor:pointer; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.init-nom small { display:block; color:var(--text-muted); font-size:0.65rem; }
+.init-mj { display:flex; flex-direction:column; gap:0.35rem; border-top:1px solid var(--border); padding-top:0.45rem; }
+.init-btns { display:flex; gap:0.3rem; }
+.init-btns .dh-btn { flex:1; }
+.init-btns select { flex:1; min-width:0; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; font-size:0.75rem; }
+body.mode-joueur .init-mj { display:none !important; }
 /* SESSION EN LIGNE */
 .token.token-cache { opacity:0.45; outline:2px dashed #ff5c7a; outline-offset:2px; }
 body.mode-joueur .toolbar, body.mode-joueur #sidebar, body.mode-joueur #sidebarToggle,
@@ -468,9 +521,11 @@ body.mode-joueur #tokenDetail { display:none !important; }
   </select>
   <div class="toolbar-sep"></div>
   <button class="toolbar-btn" id="btnSession" title="Session en ligne : inviter des joueurs"><span class="btn-text">SESSION</span></button>
+  <button class="toolbar-btn dnd-only" id="btnInit" title="Initiative : ordre de combat des joueurs et des monstres"><span class="btn-text">INITIATIVE</span></button>
   <select id="systemSelect" class="toolbar-btn theme-select" title="Système de jeu de cette carte (active les fonctions propres au système)">
     <option value="generique">SYSTÈME : GÉNÉRIQUE</option>
     <option value="daggerheart">SYSTÈME : DAGGERHEART</option>
+    <option value="dnd5">SYSTÈME : DONJONS &amp; DRAGONS 5E</option>
   </select>
   <div class="toolbar-sep"></div>
   <button class="toolbar-btn" id="btnSaveImage" title="Extraire PNG (Ctrl+S)">💾 <span class="btn-text">EXPORT</span></button>
@@ -541,6 +596,7 @@ body.mode-joueur #tokenDetail { display:none !important; }
       </div>
     </div>
     <div id="tokenDhSheet" class="dh-only"></div>
+    <div id="tokenDndSheet" class="dnd-only"></div>
     <div style="display:flex; gap:0.5rem; margin-bottom:0.75rem;">
       <button class="btn-secondary" id="btnEditToken" style="flex:1; padding:0.4rem; font-size:0.8rem; border-radius:6px; border:1px solid var(--border); background:var(--bg-lighter); color:var(--text); cursor:pointer;">✏️ ÉDITER</button>
       <button class="btn-secondary" id="btnDuplicateToken" title="Ajouter un autre token identique (numéroté) sur la carte" style="flex:0 0 auto; padding:0.4rem 0.7rem; font-size:0.9rem; font-weight:700; border-radius:6px; border:1px solid var(--accent); background:rgba(0,229,255,0.12); color:var(--accent); cursor:pointer;">➕</button>
@@ -718,11 +774,38 @@ body.mode-joueur #tokenDetail { display:none !important; }
       </div>
       <div class="dh-note" id="dhNote"></div>
     </div>
+    <div class="form-group dnd-only" id="tokenDndGroup">
+      <label>Fiche D&amp;D 5e</label>
+      <div class="dh-current" id="tokenDndCurrent">Aucune fiche liée</div>
+      <div class="dh-src-row">
+        <button type="button" class="dh-btn" id="dndBtnMonstre">Monstre du Compendium</button>
+        <button type="button" class="dh-btn" id="dndBtnFiche">Fiche de personnage active</button>
+        <button type="button" class="dh-btn" id="dndBtnFichier">Fichier de fiche...</button>
+        <button type="button" class="dh-btn" id="dndBtnRetirer">Retirer la fiche</button>
+      </div>
+      <input type="file" id="dndFicheFile" accept=".json,application/json" style="display:none;">
+      <div id="dndMonstrePicker" style="display:none;">
+        <input type="text" id="dndMonstreSearch" placeholder="Rechercher un monstre...">
+        <select id="dndMonstreSelect" size="7"></select>
+      </div>
+      <div class="dh-note" id="dndNote"></div>
+    </div>
     <div class="modal-actions">
       <button class="btn-secondary" id="tokenModalCancel">Annuler</button>
       <button class="btn-danger" id="tokenModalDelete" style="display:none;">Supprimer</button>
       <button class="btn-primary" id="tokenModalSave">Enregistrer</button>
     </div>
+  </div>
+</div>
+
+<!-- Initiative (visible par tous) -->
+<div class="init-panel" id="initPanel">
+  <div class="init-head"><b>INITIATIVE</b><span id="initRound">Aucun combat</span><button type="button" class="init-x" data-i="fermer" title="Fermer">&times;</button></div>
+  <div id="initList"></div>
+  <div class="init-mj" id="initMJ">
+    <div class="init-btns"><button type="button" class="dh-btn" data-i="lancer-pj">Joueurs</button><button type="button" class="dh-btn" data-i="lancer-mon">Monstres</button><button type="button" class="dh-btn" data-i="lancer-tous">Tous</button></div>
+    <div class="init-btns"><select id="initAjoutSel"></select><button type="button" class="dh-btn" data-i="ajout">Ajouter</button></div>
+    <div class="init-btns"><button type="button" class="dh-btn" id="initBtnDebut" data-i="debut">Commencer</button><button type="button" class="dh-btn" data-i="suivant">Tour suivant</button><button type="button" class="dh-btn" data-i="fin">Fin</button></div>
   </div>
 </div>
 
@@ -1260,6 +1343,8 @@ function duplicateToken(tokenId){
     y: clamp(src.y+offset, 0, state.mapHeight||src.y+offset)
   };
   if(clone.dh) clone.dh = dhNouvellesCases(clone.dh);
+  if(clone.dnd){ clone.dnd = JSON.parse(JSON.stringify(clone.dnd)); clone.dnd.pv = clone.dnd.pvMax; clone.dnd.pvTemp = 0; }
+  delete clone.ini;
   state.tokens.push(clone);
   state.selectedTokenId = clone.id;
   renderTokens();
@@ -1290,6 +1375,7 @@ function createTokenEl(token){
   label.className = 'token-label';
   label.textContent = token.name;
   el.appendChild(label);
+  if(typeof dndAjouteSurToken==='function') dndAjouteSurToken(el, token);
   el.addEventListener('mousedown', e=>{
     if(window.MODE_JOUEUR){
       // Joueur : seul son propre token se déplace ; sur les autres, le glisser déplace la carte
@@ -1332,6 +1418,7 @@ function renderTokenList(){
       <div class="token-item-info">
         <div class="token-item-name">${token.name}</div>
         ${state.systeme==='daggerheart' && token.dh ? '<span class="dh-mini">'+dhResumeLigne(token.dh)+'</span>' : ''}
+        ${state.systeme==='dnd5' && token.dnd ? '<span class="dh-mini">'+dndResumeLigne(token)+'</span>' : ''}
       </div>
     `;
     item.addEventListener('click', ()=>{
@@ -1341,7 +1428,7 @@ function renderTokenList(){
       showTokenDetail(token.id);
       centerOnToken(token);
       // Un token avec fiche Daggerheart garde la barre latérale ouverte : on y coche les cases en jeu
-      setSidebarCollapsed(!(state.systeme==='daggerheart' && token.dh));
+      setSidebarCollapsed(!((state.systeme==='daggerheart' && token.dh) || (state.systeme==='dnd5')));
       renderTokens();
       renderTokenList();
     });
@@ -1385,6 +1472,7 @@ function showTokenDetail(tid){
     preview.style.backgroundColor = token.fillColor || token.borderColor;
   }
   renderTokenDhSheet(token);
+  renderTokenDndSheet(token);
 }
 function hideTokenDetail(){
   $('tokenDetail').classList.remove('open','full');
@@ -1410,6 +1498,7 @@ function openTokenModal(isEdit, tokenOrPos){
     $('tokenModalSizeVal').textContent = token.size+'px';
     tokenModalImageData = token.image || null;
     tokenModalDh = token.dh || null; dhDernierNomAuto = '';
+    tokenModalDnd = token.dnd || null; dndDernierNomAuto = '';
     $('tokenModalCache').checked = !!token.cache;
     $('tokenModalDelete').style.display = 'block';
     if(token.image){
@@ -1431,6 +1520,7 @@ function openTokenModal(isEdit, tokenOrPos){
     $('tokenModalSizeVal').textContent = '40px';
     tokenModalImageData = null;
     tokenModalDh = null; dhDernierNomAuto = '';
+    tokenModalDnd = null; dndDernierNomAuto = '';
     $('tokenModalCache').checked = false;
     $('tokenModalImage').value = '';
     $('tokenModalDelete').style.display = 'none';
@@ -1438,6 +1528,7 @@ function openTokenModal(isEdit, tokenOrPos){
     $('tokenEditorNoImage').style.display = 'block';
   }
   dhOuvrirModal();
+  dndOuvrirModal();
   $('tokenModalOverlay').classList.add('show');
   $('tokenModalName').focus();
 }
@@ -1454,13 +1545,14 @@ function saveToken(){
       token.fillColor = fillColor; token.size = size;
       if(tokenModalImageData !== undefined) token.image = tokenModalImageData;
       if(tokenModalDh) token.dh = tokenModalDh; else delete token.dh;
+      if(tokenModalDnd) token.dnd = tokenModalDnd; else delete token.dnd;
       if($('tokenModalCache').checked) token.cache = true; else delete token.cache;
     }
     state.editingTokenId = null;
   } else if(state.tempTokenPos){
     state.tokens.push({
       id:genTokenId(), name, x:state.tempTokenPos.x, y:state.tempTokenPos.y,
-      borderColor, fillColor, size, image:tokenModalImageData, dh:tokenModalDh||undefined, cache:$('tokenModalCache').checked||undefined
+      borderColor, fillColor, size, image:tokenModalImageData, dh:tokenModalDh||undefined, dnd:tokenModalDnd||undefined, cache:$('tokenModalCache').checked||undefined
     });
     state.tempTokenPos = null;
   }
@@ -2445,14 +2537,17 @@ function dhEsc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</
 function dhEstMJ(){ try{ return !!(window.DHAcces && window.DHAcces.estMJ()); }catch(e){ return false; } }
 function dhSystemeDe(data){
   if(data && data.systeme) return data.systeme;
+  if(data && Array.isArray(data.tokens) && data.tokens.some(t=>t && t.dnd)) return 'dnd5';
   return (data && Array.isArray(data.tokens) && data.tokens.some(t=>t && t.dh)) ? 'daggerheart' : 'generique';
 }
 function applySysteme(v, persist){
-  state.systeme = (v==='daggerheart') ? 'daggerheart' : 'generique';
+  state.systeme = (v==='daggerheart' || v==='dnd5') ? v : 'generique';
   document.body.classList.toggle('sys-daggerheart', state.systeme==='daggerheart');
+  document.body.classList.toggle('sys-dnd5', state.systeme==='dnd5');
   $('systemSelect').value = state.systeme;
   if(persist!==false) saveToStorage();
   renderTokenList();
+  try{ renderTokens(); }catch(e){}
   if(state.selectedTokenId && $('tokenDetail').classList.contains('open')) showTokenDetail(state.selectedTokenId);
 }
 $('systemSelect').addEventListener('change', e=>applySysteme(e.target.value));
@@ -2641,6 +2736,570 @@ $('tokenDhSheet').addEventListener('click', e=>{
   token.dh = dhDepuisResume(r);
   saveToStorage(); renderTokenList(); renderTokenDhSheet(token);
 });
+
+// ==================== D&D 5e : SYSTÈME, FICHES DE TOKEN ET INITIATIVE ====================
+// Même principe que Daggerheart : ces fonctions ne s'affichent que si le système de la
+// carte est « Donjons & Dragons 5e » (sélecteur de la barre d'outils, enregistré avec la carte).
+// Fiche d'un token : token.dnd = { kind:'pj'|'mon', nom, pvMax, pv, pvTemp, ca, vitesse (en m), init, ... }
+// Initiative d'un token : token.ini = { v, d, tour, rnd }. Tout est porté par les tokens eux-mêmes :
+// l'ordre d'initiative est donc enregistré avec la carte, exporté avec elle et partagé comme les tokens.
+const LS_FICHE_DND = 'fiche_dnd';
+const LS_RESUME_DND = 'dnd-fiche-resume-v1';
+const CASE_M = 1.5;            // une case = 1,5 m
+let tokenModalDnd = null, dndDernierNomAuto = '', dndMonstresListe = null;
+
+function dndEstMJ(){
+  if(window.MODE_JOUEUR) return false;
+  if(!window.DHAcces) return true;      // pas de clé MJ sur cette installation : usage local = MJ
+  return dhEstMJ();
+}
+function dndNum(v, def){ const n = parseFloat(String(v==null?'':v).replace(',','.')); return Number.isFinite(n) ? n : (def==null?0:def); }
+function dndFmt(n){ return String(Math.round(dndNum(n)*100)/100).replace('.',','); }
+function dndSg(n){ n = Math.round(dndNum(n)); return (n>=0?'+':'')+n; }
+function dndCases(m){ return Math.max(0, Math.floor(dndNum(m)/CASE_M + 1e-6)); }
+function dndGarde(t){ return !!(t && t.dnd); }
+
+// ---- lecture tolérante des données de monstre (Compendium / ListeMonstres.json) ----
+function dndCle(o, cles){ if(!o) return null; for(const k of cles){ if(o[k]!=null && o[k]!=='') return o[k]; } return null; }
+function dndPremier(v){
+  if(v==null) return null;
+  if(typeof v==='number') return Number.isFinite(v) ? v : null;
+  if(typeof v==='object'){
+    const k = dndCle(v, ['value','valeur','average','moyenne','avg','val','mod','bonus','base']);
+    return k==null ? null : dndPremier(k);
+  }
+  const m = String(v).replace(',','.').replace(/−/g,'-').match(/-?\d+(?:\.\d+)?/);
+  return m ? parseFloat(m[0]) : null;
+}
+function dndMoyExpr(e){
+  const s = String(e||'').replace(/\s+/g,'').replace(/−/g,'-');
+  if(!/\d+d\d+/i.test(s)) return null;
+  let tot = 0, mm; const re = /([+-]?)(\d+)(?:d(\d+))?/gi;
+  while((mm = re.exec(s))){
+    const sg = mm[1]==='-' ? -1 : 1;
+    tot += sg * (mm[3] ? parseInt(mm[2],10)*((parseInt(mm[3],10)+1)/2) : parseInt(mm[2],10));
+  }
+  return Math.floor(tot);
+}
+function dndVitesseM(v){
+  if(v==null) return null;
+  if(typeof v==='object'){
+    const k = dndCle(v, ['walk','marche','ground','sol','base','value','valeur','speed']);
+    if(k!=null) return dndVitesseM(k);
+    const premier = Object.values(v)[0];
+    return premier==null ? null : dndVitesseM(premier);
+  }
+  const s = String(v).toLowerCase().replace(',','.');
+  const mm = s.match(/(\d+(?:\.\d+)?)\s*(ft|pieds?|pi\b|cases?|sq|m\b|m[eè]tres?)?/);
+  if(!mm) return null;
+  const n = parseFloat(mm[1]), u = mm[2]||'';
+  if(/^(ft|pi)/.test(u)) return Math.round(n*0.3*100)/100;        // 30 pieds = 9 m
+  if(/^(case|sq)/.test(u)) return n*CASE_M;
+  if(/^m/.test(u)) return n;
+  return (n>=5 && n%5===0) ? Math.round(n*0.3*100)/100 : n;       // sans unité : multiple de 5 = pieds
+}
+function dndLireImage(m){
+  const c = [m.thumb, m.sbIllust, m.image, m.img, m.illustration].find(s=>typeof s==='string' && s.length>4);
+  return c || null;
+}
+function dndStatsMonstre(m){
+  const Fg = (typeof Forge!=='undefined') ? Forge : null;
+  const ca0 = ['ac','AC','ca','CA','armorClass','armor_class','classeArmure','classe_armure','armure'];
+  const pv0 = ['hp','HP','pv','PV','hitPoints','hit_points','pointsDeVie','points_de_vie','hpAvg','hpAverage','pvMoyens'];
+  let ca = dndPremier(dndCle(m, ca0));
+  let pv = dndPremier(dndCle(m, pv0));
+  let expr = null;
+  if(Fg && Fg.derive){
+    try{
+      const d = Fg.derive(m);
+      if(d){
+        expr = d.hpExpr || null;
+        if(pv==null) pv = dndPremier(d.hp!=null ? d.hp : (d.hpAvg!=null ? d.hpAvg : d.hpAverage));
+        if(ca==null) ca = dndPremier(d.ac);
+      }
+    }catch(e){}
+  }
+  if(!expr){
+    const raw = dndCle(m, pv0);
+    const sr = (typeof raw==='string') ? raw : (raw && (raw.formula||raw.formule||raw.dice||raw.de));
+    const mm = sr && String(sr).match(/\d+d\d+(?:\s*[+\-−]\s*\d+)?/i);
+    if(mm) expr = mm[0];
+  }
+  if(pv==null && expr) pv = dndMoyExpr(expr);
+  const vit = dndVitesseM(dndCle(m, ['speed','vitesse','Speed','speeds','mouvement','movement']));
+  let init = dndPremier(dndCle(m, ['initiative','init']));
+  if(init==null){
+    const ab = m.abilities || {};
+    const dex = ab.dex!=null ? ab.dex : ab.DEX;
+    let d = (Fg && Fg.mod) ? Fg.mod(dex) : Math.floor(((dndPremier(dex)==null?10:dndPremier(dex))-10)/2);
+    init = Number.isFinite(d) ? d : 0;
+  }
+  return { ca, pv, expr, vit, init, img: dndLireImage(m) };
+}
+function dndDepuisMonstre(m){
+  const s = dndStatsMonstre(m);
+  const pv = Math.max(0, Math.round(s.pv||0));
+  return { kind:'mon', nom:String(m.name||'Monstre'), uid:m.uid||'', fp:(m.cr==null?'':String(m.cr)), type:(m.type?String(m.type):''),
+    pvMax:pv, pv:pv, pvTemp:0, ca:(s.ca==null?null:Math.round(s.ca)), vitesse:(s.vit==null?0:s.vit), init:Math.round(s.init||0), expr:s.expr||'', _img:s.img };
+}
+function dndDepuisResume(r){
+  return { kind:'pj', nom:String(r.nom||''), pvMax:Math.max(0,Math.round(dndNum(r.pvMax))), pv:Math.max(0,Math.round(dndNum(r.pv))),
+    pvTemp:Math.max(0,Math.round(dndNum(r.pvTemp))), ca:(r.ca==null?null:Math.round(dndNum(r.ca))), vitesse:dndNum(r.vitesse), init:Math.round(dndNum(r.init)) };
+}
+function dndLireResumeActif(){
+  try{
+    const r = JSON.parse(localStorage.getItem(LS_RESUME_DND)||'null');
+    if(r && r.v===1) return r;
+  }catch(e){}
+  try{
+    const f = JSON.parse(localStorage.getItem(LS_FICHE_DND)||'null');
+    if(f && f.resume && f.resume.v===1) return f.resume;
+  }catch(e){}
+  return null;
+}
+function dndLireImageActive(){
+  try{ const f = JSON.parse(localStorage.getItem(LS_FICHE_DND)||'null'); return (f && typeof f.img==='string' && f.img) ? f.img : null; }catch(e){ return null; }
+}
+
+// ---- liste des monstres : Compendium (IndexedDB, avec les fiches personnalisées) + ListeMonstres.json ----
+function dndChargerScript(urls, ok){
+  let i = 0;
+  const suite = ()=>{
+    if(i>=urls.length) return ok(false);
+    const sc = document.createElement('script');
+    sc.src = urls[i++];
+    sc.onload = ()=>ok(true);
+    sc.onerror = ()=>{ sc.remove(); suite(); };
+    document.head.appendChild(sc);
+  };
+  suite();
+}
+function dndAvecForge(cb){
+  if(typeof Forge!=='undefined') return cb(true);
+  dndChargerScript(['Asset/JS/forge.js','assets/JS/forge.js'], ok=>cb(ok && typeof Forge!=='undefined'));
+}
+async function dndChargerMonstres(){
+  const liste = [], vus = new Set(); let erreurs = [];
+  const ajoute = (m, perso)=>{
+    if(!m || !m.name) return;
+    const cle = m.uid || ('nom:'+m.name);
+    if(vus.has(cle)) return;
+    vus.add(cle); liste.push({ m, perso });
+  };
+  const ok = await new Promise(res=>dndAvecForge(res));
+  if(ok){
+    try{
+      const tous = await Forge.Store.all('monstres');
+      tous.forEach(m=>ajoute(m, !String(m.uid||'').startsWith('base:')));
+    }catch(e){ erreurs.push('Compendium : '+(e.message||e)); }
+  } else erreurs.push('forge.js introuvable');
+  for(const url of ['Asset/DATA/Monstres/ListeMonstres.json','assets/DATA/Monstres/ListeMonstres.json']){
+    try{
+      const r = await fetch(url, { cache:'no-store' });
+      if(!r.ok) continue;
+      const j = await r.json();
+      const brut = Array.isArray(j) ? j : (j.creatures || j.monstres || []);
+      brut.forEach(c=>{ if(c && typeof c==='object' && !c.uid && c.name) c.uid = 'base:'+String(c.name).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); });
+      let norm = brut;
+      if(ok && Forge.normalise){ try{ const n = Forge.normalise(j); if(n && Array.isArray(n.monstres)) norm = n.monstres; }catch(e){} }
+      norm.forEach(m=>ajoute(m, false));
+      break;
+    }catch(e){ erreurs.push('ListeMonstres.json : '+(e.message||e)); }
+  }
+  liste.sort((x,y)=>String(x.m.name).localeCompare(String(y.m.name),'fr',{sensitivity:'base'}));
+  return { liste, erreurs };
+}
+function dndRemplirMonstres(){
+  const q = ($('dndMonstreSearch').value||'').trim().toLowerCase();
+  const sel = $('dndMonstreSelect');
+  sel.innerHTML = (dndMonstresListe||[])
+    .filter(o=>!q || String(o.m.name).toLowerCase().includes(q))
+    .slice(0, 400)
+    .map(o=>'<option value="'+dhEsc(o.m.uid||('nom:'+o.m.name))+'">'+(o.perso?'★ ':'')+dhEsc(o.m.name)+(o.m.cr!=null&&o.m.cr!==''?' (FP '+dhEsc(o.m.cr)+(o.m.type?' · '+dhEsc(o.m.type):'')+')':'')+'</option>').join('');
+}
+
+// ---- modal token ----
+function dndMajNom(nom){
+  const champ = $('tokenModalName');
+  const v = champ.value.trim();
+  if(!nom) return;
+  if(!v || v===dndDernierNomAuto || v===dhDernierNomAuto){ champ.value = nom; dndDernierNomAuto = nom; }
+}
+function dndPoserImage(src){
+  // l'illustration de la fiche devient l'image du token (modifiable ensuite dans l'éditeur)
+  if(!src) return;
+  tokenModalImageData = src;
+  try{ loadTokenEditorImage(src); }catch(e){}
+}
+function dndMajModal(){
+  const d = tokenModalDnd, el = $('tokenDndCurrent');
+  if(!d) el.textContent = 'Aucune fiche liée';
+  else {
+    const bits = [];
+    if(d.kind==='mon') bits.push('Monstre : '+d.nom+(d.fp!==''&&d.fp!=null?' (FP '+d.fp+')':'')); else bits.push('Personnage : '+(d.nom||'sans nom'));
+    bits.push('PV '+d.pv+'/'+d.pvMax+(d.pvTemp?' (+'+d.pvTemp+' temp.)':''));
+    bits.push('CA '+(d.ca==null?'-':d.ca));
+    bits.push('vitesse '+dndFmt(d.vitesse)+' m = '+dndCases(d.vitesse)+' cases');
+    bits.push('init. '+dndSg(d.init));
+    el.textContent = bits.join(' · ');
+  }
+  const mj = dndEstMJ();
+  $('dndBtnMonstre').disabled = !mj;
+  $('dndBtnMonstre').title = mj ? '' : 'Réservé au MJ';
+  if(!mj) $('dndMonstrePicker').style.display = 'none';
+  if(!$('dndNote').dataset.occupe) $('dndNote').textContent = mj ? '' : 'Le choix d\'un monstre est réservé au MJ.';
+}
+function dndOuvrirModal(){
+  $('dndMonstrePicker').style.display = 'none';
+  $('dndMonstreSearch').value = '';
+  $('dndNote').dataset.occupe = '';
+  dndMajModal();
+}
+function dndFixerFiche(d, img){
+  const brut = d._img; delete d._img;
+  tokenModalDnd = d;
+  dndMajNom(d.nom);
+  dndPoserImage(img || brut);
+  dndMajModal();
+}
+$('dndBtnMonstre').addEventListener('click', async ()=>{
+  if(!dndEstMJ()) return;
+  const picker = $('dndMonstrePicker');
+  if(picker.style.display!=='none'){ picker.style.display = 'none'; return; }
+  const note = $('dndNote');
+  note.dataset.occupe = '1'; note.textContent = 'Chargement du Compendium...';
+  const r = await dndChargerMonstres();
+  dndMonstresListe = r.liste;
+  note.dataset.occupe = '';
+  if(!r.liste.length){ note.textContent = 'Aucun monstre trouvé. '+r.erreurs.join(' / '); return; }
+  note.textContent = r.liste.length+' monstre(s) (★ = fiche personnalisée)';
+  picker.style.display = '';
+  dndRemplirMonstres();
+  $('dndMonstreSearch').focus();
+});
+$('dndMonstreSearch').addEventListener('input', dndRemplirMonstres);
+$('dndMonstreSelect').addEventListener('change', e=>{
+  const o = (dndMonstresListe||[]).find(x=>(x.m.uid||('nom:'+x.m.name))===e.target.value);
+  if(!o) return;
+  dndFixerFiche(dndDepuisMonstre(o.m));
+});
+$('dndBtnFiche').addEventListener('click', ()=>{
+  const r = dndLireResumeActif();
+  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.\nOuvrez d\'abord la fiche de personnage (index), ou importez un fichier de fiche.'); return; }
+  dndFixerFiche(dndDepuisResume(r), dndLireImageActive());
+});
+$('dndBtnFichier').addEventListener('click', ()=>$('dndFicheFile').click());
+$('dndFicheFile').addEventListener('change', e=>{
+  const f = e.target.files[0]; e.target.value = '';
+  if(!f) return;
+  const rd = new FileReader();
+  rd.onload = ev=>{
+    try{
+      const data = JSON.parse(ev.target.result);
+      const r = (data && data.resume && data.resume.v===1) ? data.resume : (data && data.etat && data.etat.resume && data.etat.resume.v===1 ? data.etat.resume : null);
+      if(!r){ alert('Cette sauvegarde ne contient pas le résumé de la fiche.\nOuvrez-la dans la fiche de personnage mise à jour, puis exportez-la à nouveau en JSON.'); return; }
+      dndFixerFiche(dndDepuisResume(r), (typeof data.img==='string' && data.img) ? data.img : null);
+    }catch(err){ alert('Fichier de fiche invalide.'); }
+  };
+  rd.readAsText(f);
+});
+$('dndBtnRetirer').addEventListener('click', ()=>{ tokenModalDnd = null; dndMajModal(); });
+
+// ---- jets ----
+function dndD20(){ return 1 + Math.floor(Math.random()*20); }
+function dndJetExpr(expr){
+  const s = String(expr||'').replace(/\s+/g,'').replace(/−/g,'-');
+  if(!/\d+d\d+/i.test(s)) return null;
+  let tot = 0, mm; const re = /([+-]?)(\d+)(?:d(\d+))?/gi;
+  while((mm = re.exec(s))){
+    const sg = mm[1]==='-' ? -1 : 1;
+    if(mm[3]){ for(let i=0;i<parseInt(mm[2],10);i++) tot += sg*(1+Math.floor(Math.random()*parseInt(mm[3],10))); }
+    else tot += sg*parseInt(mm[2],10);
+  }
+  return Math.max(1, tot);
+}
+
+// ---- fiche dans le panneau de détail du token ----
+function dndBarreHtml(d){
+  const max = Math.max(1, d.pvMax||0);
+  const pct = Math.max(0, Math.min(100, (d.pv/max)*100));
+  const tmp = Math.max(0, Math.min(100-pct, ((d.pvTemp||0)/max)*100));
+  const coul = pct>50 ? '#05ffa1' : pct>25 ? '#ffb347' : '#ff2a6d';
+  return '<div class="dnd-pvbar"><i style="width:'+pct+'%;background:'+coul+'"></i><u style="left:'+pct+'%;width:'+tmp+'%"></u><span>'+d.pv+' / '+d.pvMax+((d.pvTemp||0)?' (+'+d.pvTemp+')':'')+'</span></div>';
+}
+function dndChamp(label, f, v, extra){
+  return '<label class="dnd-champ"><span>'+label+'</span><input type="number" data-f="'+f+'" value="'+dhEsc(v==null?'':v)+'" '+(extra||'')+'></label>';
+}
+function renderTokenDndSheet(token){
+  const box = $('tokenDndSheet');
+  if(!box) return;
+  if(!token){ box.innerHTML = ''; return; }
+  const d = token.dnd, ini = token.ini;
+  let h = '<div class="dnd-sheet">';
+  if(d){
+    h += '<div class="dnd-head"><h4>'+dhEsc(d.nom||token.name)+'</h4><span class="dh-badge">'+(d.kind==='mon'?'Monstre'+(d.fp!==''&&d.fp!=null?' · FP '+dhEsc(d.fp):''):'Personnage')+'</span></div>';
+    h += dndBarreHtml(d);
+    h += '<div class="dnd-row">'+dndChamp('PV','pv',d.pv,'min="0"')+dndChamp('PV max','pvMax',d.pvMax,'min="0"')+dndChamp('PV temp.','pvTemp',d.pvTemp||0,'min="0"')+'</div>';
+    h += '<div class="dnd-row dnd-montant-row"><input type="number" min="0" value="1" id="dndMontant" title="Montant"><button type="button" class="dh-btn dnd-degats" data-act="degats">Dégâts</button><button type="button" class="dh-btn dnd-soin" data-act="soin">Soins</button></div>';
+    h += '<div class="dnd-row">'+dndChamp('CA','ca',d.ca,'')+dndChamp('Vitesse (m)','vitesse',d.vitesse,'step="1.5" min="0"')+dndChamp('Initiative','init',d.init,'')+'</div>';
+    h += '<div class="dnd-cases"><b>'+dndCases(d.vitesse)+' cases</b> de déplacement ('+dndFmt(d.vitesse)+' m, 1 case = 1,5 m)</div>';
+    if(d.kind==='mon' && d.expr) h += '<button type="button" class="dh-btn" data-act="pvroll" title="Tire les points de vie avec les dés du monstre">Lancer les PV ('+dhEsc(d.expr)+')</button> ';
+    if(d.kind==='pj') h += '<button type="button" class="dh-btn" data-act="resync" title="Relit la fiche active de ce navigateur">Resynchroniser avec la fiche active</button>';
+  } else {
+    h += '<div class="dnd-head"><h4>'+dhEsc(token.name)+'</h4></div><div class="dh-note">Aucune fiche D&amp;D liée (« Modifier » pour en importer une).</div>';
+  }
+  h += '<div class="dnd-ini">';
+  if(ini) h += '<div class="dnd-ini-val">Initiative : <b>'+dhEsc(ini.v)+'</b>'+(ini.d!=null?' <small>(d20 '+ini.d+' '+dndSg(ini.v-ini.d)+')</small>':'')+'</div>';
+  h += '<button type="button" class="dh-btn" data-act="iniroll">'+(ini?'Relancer l\'initiative':'Lancer l\'initiative')+'</button> ';
+  h += ini ? '<button type="button" class="dh-btn" data-act="inidel">Retirer du combat</button>' : '<button type="button" class="dh-btn" data-act="iniadd">Ajouter au combat</button>';
+  h += '</div></div>';
+  box.innerHTML = h;
+}
+function dndMajToken(token){
+  saveToStorage(); renderTokens(); renderTokenList();
+  if(token && token.id===state.selectedTokenId && $('tokenDetail').classList.contains('open')) renderTokenDndSheet(token);
+  renderInitiative();
+}
+function dndTokenSel(){ return state.tokens.find(x=>x.id===state.selectedTokenId); }
+$('tokenDndSheet').addEventListener('change', e=>{
+  const t = e.target, token = dndTokenSel();
+  if(!token || !token.dnd || !t.dataset || !t.dataset.f) return;
+  const f = t.dataset.f, d = token.dnd;
+  let v = t.value===''&&f==='ca' ? null : dndNum(t.value);
+  if(f==='vitesse') v = Math.max(0, v); else if(v!=null && f!=='init') v = Math.max(0, Math.round(v)); else if(v!=null) v = Math.round(v);
+  d[f] = v;
+  if(f==='pvMax') d.pv = Math.min(d.pv, d.pvMax);
+  if(f==='pv') d.pv = Math.min(d.pv, d.pvMax);
+  dndMajToken(token);
+});
+$('tokenDndSheet').addEventListener('click', e=>{
+  const b = e.target.closest ? e.target.closest('[data-act]') : null;
+  if(!b) return;
+  const token = dndTokenSel();
+  if(!token) return;
+  const d = token.dnd, act = b.dataset.act;
+  if(act==='degats' || act==='soin'){
+    if(!d) return;
+    const n = Math.max(0, Math.round(dndNum(($('dndMontant')||{}).value)));
+    if(act==='degats'){
+      let reste = n;
+      const t = Math.min(d.pvTemp||0, reste);
+      d.pvTemp = (d.pvTemp||0) - t; reste -= t;
+      d.pv = Math.max(0, d.pv - reste);
+    } else d.pv = Math.min(d.pvMax, d.pv + n);
+    dndMajToken(token);
+  } else if(act==='pvroll'){
+    const r = d && dndJetExpr(d.expr);
+    if(r==null) return;
+    d.pvMax = r; d.pv = r; d.pvTemp = 0;
+    dndMajToken(token);
+  } else if(act==='resync'){
+    const r = dndLireResumeActif();
+    if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.'); return; }
+    if(d.nom && r.nom && d.nom!==r.nom && !confirm('La fiche active est « '+r.nom+' », ce token est « '+d.nom+' ». Remplacer ses données ?')) return;
+    token.dnd = dndDepuisResume(r);
+    dndMajToken(token);
+  } else if(act==='iniroll'){
+    iniLancer(token); dndMajToken(token); iniOuvrir();
+  } else if(act==='iniadd'){
+    iniAjouter(token); dndMajToken(token); iniOuvrir();
+  } else if(act==='inidel'){
+    iniRetirer(token); dndMajToken(token);
+  }
+});
+
+// ---- résumé dans la liste des tokens, barre de PV, pastille d'initiative ----
+function dndResumeLigne(token){
+  const d = token.dnd; if(!d) return '';
+  return dhEsc('PV '+d.pv+'/'+d.pvMax+(d.pvTemp?' (+'+d.pvTemp+')':'')+' · CA '+(d.ca==null?'-':d.ca)+' · '+dndCases(d.vitesse)+' cases'+(token.ini?' · Init '+token.ini.v:''));
+}
+function dndAjouteSurToken(el, token){
+  if(state.systeme!=='dnd5' && !(window.MODE_JOUEUR && (token.dnd || token.ini))) return;
+  const d = token.dnd;
+  if(d && d.pvMax>0 && (!window.MODE_JOUEUR || d.kind==='pj')){
+    const max = d.pvMax, pct = Math.max(0, Math.min(100, d.pv/max*100)), tmp = Math.max(0, Math.min(100-pct, (d.pvTemp||0)/max*100));
+    const bar = document.createElement('div');
+    bar.className = 'token-pv';
+    bar.innerHTML = '<i style="width:'+pct+'%;background:'+(pct>50?'#05ffa1':pct>25?'#ffb347':'#ff2a6d')+'"></i><u style="left:'+pct+'%;width:'+tmp+'%"></u>';
+    el.appendChild(bar);
+    if(d.pv<=0) el.classList.add('token-ko');
+  }
+  if(token.ini){
+    const b = document.createElement('div');
+    b.className = 'token-ini';
+    b.textContent = token.ini.v;
+    el.appendChild(b);
+    if(token.ini.tour) el.classList.add('token-tour');
+  }
+}
+
+// ==================== INITIATIVE ====================
+let iniSigAffichee = '', iniSigPanneau = '', iniMasque = false;
+function iniTokens(){ return state.tokens.filter(t=>t.ini && (!window.MODE_JOUEUR || !t.cache)); }
+function iniTrier(list){
+  return list.slice().sort((a,b)=>
+    (dndNum(b.ini.v)-dndNum(a.ini.v)) ||
+    (dndNum(b.dnd&&b.dnd.init)-dndNum(a.dnd&&a.dnd.init)) ||
+    (state.tokens.indexOf(a)-state.tokens.indexOf(b)));
+}
+function iniTour(){ return state.tokens.find(t=>t.ini && t.ini.tour) || null; }
+function iniRound(){
+  let r = 0; state.tokens.forEach(t=>{ if(t.ini && t.ini.rnd>r) r = t.ini.rnd; });
+  return r || 1;
+}
+function iniLancer(token){
+  const bonus = token.dnd ? dndNum(token.dnd.init) : 0;
+  const d = dndD20();
+  const ancien = token.ini || {};
+  token.ini = { v:d+bonus, d:d, tour:!!ancien.tour, rnd:ancien.rnd || iniRound() };
+}
+function iniAjouter(token){
+  if(token.ini) return;
+  token.ini = { v:dndNum(token.dnd && token.dnd.init), rnd:iniRound() };
+}
+function iniRetirer(token){
+  if(!token.ini) return;
+  if(token.ini.tour){
+    const ordre = iniTrier(state.tokens.filter(t=>t.ini));
+    if(ordre.length>1){
+      const i = ordre.indexOf(token);
+      const suivant = ordre[(i+1)%ordre.length];
+      suivant.ini.tour = true;
+    }
+  }
+  delete token.ini;
+}
+function iniLancerGroupe(genre){
+  const cibles = state.tokens.filter(t=>t.dnd && (genre==='tous' || (genre==='pj' && t.dnd.kind==='pj') || (genre==='mon' && t.dnd.kind==='mon')));
+  if(!cibles.length){ alert(genre==='pj' ? 'Aucun token de personnage avec fiche D&D sur la carte.' : genre==='mon' ? 'Aucun token de monstre avec fiche D&D sur la carte.' : 'Aucun token avec fiche D&D sur la carte.'); return; }
+  if(cibles.some(t=>t.ini) && !confirm('Relancer l\'initiative ? Les valeurs actuelles de ces tokens seront remplacées.')) return;
+  cibles.forEach(iniLancer);
+  iniApres(); iniOuvrir();
+}
+function iniDebut(garderTour){
+  const ordre = iniTrier(state.tokens.filter(t=>t.ini));
+  if(!ordre.length){ alert('Lancez d\'abord l\'initiative (joueurs et monstres).'); return; }
+  const r = garderTour ? iniRound() : 1;
+  state.tokens.forEach(t=>{ if(t.ini){ t.ini.tour = false; t.ini.rnd = r; } });
+  ordre[0].ini.tour = true;
+  iniApres();
+}
+function iniSuivant(){
+  const ordre = iniTrier(state.tokens.filter(t=>t.ini));
+  if(!ordre.length){ alert('Lancez d\'abord l\'initiative (joueurs et monstres).'); return; }
+  const cur = iniTour();
+  if(!cur) return iniDebut(true);
+  const i = ordre.indexOf(cur);
+  let r = iniRound(), j = i+1;
+  if(j>=ordre.length){ j = 0; r++; }
+  state.tokens.forEach(t=>{ if(t.ini){ t.ini.tour = false; t.ini.rnd = r; } });
+  ordre[j].ini.tour = true;
+  iniApres();
+  if(!window.MODE_JOUEUR) centrerSurToken(ordre[j]);
+}
+function iniFin(){
+  if(!state.tokens.some(t=>t.ini)) return;
+  if(!confirm('Terminer le combat et effacer l\'ordre d\'initiative ?')) return;
+  state.tokens.forEach(t=>{ delete t.ini; });
+  iniApres();
+}
+function centrerSurToken(t){ try{ centerOnToken(t); }catch(e){} }
+function iniApres(){
+  saveToStorage(); renderTokens(); renderTokenList(); renderInitiative();
+  const sel = state.tokens.find(x=>x.id===state.selectedTokenId);
+  if(sel && $('tokenDetail').classList.contains('open')) renderTokenDndSheet(sel);
+}
+function iniOuvrir(){ iniMasque = false; $('initPanel').classList.add('open'); renderInitiative(); }
+function iniSignature(){
+  return JSON.stringify(state.tokens.map(t=>[t.id, t.name, t.ini||0, t.cache?1:0, t.dnd?[t.dnd.pv,t.dnd.pvMax,t.dnd.pvTemp,t.dnd.kind]:0]));
+}
+function renderInitiative(){
+  const panel = $('initPanel');
+  if(!panel) return;
+  iniSigAffichee = iniSignature();
+  const mj = !window.MODE_JOUEUR;
+  const ordre = iniTrier(iniTokens());
+  const cur = iniTour();
+  const actif = ordre.length>0;
+  const sigPanneau = iniRound()+'|'+(cur?cur.id:'');
+  if(!mj){
+    // joueur : le panneau s'ouvre tout seul quand un combat est en cours, et se rouvre à chaque changement de tour
+    if(!actif){ panel.classList.remove('open'); iniSigPanneau = ''; return; }
+    if(sigPanneau!==iniSigPanneau){ iniSigPanneau = sigPanneau; iniMasque = false; }
+    panel.classList.toggle('open', !iniMasque);
+  }
+  $('initRound').textContent = actif ? (cur ? 'Round '+iniRound() : 'Round '+iniRound()+' · pas commencé') : 'Aucun combat';
+  const liste = $('initList');
+  if(!actif){
+    liste.innerHTML = '<div class="init-vide">'+(mj ? 'Lancez l\'initiative des joueurs et des monstres, ou ajoutez des tokens depuis leur fiche.' : 'Aucun combat en cours.')+'</div>';
+  } else {
+    liste.innerHTML = ordre.map(t=>{
+      const d = t.dnd;
+      const pvTxt = d && d.pvMax>0 && (mj || d.kind==='pj') ? '<small>PV '+d.pv+'/'+d.pvMax+(d.pvTemp?' (+'+d.pvTemp+')':'')+'</small>' : '';
+      const val = mj ? '<input type="number" step="0.5" class="init-val" data-id="'+dhEsc(t.id)+'" value="'+dhEsc(t.ini.v)+'" title="Valeur d\'initiative (modifiable, ex. 15.5 pour départager)">' : '<b class="init-val-txt">'+dhEsc(t.ini.v)+'</b>';
+      return '<div class="init-row'+(t.ini.tour?' tour':'')+(d&&d.pv<=0?' ko':'')+'" data-id="'+dhEsc(t.id)+'">'+
+        '<span class="init-fleche">'+(t.ini.tour?'&#9654;':'')+'</span>'+val+
+        '<span class="init-dot" style="border-color:'+dhEsc(t.borderColor||'#888')+';background:'+(t.image?'var(--bg-lighter)':dhEsc(t.fillColor||t.borderColor||'#888'))+'"></span>'+
+        '<span class="init-nom" data-id="'+dhEsc(t.id)+'">'+dhEsc(t.name)+(t.cache&&mj?' <small>(caché)</small>':'')+pvTxt+'</span>'+
+        (mj?'<button type="button" class="init-x" data-i="retirer" data-id="'+dhEsc(t.id)+'" title="Retirer du combat">&times;</button>':'')+'</div>';
+    }).join('');
+  }
+  if(mj){
+    const dehors = state.tokens.filter(t=>!t.ini);
+    $('initAjoutSel').innerHTML = '<option value="">Ajouter un token...</option>'+dehors.map(t=>'<option value="'+dhEsc(t.id)+'">'+dhEsc(t.name)+'</option>').join('');
+    $('initBtnDebut').textContent = cur ? 'Recommencer' : 'Commencer';
+  }
+}
+$('initPanel').addEventListener('click', e=>{
+  const t = e.target;
+  const b = t.closest ? t.closest('[data-i]') : null;
+  if(b){
+    const i = b.dataset.i;
+    if(i==='lancer-pj') iniLancerGroupe('pj');
+    else if(i==='lancer-mon') iniLancerGroupe('mon');
+    else if(i==='lancer-tous') iniLancerGroupe('tous');
+    else if(i==='debut'){ if(iniTour() && !confirm('Recommencer au round 1 avec le premier de la liste ?')) return; iniDebut(false); }
+    else if(i==='suivant') iniSuivant();
+    else if(i==='fin') iniFin();
+    else if(i==='fermer'){ if(window.MODE_JOUEUR){ iniMasque = true; } $('initPanel').classList.remove('open'); }
+    else if(i==='ajout'){
+      const id = $('initAjoutSel').value;
+      const tk = state.tokens.find(x=>x.id===id);
+      if(tk){ iniAjouter(tk); iniApres(); }
+    } else if(i==='retirer'){
+      const tk = state.tokens.find(x=>x.id===b.dataset.id);
+      if(tk){ iniRetirer(tk); iniApres(); }
+    }
+    return;
+  }
+  const nom = t.closest ? t.closest('.init-nom') : null;
+  if(nom){
+    const tk = state.tokens.find(x=>x.id===nom.dataset.id);
+    if(!tk) return;
+    if(window.MODE_JOUEUR){ centrerSurToken(tk); return; }
+    state.selectedTokenId = tk.id; state.selectedMarkerId = null;
+    hideMarkerDetail(); showTokenDetail(tk.id); centrerSurToken(tk);
+    renderTokens(); renderTokenList();
+  }
+});
+$('initPanel').addEventListener('change', e=>{
+  const t = e.target;
+  if(!t.classList || !t.classList.contains('init-val')) return;
+  const tk = state.tokens.find(x=>x.id===t.dataset.id);
+  if(!tk || !tk.ini) return;
+  tk.ini.v = dndNum(t.value); delete tk.ini.d;
+  iniApres();
+});
+$('btnInit').addEventListener('click', ()=>{
+  const p = $('initPanel');
+  if(p.classList.contains('open')) p.classList.remove('open'); else iniOuvrir();
+});
+// Le panneau suit les tokens : on le redessine à chaque rendu des tokens (cas de la session en ligne)
+// et, par sécurité, si les tokens ont changé sans passer par un rendu.
+const _renderTokensAvantIni = renderTokens;
+renderTokens = function(){ _renderTokensAvantIni.apply(this, arguments); renderInitiative(); };
+setInterval(()=>{ if(iniSignature()!==iniSigAffichee){ renderInitiative(); if(window.MODE_JOUEUR) renderTokens(); } }, 1000);
+renderInitiative();
 </script>
 <script src="assets/JS/session.js"></script>
 </body>
