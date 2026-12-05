@@ -5,17 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catalogue d'équipement - La petite dague</title>
 <link rel="icon" type="image/svg+xml" href="assets/Image/onglet.svg">
+<link rel="stylesheet" href="assets/CSS/commun.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14162b">
+<link rel="apple-touch-icon" href="assets/Image/icone-apple-180.png">
 <style>
-  /* =========================================================
-     POLICES (chargées localement depuis assets/Font, identique à la fiche)
-     ========================================================= */
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Thin.ttf"); font-weight:100; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Light.ttf"); font-weight:300; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Regular.ttf"); font-weight:400; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-SemiBold.ttf"); font-weight:600; }
-  @font-face{ font-family:"League Spartan"; src:url("assets/Font/LeagueSpartan-ExtraBold.ttf"); font-weight:800; }
-  @font-face{ font-family:"Merriweather"; src:url("assets/Font/Merriweather-Italic.ttf"); font-weight:400; font-style:italic; }
-  @font-face{ font-family:"Merriweather"; src:url("assets/Font/Merriweather-BoldItalic.ttf"); font-weight:700; font-style:italic; }
+  /* Polices : voir assets/CSS/commun.css */
 
   :root{
     --ink:#eeeef7;
@@ -233,6 +228,7 @@
   margin-top: 20px;
   }
 </style>
+<script src="assets/JS/commun.js"></script>
 <script src="assets/JS/acces.js"></script>
 </head>
 <body>
@@ -478,7 +474,7 @@ function rendreEntete(cat){
   cat.colonnes.forEach(col => {
     let fleche = '';
     if(col.tri && etat.tri === col.cle){ fleche = '<span class="fleche">' + (etat.sens === 1 ? '▲' : '▼') + '</span>'; }
-    html += '<th onclick="onTriClic(\'' + cat.id + '\', \'' + col.cle + '\', ' + !!col.tri + ')">' + col.label + fleche + '</th>';
+    html += '<th data-clic="onTriClic(\'' + cat.id + '\', \'' + col.cle + '\', ' + !!col.tri + ')">' + col.label + fleche + '</th>';
   });
   html += '</tr>';
   thead.innerHTML = html;
@@ -668,7 +664,7 @@ function construireOngletCartes(){
     section.id = 'domaine-cartes-' + dom;
     section.style.setProperty('--domaine-color', COULEURS_DOMAINE[dom]);
     section.innerHTML =
-      '<div class="entete-domaine" onclick="onDomaineCartesClic(\'' + dom + '\')" title="Cliquer pour filtrer sur ce domaine">' +
+      '<div class="entete-domaine" data-clic="onDomaineCartesClic(\'' + dom + '\')" title="Cliquer pour filtrer sur ce domaine">' +
         '<div class="illustration">' + domainIconHTML(dom) + '</div>' +
         '<div><h2>' + dom + '</h2><div class="sous-titre" id="sous-titre-cartes-' + dom + '"></div></div>' +
       '</div>' +

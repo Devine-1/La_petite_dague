@@ -249,13 +249,13 @@
   // ============================================================
   var derniereResume = null, canalMJ = null, monId = '', pending = null, ficheSuivie = false, premiereCarte = true, cleCarte = '', imgs = {}, panneau;
   function pidLocal() {
-    var p = null; try { p = localStorage.getItem('dh_session_pid'); } catch (e) {}
-    if (!p) { p = 'p' + alea(12, 'abcdefghijklmnopqrstuvwxyz0123456789'); try { localStorage.setItem('dh_session_pid', p); } catch (e) {} }
+    var p = DH.stockage.lire('dh_session_pid');
+    if (!p) { p = 'p' + alea(12, 'abcdefghijklmnopqrstuvwxyz0123456789'); DH.stockage.ecrire('dh_session_pid', p, true); }
     return p;
   }
   function statut(t, err) { var s = $('sessStatut'); if (s) { s.textContent = t; s.className = 'sess-statut' + (err ? ' err' : ''); } }
   function dire(o) { if (canalMJ) envoyer(canalMJ, o); }
-  function lireResume() { try { var r = JSON.parse(localStorage.getItem(LS_RESUME) || 'null'); return r && r.v === 1 ? r : null; } catch (e) { return null; } }
+  function lireResume() { var r = DH.stockage.lireJSON(LS_RESUME, null); return r && r.v === 1 ? r : null; }
   function appliquerEtat(m) {
     var c = m.carte || {};
     state.gridColor = c.gridColor || state.gridColor; state.gridOpacity = c.gridOpacity != null ? c.gridOpacity : state.gridOpacity;
@@ -276,13 +276,13 @@
       };
       c.surFermeture = function () { canalMJ = null; statut('Déconnecté du MJ : rechargez la page pour vous reconnecter', true); };
       dire({ t: 'hello', pid: pidLocal(), nom: $('sessNom').value.trim() || 'Joueur' });
-      var av = null; try { av = localStorage.getItem('dh_session_avatar'); } catch (e) {}
+      var av = DH.stockage.lire('dh_session_avatar');
       if (av) dire({ t: 'avatar', image: av });
       if (derniereResume) dire({ t: 'fiche', resume: derniereResume });
       else if (ficheSuivie && lireResume()) dire({ t: 'fiche', resume: lireResume() });
     }, function (msg) { statut(msg, true); });
   }
-  function envoyerFiche(r) { if (!r) { alert('Aucune fiche trouvée.\nRejoignez plutôt la session avec le bouton « Rejoindre » de votre fiche, ou importez un fichier de fiche.'); return; } dire({ t: 'fiche', resume: r }); }
+  function envoyerFiche(r) { if (!r) { DH.alerte('Aucune fiche trouvée.\nRejoignez plutôt la session avec le bouton « Rejoindre » de votre fiche, ou importez un fichier de fiche.'); return; } dire({ t: 'fiche', resume: r }); }
   function initJoueur() {
     document.body.classList.add('mode-joueur');
     setSidebarCollapsed(true);
@@ -299,15 +299,17 @@
       '<div class="sess-btns"><button id="sessZ1">+</button><button id="sessZ2">−</button><button id="sessZ0">⌂</button></div><input type="file" id="sessFile" accept=".json,application/json" style="display:none">';
     panneau.querySelector('b').textContent = CODE_URL;
     document.body.appendChild(panneau);
-    var nom = $('sessNom'); try { nom.value = localStorage.getItem('dh_session_nom') || ''; } catch (e) {}
-    nom.addEventListener('change', function () { try { localStorage.setItem('dh_session_nom', nom.value.trim()); } catch (e) {} dire({ t: 'hello', pid: pidLocal(), nom: nom.value.trim() || 'Joueur' }); });
+    var nom = $('sessNom'); nom.value = DH.stockage.lire('dh_session_nom') || '';
+    nom.addEventListener('change', function () { DH.stockage.ecrire('dh_session_nom', nom.value.trim(), true); dire({ t: 'hello', pid: pidLocal(), nom: nom.value.trim() || 'Joueur' }); });
     $('sessFiche').onclick = function () { ficheSuivie = true; envoyerFiche(lireResume()); };
     $('sessFichier').onclick = function () { $('sessFile').click(); };
     $('sessFile').onchange = function (e) {
       var f = e.target.files[0]; e.target.value = ''; if (!f) return;
-      var rd = new FileReader();
-      rd.onload = function (ev) { try { var d = JSON.parse(ev.target.result); var r = d && d.etat && d.etat.resume; if (!r || r.v !== 1) { alert('Cette sauvegarde ne contient pas le résumé de fiche.\nOuvrez-la dans la fiche mise à jour, puis sauvegardez-la à nouveau.'); return; } ficheSuivie = false; envoyerFiche(r); } catch (err) { alert('Fichier de fiche invalide.'); } };
-      rd.readAsText(f);
+      DH.lireJSONFichier(f, function (d) {
+        var r = d && d.etat && d.etat.resume;
+        if (!r || r.v !== 1) { DH.alerte('Cette sauvegarde ne contient pas le résumé de fiche.\nOuvrez-la dans la fiche mise à jour, puis sauvegardez-la à nouveau.'); return; }
+        ficheSuivie = false; envoyerFiche(r);
+      }, function () { DH.alerte('Fichier de fiche invalide.'); }, { englober: true });
     };
     // Image du token : recadrée en carré 128 px, gardée sur cet appareil et envoyée au MJ
     $('sessImg').onclick = function () { $('sessImgFile').click(); };
@@ -321,11 +323,11 @@
           var side = Math.min(im.width, im.height);
           cv.getContext('2d').drawImage(im, (im.width - side) / 2, (im.height - side) / 2, side, side, 0, 0, 128, 128);
           var data = cv.toDataURL('image/png');
-          try { localStorage.setItem('dh_session_avatar', data); } catch (err) {}
+          DH.stockage.ecrire('dh_session_avatar', data);
           dire({ t: 'avatar', image: data });
           $('sessImg').textContent = 'Changer l\'image du token';
         };
-        im.onerror = function () { alert('Image illisible.'); };
+        im.onerror = function () { DH.alerte('Image illisible.'); };
         im.src = ev.target.result;
       };
       rd.readAsDataURL(f);

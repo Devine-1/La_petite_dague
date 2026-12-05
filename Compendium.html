@@ -5,17 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Compendium - La petite dague</title>
 <link rel="icon" type="image/svg+xml" href="assets/Image/onglet.svg">
+<link rel="stylesheet" href="assets/CSS/commun.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14162b">
+<link rel="apple-touch-icon" href="assets/Image/icone-apple-180.png">
 <style>
-  /* =========================================================
-     POLICES (identiques au reste de l'outil, chargées depuis assets/Font)
-     ========================================================= */
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Thin.ttf"); font-weight:100; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Light.ttf"); font-weight:300; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Regular.ttf"); font-weight:400; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-SemiBold.ttf"); font-weight:600; }
-  @font-face{ font-family:"League Spartan"; src:url("assets/Font/LeagueSpartan-ExtraBold.ttf"); font-weight:800; }
-  @font-face{ font-family:"Merriweather"; src:url("assets/Font/Merriweather-Italic.ttf"); font-weight:400; font-style:italic; }
-  @font-face{ font-family:"Merriweather"; src:url("assets/Font/Merriweather-BoldItalic.ttf"); font-weight:700; font-style:italic; }
+  /* Polices : voir assets/CSS/commun.css */
 
   :root{
     --ink:#eeeef7;
@@ -279,6 +274,7 @@
   margin-top: 20px;
   }
 </style>
+<script src="assets/JS/commun.js"></script>
 <script src="assets/JS/acces.js"></script>
 </head>
 <body>
@@ -294,10 +290,10 @@
   </nav>
   <h1 class="bandeau-titre">Compendium</h1>
   <div class="bandeau-groupe">
-    <button type="button" class="bandeau-btn" onclick="ouvrirEditeur(null)">Nouvel adversaire…</button>
+    <button type="button" class="bandeau-btn" data-clic="ouvrirEditeur(null)">Nouvel adversaire…</button>
     <div class="bandeau-separateur"></div>
-    <button type="button" class="bandeau-btn" onclick="sauvegarderBestiaire()">Sauvegarder un lot…</button>
-    <button type="button" class="bandeau-btn" onclick="document.getElementById('bestiaire-load-input').click()">Charger un fichier</button>
+    <button type="button" class="bandeau-btn" data-clic="sauvegarderBestiaire()">Sauvegarder un lot…</button>
+    <button type="button" class="bandeau-btn" data-clic="document.getElementById('bestiaire-load-input').click()">Charger un fichier</button>
     <input type="file" id="bestiaire-load-input" accept="application/json,.json" style="display:none;" onchange="chargerBestiaireFichier(this)">
   </div>
 </div>
@@ -335,9 +331,9 @@
       <div class="peur-header">
         <h2>Peur</h2>
         <div class="peur-controles">
-          <button type="button" class="ronde-btn" onclick="ajusterPeur(-1)" title="-1">&minus;</button>
+          <button type="button" class="ronde-btn" data-clic="ajusterPeur(-1)" title="-1">&minus;</button>
           <span class="peur-valeur" id="peur-valeur-texte">0 / 12</span>
-          <button type="button" class="ronde-btn" onclick="ajusterPeur(1)" title="+1">+</button>
+          <button type="button" class="ronde-btn" data-clic="ajusterPeur(1)" title="+1">+</button>
         </div>
       </div>
       <div class="peur-track" id="peur-track"></div>
@@ -349,7 +345,7 @@
       <div class="cdr-form">
         <input type="text" id="cdr-label-input" placeholder="nom (ex : effondrement)" onkeydown="if(event.key==='Enter'){ document.getElementById('cdr-valeur-input').focus(); }">
         <input type="number" id="cdr-valeur-input" placeholder="valeur" min="0" onkeydown="if(event.key==='Enter'){ ajouterCompteARebours(); }">
-        <button type="button" class="btn" onclick="ajouterCompteARebours()">+ ajouter</button>
+        <button type="button" class="btn" data-clic="ajouterCompteARebours()">+ ajouter</button>
       </div>
       <div class="cdr-liste" id="cdr-liste">
         <div class="cdr-vide">Aucun compte à rebours actif.</div>
@@ -364,16 +360,16 @@
         <input type="number" id="dice-mod-base" value="0" readonly>
         <label>+ bonus</label>
         <input type="number" id="dice-mod-bonus" value="0">
-        <button type="button" class="dice-roll-btn" onclick="lancerAttaqueCourante()">d20 attaque</button>
+        <button type="button" class="dice-roll-btn" data-clic="lancerAttaqueCourante()">d20 attaque</button>
       </div>
       <div class="dice-custom-row">
         <input type="text" id="dice-custom-input" placeholder="jet perso : 1d8, d6+1, d8;2d6+1" onkeydown="if(event.key==='Enter'){ lancerDesPersonnalises(); }">
-        <button type="button" class="dice-roll-btn" onclick="lancerDesPersonnalises()">lancer</button>
+        <button type="button" class="dice-roll-btn" data-clic="lancerDesPersonnalises()">lancer</button>
       </div>
       <div class="dice-history" id="dice-history">
         <div class="dice-vide">Aucun jet pour l'instant.</div>
       </div>
-      <button type="button" class="btn" onclick="viderHistoriqueDes()" style="align-self:flex-start;">vider l'historique</button>
+      <button type="button" class="btn" data-clic="viderHistoriqueDes()" style="align-self:flex-start;">vider l'historique</button>
     </div>
 
   </div>
@@ -383,7 +379,7 @@
 <!-- MODALE ÉDITEUR D'ADVERSAIRE -->
 <div class="modal-overlay" id="modal-editeur">
   <div class="modal-box">
-    <button type="button" class="modal-close-btn" onclick="fermerModales()">×</button>
+    <button type="button" class="modal-close-btn" data-clic="fermerModales()">×</button>
     <h2 class="modal-title" id="editeur-titre">Nouvel adversaire</h2>
     <input type="hidden" id="edit-id">
     <div class="ligne-4">
@@ -409,12 +405,12 @@
     <div class="champ">
       <label>aptitudes</label>
       <div id="edit-aptitudes-liste"></div>
-      <button type="button" class="btn" onclick="ajouterLigneAptitude()">+ ajouter une aptitude</button>
+      <button type="button" class="btn" data-clic="ajouterLigneAptitude()">+ ajouter une aptitude</button>
     </div>
     <div class="modal-actions">
-      <button type="button" class="btn btn-primaire" onclick="validerEditeur()">Enregistrer</button>
-      <button type="button" class="btn" onclick="fermerModales()">Annuler</button>
-      <button type="button" class="btn danger" id="btn-supprimer-adv" style="display:none;" onclick="supprimerDepuisEditeur()">Supprimer cet adversaire</button>
+      <button type="button" class="btn btn-primaire" data-clic="validerEditeur()">Enregistrer</button>
+      <button type="button" class="btn" data-clic="fermerModales()">Annuler</button>
+      <button type="button" class="btn danger" id="btn-supprimer-adv" style="display:none;" data-clic="supprimerDepuisEditeur()">Supprimer cet adversaire</button>
     </div>
   </div>
 </div>
@@ -422,17 +418,17 @@
 <!-- MODALE EXPORT (choix des créatures à sauvegarder dans un lot) -->
 <div class="modal-overlay" id="modal-export">
   <div class="modal-box">
-    <button type="button" class="modal-close-btn" onclick="fermerModales()">×</button>
+    <button type="button" class="modal-close-btn" data-clic="fermerModales()">×</button>
     <h2 class="modal-title">Sauvegarder un lot de créatures</h2>
     <div class="champ"><label>nom du fichier</label><input type="text" id="export-filename"></div>
     <div class="modal-actions" style="margin-top:0; border-top:none; padding-top:0;">
-      <button type="button" class="btn" onclick="toutCocherExport(true)">tout cocher</button>
-      <button type="button" class="btn" onclick="toutCocherExport(false)">tout décocher</button>
+      <button type="button" class="btn" data-clic="toutCocherExport(true)">tout cocher</button>
+      <button type="button" class="btn" data-clic="toutCocherExport(false)">tout décocher</button>
     </div>
     <div id="export-liste" style="margin-top:10px; display:flex; flex-direction:column; gap:6px; max-height:40vh; overflow-y:auto;"></div>
     <div class="modal-actions">
-      <button type="button" class="btn btn-primaire" onclick="lancerExportSelection()">Exporter la sélection</button>
-      <button type="button" class="btn" onclick="fermerModales()">Annuler</button>
+      <button type="button" class="btn btn-primaire" data-clic="lancerExportSelection()">Exporter la sélection</button>
+      <button type="button" class="btn" data-clic="fermerModales()">Annuler</button>
     </div>
   </div>
   
@@ -477,12 +473,7 @@ function genererId(nom){
   return id;
 }
 
-function escapeHtml(t){
-  if(t===undefined || t===null) return '';
-  const d = document.createElement('div');
-  d.textContent = String(t);
-  return d.innerHTML;
-}
+function escapeHtml(t){ return DH.esc(t); }
 
 function attrSafe(t){
   return String(t||'').replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/"/g,'&quot;');
@@ -549,7 +540,7 @@ function renderListe(){
       dernierPalier = a.palier;
     }
     const actif = a.id === adversaireCourantId ? ' active' : '';
-    html += '<button type="button" class="adv-item' + actif + '" onclick="selectionnerAdversaire(\'' + a.id + '\')">' +
+    html += '<button type="button" class="adv-item' + actif + '" data-clic="selectionnerAdversaire(\'' + a.id + '\')">' +
       '<span class="adv-item-nom">' + escapeHtml(a.nom) + '</span>' +
       '<span class="adv-item-meta">Palier ' + a.palier + ' &middot; ' + escapeHtml(a.type||'') + '</span>' +
       '</button>';
@@ -596,7 +587,7 @@ function enrichirTexteAvecDes(texte, contexteNom){
     if(motType){ type = motType.toLowerCase().startsWith('mag') ? 'mag' : 'phy'; }
     const exprPropre = expr.replace(/\s+/g,'');
     const cls = type ? (' ' + type) : '';
-    return '<button type="button" class="des-inline' + cls + '" onclick="lancerDegatsExpression(\'' + exprPropre + '\', \'' + type + '\', \'' + label + '\')">' + expr + '</button>' + (suite||'');
+    return '<button type="button" class="des-inline' + cls + '" data-clic="lancerDegatsExpression(\'' + exprPropre + '\', \'' + type + '\', \'' + label + '\')">' + expr + '</button>' + (suite||'');
   });
 }
 
@@ -680,7 +671,7 @@ function renderPeur(){
   if(!track) return;
   let html = '';
   for(let i=0;i<PEUR_MAX;i++){
-    html += '<div class="peur-box' + (i < peurNiveau ? ' filled' : '') + '" onclick="clicCasePeur(' + i + ')"></div>';
+    html += '<div class="peur-box' + (i < peurNiveau ? ' filled' : '') + '" data-clic="clicCasePeur(' + i + ')"></div>';
   }
   track.innerHTML = html;
   const texte = document.getElementById('peur-valeur-texte');
@@ -726,10 +717,10 @@ function renderComptesARebours(){
     return '<div class="cdr-item' + (c.valeur === 0 ? ' cdr-item-zero' : '') + '">' +
       '<span class="cdr-item-label" title="' + attrSafe(c.label) + '">' + escapeHtml(c.label) + '</span>' +
       '<div class="cdr-item-controls">' +
-        '<button type="button" class="ronde-btn" onclick="ajusterCompteARebours(\'' + c.id + '\', -1)" title="-1">&minus;</button>' +
+        '<button type="button" class="ronde-btn" data-clic="ajusterCompteARebours(\'' + c.id + '\', -1)" title="-1">&minus;</button>' +
         '<span class="cdr-item-valeur">' + c.valeur + '</span>' +
-        '<button type="button" class="ronde-btn" onclick="ajusterCompteARebours(\'' + c.id + '\', 1)" title="+1">+</button>' +
-        '<button type="button" class="cdr-item-remove" onclick="retirerCompteARebours(\'' + c.id + '\')" title="Retirer">&times;</button>' +
+        '<button type="button" class="ronde-btn" data-clic="ajusterCompteARebours(\'' + c.id + '\', 1)" title="+1">+</button>' +
+        '<button type="button" class="cdr-item-remove" data-clic="retirerCompteARebours(\'' + c.id + '\')" title="Retirer">&times;</button>' +
       '</div></div>';
   }).join('');
 }
@@ -753,9 +744,9 @@ function renderStatBlock(){
   let html = '<div class="glass stat-block">';
   html += '<div class="sb-header"><h2 class="sb-nom">' + escapeHtml(adv.nom) + (estCustom ? ' <span style="font-size:.6em; color:var(--muted);">[perso]</span>' : '') + '</h2>';
   const boutonsAction = estCustom
-    ? ('<button type="button" class="sb-btn" onclick="ouvrirEditeur(\'' + adv.id + '\')">modifier</button>' +
-       '<button type="button" class="sb-btn" onclick="ouvrirEditeur(\'' + adv.id + '\', true)">dupliquer</button>')
-    : ('<button type="button" class="sb-btn" onclick="ouvrirEditeur(\'' + adv.id + '\', true)">dupliquer pour personnaliser</button>');
+    ? ('<button type="button" class="sb-btn" data-clic="ouvrirEditeur(\'' + adv.id + '\')">modifier</button>' +
+       '<button type="button" class="sb-btn" data-clic="ouvrirEditeur(\'' + adv.id + '\', true)">dupliquer</button>')
+    : ('<button type="button" class="sb-btn" data-clic="ouvrirEditeur(\'' + adv.id + '\', true)">dupliquer pour personnaliser</button>');
   html += '<div class="sb-actions">' + boutonsAction + '</div></div>';
   html += '<div class="sb-badges"><span class="badge badge-palier">Palier ' + adv.palier + '</span><span class="badge">' + escapeHtml(adv.type||'') + '</span>' + (adv.categorie ? '<span class="badge badge-categorie">' + escapeHtml(adv.categorie) + '</span>' : '') + '</div>';
   if(adv.description) html += '<div class="sb-desc">' + escapeHtml(adv.description) + '</div>';
@@ -773,14 +764,14 @@ function renderStatBlock(){
   html += '<div><div class="sb-track-label">stress</div><div class="sb-track-boxes">' + genererCasesTrack(adv.id, 'stress', adv.stress||0) + '</div></div>';
   html += '</div>';
   html += '<div class="sb-instances" id="sb-instances"></div>';
-  html += '<button type="button" class="sb-add-instance-btn" onclick="ajouterInstanceCreature()">+ ajouter une cr&eacute;ature identique</button>';
+  html += '<button type="button" class="sb-add-instance-btn" data-clic="ajouterInstanceCreature()">+ ajouter une cr&eacute;ature identique</button>';
 
   if(adv.attaqueStandard){
     html += '<div class="sb-attaque"><div class="sb-attaque-texte"><b>Attaque standard :</b> ' + escapeHtml(adv.attaqueStandard) + '</div>';
     if(attStd){
       const cls = attStd.type ? (' ' + attStd.type) : '';
       const labelAtt = attrSafe(adv.nom) + ' \u2014 attaque standard';
-      html += '<button type="button" class="dice-roll-btn' + cls + '" style="background:var(--paper-2); color:var(--ink);" onclick="lancerDegatsExpression(\'' + attStd.expr + '\', \'' + attStd.type + '\', \'' + labelAtt + '\')">lancer ' + attStd.expr + '</button>';
+      html += '<button type="button" class="dice-roll-btn' + cls + '" style="background:var(--paper-2); color:var(--ink);" data-clic="lancerDegatsExpression(\'' + attStd.expr + '\', \'' + attStd.type + '\', \'' + labelAtt + '\')">lancer ' + attStd.expr + '</button>';
     }
     html += '</div>';
   }
@@ -807,7 +798,7 @@ function renderStatBlock(){
 function genererCasesTrack(advId, champ, max){
   let html = '';
   for(let i=0;i<max;i++){
-    html += '<div class="track-box" onclick="toggleCase(this)"></div>';
+    html += '<div class="track-box" data-clic="toggleCase(this)"></div>';
   }
   return html;
 }
@@ -827,7 +818,7 @@ function ajouterInstanceCreature(){
   div.className = 'sb-instance';
   div.innerHTML =
     '<div class="sb-instance-header"><span class="sb-instance-label">Cr&eacute;ature ' + numero + '</span>' +
-    '<button type="button" class="sb-instance-remove" onclick="this.closest(\'.sb-instance\').remove()" title="Retirer cette cr&eacute;ature">&times;</button></div>' +
+    '<button type="button" class="sb-instance-remove" data-clic="this.closest(\'.sb-instance\').remove()" title="Retirer cette cr&eacute;ature">&times;</button></div>' +
     '<div class="sb-tracks">' +
       '<div><div class="sb-track-label">blessure</div><div class="sb-track-boxes">' + genererCasesTrack(adv.id, 'blessure', adv.blessure||0) + '</div></div>' +
       '<div><div class="sb-track-label">stress</div><div class="sb-track-boxes">' + genererCasesTrack(adv.id, 'stress', adv.stress||0) + '</div></div>' +
@@ -843,7 +834,7 @@ function ajouterLigneAptitude(nom, tag, texte){
   const div = document.createElement('div');
   div.className = 'aptitude-edit-row';
   div.innerHTML =
-    '<button type="button" class="retirer-apt" onclick="this.parentElement.remove()">&times;</button>' +
+    '<button type="button" class="retirer-apt" data-clic="this.parentElement.remove()">&times;</button>' +
     '<div class="ligne-2">' +
       '<div class="champ"><label>nom</label><input type="text" class="apt-nom" value="' + escapeHtml(nom||'') + '"></div>' +
       '<div class="champ"><label>type (action / passive / r&eacute;action&hellip;)</label><input type="text" class="apt-tag" value="' + escapeHtml(tag||'') + '"></div>' +
@@ -900,7 +891,7 @@ function lireAptitudesDepuisEditeur(){
 
 function validerEditeur(){
   const nom = document.getElementById('edit-nom').value.trim();
-  if(!nom){ alert('Le nom est obligatoire.'); return; }
+  if(!nom){ DH.alerte('Le nom est obligatoire.'); return; }
   const idExistant = document.getElementById('edit-id').value;
   const obj = {
     id: idExistant || genererId(nom),
@@ -932,10 +923,10 @@ function validerEditeur(){
   planifierSauvegardeAutoCompendium();
 }
 
-function supprimerDepuisEditeur(){
+async function supprimerDepuisEditeur(){
   const id = document.getElementById('edit-id').value;
   if(!id) return;
-  if(!confirm('Supprimer d\u00e9finitivement cet adversaire personnalis\u00e9 ?')) return;
+  if(!(await DH.confirmer('Supprimer d\u00e9finitivement cet adversaire personnalis\u00e9 ?', { titre:'Supprimer', oui:'supprimer', danger:true }))) return;
   bestiaireCustom = bestiaireCustom.filter(c => c.id !== id);
   if(adversaireCourantId === id) adversaireCourantId = null;
   fermerModales();
@@ -986,48 +977,32 @@ function lancerExportSelection(){
       if(bestiaireCustom[idx]) selection.push(bestiaireCustom[idx]);
     }
   });
-  if(selection.length === 0){ alert('Aucune créature sélectionnée.'); return; }
+  if(selection.length === 0){ DH.alerte('Aucune créature sélectionnée.'); return; }
 
   let filename = document.getElementById('export-filename').value.trim();
-  if(!filename) filename = 'lot-de-creatures_' + new Date().toISOString().slice(0,10);
+  if(!filename) filename = 'lot-de-creatures_' + DH.dateDuJour();
   if(filename.indexOf('.') === -1) filename += '.json';
 
   const data = { version:'1.0', source:'bestiaire-daggerheart', creatures: selection };
-  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = filename;
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
+  DH.telechargerJSON(data, filename);
   fermerModales();
 }
 
 function chargerBestiaireFichier(input){
-  const fichier = input.files[0];
-  if(!fichier) return;
-  const reader = new FileReader();
-  reader.onload = function(e){
-    try{
-      const data = JSON.parse(e.target.result);
-      const liste = Array.isArray(data) ? data : (data.creatures || data.adversaires || []);
-      liste.forEach(function(adv){
-        const index = bestiaireCustom.findIndex(c => c.id === adv.id);
-        if(index >= 0) bestiaireCustom[index] = adv;
-        else bestiaireCustom.push(adv);
-      });
-      peuplerFiltres();
-      renderListe();
-      planifierSauvegardeAutoCompendium();
-      alert(liste.length + ' créature(s) chargée(s).');
-    } catch(err){
-      alert("Ce fichier n'est pas un lot de créatures JSON valide.");
-    }
-    input.value = '';
-  };
-  reader.readAsText(fichier);
+  DH.lireJSONFichier(input, function(data){
+    const liste = Array.isArray(data) ? data : (data.creatures || data.adversaires || []);
+    liste.forEach(function(adv){
+      const index = bestiaireCustom.findIndex(c => c.id === adv.id);
+      if(index >= 0) bestiaireCustom[index] = adv;
+      else bestiaireCustom.push(adv);
+    });
+    peuplerFiltres();
+    renderListe();
+    planifierSauvegardeAutoCompendium();
+    DH.toast(liste.length + ' créature(s) chargée(s).');
+  }, function(){
+    DH.alerte("Ce fichier n'est pas un lot de créatures JSON valide.");
+  }, { englober:true });
 }
 
 // ============================================================
@@ -1038,21 +1013,18 @@ let autoSaveCompendiumTimer = null;
 function planifierSauvegardeAutoCompendium(){
   clearTimeout(autoSaveCompendiumTimer);
   autoSaveCompendiumTimer = setTimeout(function(){
-    try{
-      localStorage.setItem(LS_CLE_COMPENDIUM, JSON.stringify({
-        bestiaireCustom: bestiaireCustom,
-        etat: etat,
-        adversaireCourantId: adversaireCourantId,
-        peurNiveau: peurNiveau,
-        comptesARebours: comptesARebours
-      }));
-    }catch(e){ /* stockage indisponible : on ignore silencieusement */ }
+    // Si l'écriture échoue, commun.js prévient l'utilisateur par un message discret.
+    DH.stockage.ecrireJSON(LS_CLE_COMPENDIUM, {
+      bestiaireCustom: bestiaireCustom,
+      etat: etat,
+      adversaireCourantId: adversaireCourantId,
+      peurNiveau: peurNiveau,
+      comptesARebours: comptesARebours
+    });
   }, 400);
 }
 function restaurerCompendiumAuto(){
-  let brut;
-  try{ brut = localStorage.getItem(LS_CLE_COMPENDIUM); }
-  catch(e){ return; }
+  const brut = DH.stockage.lire(LS_CLE_COMPENDIUM);
   if(!brut) return;
   try{
     const data = JSON.parse(brut);
@@ -1064,9 +1036,9 @@ function restaurerCompendiumAuto(){
     comptesARebours = Array.isArray(data.comptesARebours) ? data.comptesARebours : [];
   }catch(e){ /* sauvegarde corrompue : on ignore */ }
 }
-function viderCompendiumAuto(){
-  if(!confirm('Effacer les créatures personnalisées sauvegardées et repartir d\'un compendium vierge ?')) return;
-  try{ localStorage.removeItem(LS_CLE_COMPENDIUM); }catch(e){}
+async function viderCompendiumAuto(){
+  if(!(await DH.confirmer('Effacer les créatures personnalisées sauvegardées et repartir d\'un compendium vierge ?', { titre:'Nouveau compendium', oui:'effacer', danger:true }))) return;
+  DH.stockage.supprimer(LS_CLE_COMPENDIUM);
   location.reload();
 }
 

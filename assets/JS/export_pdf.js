@@ -3,7 +3,8 @@
  * Exporte la fiche de personnage (index.html) vers le formulaire PDF
  * compact (2 pages A4, champs restant modifiables).
  *
- * Dépendances (à charger avant ce fichier) :
+ * Dépendances, chargées À LA DEMANDE (au premier clic sur « Export PDF »,
+ * donc absentes du chargement initial de la page, environ 800 Ko) :
  *   assets/JS/pdf-lib.min.js        (bibliothèque pdf-lib)
  *   assets/JS/fiche_pdf_modele.js   (modèle PDF encodé en base64)
  *
@@ -11,6 +12,43 @@
  * ============================================================ */
 (function () {
   "use strict";
+
+  // ---------- chargement à la demande des dépendances ----------
+  var DOSSIER_JS =
+    document.currentScript && document.currentScript.src
+      ? document.currentScript.src.replace(/[^\/]*$/, "")
+      : "assets/JS/";
+  var promesseDependances = null;
+
+  function chargerScript(nom) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = DOSSIER_JS + nom;
+      s.onload = resolve;
+      s.onerror = function () {
+        reject(new Error("assets/JS/" + nom + " est introuvable."));
+      };
+      document.head.appendChild(s);
+    });
+  }
+
+  function chargerDependances() {
+    if (window.PDFLib && window.FICHE_PDF_MODELE_B64) return Promise.resolve();
+    if (!promesseDependances) {
+      promesseDependances = Promise.all([
+        window.PDFLib ? null : chargerScript("pdf-lib.min.js"),
+        window.FICHE_PDF_MODELE_B64 ? null : chargerScript("fiche_pdf_modele.js"),
+      ]).then(function () {
+        if (!window.PDFLib || !window.FICHE_PDF_MODELE_B64)
+          throw new Error("les fichiers de l'export PDF n'ont pas pu être lus.");
+      });
+      // en cas d'échec (hors ligne, fichier absent), on autorise un nouvel essai
+      promesseDependances.catch(function () {
+        promesseDependances = null;
+      });
+    }
+    return promesseDependances;
+  }
 
   // ---------- petits utilitaires de lecture du DOM ----------
   function $(id) {
@@ -392,17 +430,12 @@
     return bytes;
   }
   function slug(txt) {
-    var s = String(txt || "")
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "");
-    return s || "personnage";
+    return DH.slug(txt, "personnage");
   }
 
   // ---------- génération du PDF ----------
   async function genererPDF() {
+    await chargerDependances();
     var PDFDocument = PDFLib.PDFDocument;
     var StandardFonts = PDFLib.StandardFonts;
     var doc = await PDFDocument.load(base64ToBytes(window.FICHE_PDF_MODELE_B64));
@@ -462,30 +495,32 @@
     return { octets: octets, nom: data.T.nom };
   }
 
+  var exportEnCours = false;
   async function exporterFichePDF() {
-    if (!window.PDFLib) {
-      alert("Export PDF impossible : assets/JS/pdf-lib.min.js est introuvable.");
-      return;
-    }
-    if (!window.FICHE_PDF_MODELE_B64) {
-      alert("Export PDF impossible : assets/JS/fiche_pdf_modele.js est introuvable.");
-      return;
-    }
+    if (exportEnCours) return;
+    exportEnCours = true;
     try {
+      if (!(window.PDFLib && window.FICHE_PDF_MODELE_B64)) {
+        DH.toast("Préparation de l'export PDF…");
+        try {
+          await chargerDependances();
+        } catch (err) {
+          DH.alerte(
+            "Export PDF impossible : " +
+              (err && err.message ? err.message : err) +
+              "\nVérifiez votre connexion, puis réessayez.",
+          );
+          return;
+        }
+      }
       var res = await genererPDF();
       var blob = new Blob([res.octets], { type: "application/pdf" });
-      var a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "fiche-" + slug(res.nom) + ".pdf";
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(function () {
-        URL.revokeObjectURL(a.href);
-      }, 3000);
+      DH.telecharger(blob, "fiche-" + slug(res.nom) + ".pdf");
     } catch (err) {
       console.error(err);
-      alert("L'export PDF a échoué : " + (err && err.message ? err.message : err));
+      DH.alerte("L'export PDF a échoué : " + (err && err.message ? err.message : err));
+    } finally {
+      exportEnCours = false;
     }
   }
 

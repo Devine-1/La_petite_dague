@@ -46,11 +46,7 @@ var NotesSession = (function () {
     return { blocs: [], quetes: [], persos: [], lieux: [], relations: [] };
   }
   function esc(s) {
-    return String(s == null ? "" : s)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+    return DH.esc(s);
   }
   // Nettoyage léger du HTML restauré depuis un fichier (scripts, attributs on*)
   function nettoyer(html) {
@@ -98,7 +94,7 @@ var NotesSession = (function () {
       '<span class="sn-actions">' +
       '<button type="button" class="sn-ico" title="Déplacer avant" ' +
       (i === 0 ? "disabled " : "") +
-      'onclick="NotesSession.deplacer(\'' +
+      'data-clic="NotesSession.deplacer(\'' +
       liste +
       "'," +
       i +
@@ -107,14 +103,14 @@ var NotesSession = (function () {
       "</button>" +
       '<button type="button" class="sn-ico" title="Déplacer après" ' +
       (i === n - 1 ? "disabled " : "") +
-      'onclick="NotesSession.deplacer(\'' +
+      'data-clic="NotesSession.deplacer(\'' +
       liste +
       "'," +
       i +
       ',1)">' +
       ICO[a[1]] +
       "</button>" +
-      '<button type="button" class="sn-ico sn-suppr" title="Supprimer" onclick="NotesSession.supprimer(\'' +
+      '<button type="button" class="sn-ico sn-suppr" title="Supprimer" data-clic="NotesSession.supprimer(\'' +
       liste +
       "'," +
       i +
@@ -164,7 +160,7 @@ var NotesSession = (function () {
               '<div class="sn-champ">' +
               '<div class="sn-champ-tete">' +
               champ("blocs", i, "label", c.label, "Titre du champ", true, ' data-j="' + j + '"') +
-              '<button type="button" class="sn-ico sn-suppr" title="Supprimer le champ" onclick="NotesSession.supprimerChamp(' +
+              '<button type="button" class="sn-ico sn-suppr" title="Supprimer le champ" data-clic="NotesSession.supprimerChamp(' +
               i +
               "," +
               j +
@@ -182,7 +178,7 @@ var NotesSession = (function () {
           fleches("blocs", i, etat.blocs.length, true) +
           "</div>" +
           champs +
-          '<button type="button" class="sn-btn sn-btn-petit" onclick="NotesSession.ajouterChamp(' +
+          '<button type="button" class="sn-btn sn-btn-petit" data-clic="NotesSession.ajouterChamp(' +
           i +
           ')">+ Ajouter un champ</button></div>'
         );
@@ -222,7 +218,7 @@ var NotesSession = (function () {
           esc(r.c) +
           '">' +
           esc(r.nom) +
-          '<button type="button" class="sn-ico" title="Supprimer ce type" onclick="NotesSession.supprimerRelation(' +
+          '<button type="button" class="sn-ico" title="Supprimer ce type" data-clic="NotesSession.supprimerRelation(' +
           k +
           ')">' +
           ICO.croix +
@@ -300,8 +296,8 @@ var NotesSession = (function () {
     renderBlocs();
     sauver();
   }
-  function supprimerChamp(i, j) {
-    if (!confirm("Supprimer ce champ ?")) return;
+  async function supprimerChamp(i, j) {
+    if (!(await DH.confirmer("Supprimer ce champ ?", { titre: "Supprimer", oui: "supprimer", danger: true }))) return;
     etat.blocs[i].champs.splice(j, 1);
     renderBlocs();
     sauver();
@@ -337,8 +333,8 @@ var NotesSession = (function () {
     RENDUS[liste]();
     sauver();
   }
-  function supprimer(liste, i) {
-    if (!confirm("Supprimer cet élément ?")) return;
+  async function supprimer(liste, i) {
+    if (!(await DH.confirmer("Supprimer cet élément ?", { titre: "Supprimer", oui: "supprimer", danger: true }))) return;
     etat[liste].splice(i, 1);
     RENDUS[liste]();
     sauver();
@@ -365,9 +361,10 @@ var NotesSession = (function () {
     renderPersos();
     sauver();
   }
-  function supprimerRelation(k) {
+  async function supprimerRelation(k) {
     var r = etat.relations[k];
-    if (!confirm('Supprimer le type "' + r.nom + '" ? Les personnages concernés repasseront en "Inconnu".')) return;
+    if (!(await DH.confirmer('Supprimer le type "' + r.nom + '" ? Les personnages concernés repasseront en "Inconnu".', { titre: "Supprimer le type", oui: "supprimer", danger: true }))) return;
+    if (etat.relations[k] !== r) return; // la liste a changé pendant la confirmation
     etat.persos.forEach(function (p) {
       if (p.relation === r.id) p.relation = "inconnu";
     });
@@ -398,7 +395,7 @@ var NotesSession = (function () {
   }
   function formater(cmd, val) {
     if (!restaurerSelection()) {
-      alert("Cliquez d'abord dans un champ de texte (et sélectionnez le texte à modifier).");
+      DH.alerte("Cliquez d'abord dans un champ de texte (et sélectionnez le texte à modifier).");
       return;
     }
     document.execCommand("styleWithCSS", false, true);

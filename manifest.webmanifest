@@ -1,0 +1,32 @@
+{
+  "name": "La petite dague — Daggerheart",
+  "short_name": "Petite dague",
+  "description": "Fiche de personnage, compendium, écran MJ et carte pour jouer à Daggerheart.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14162b",
+  "theme_color": "#14162b",
+  "icons": [
+    {
+      "src": "assets/Image/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/Image/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/Image/icone-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

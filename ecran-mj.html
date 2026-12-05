@@ -5,17 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Écran MJ - La petite dague</title>
 <link rel="icon" type="image/svg+xml" href="assets/Image/onglet.svg">
+<link rel="stylesheet" href="assets/CSS/commun.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14162b">
+<link rel="apple-touch-icon" href="assets/Image/icone-apple-180.png">
 <style>
-  /* =========================================================
-     POLICES (identiques au reste de l'outil, chargées depuis assets/Font)
-     ========================================================= */
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Thin.ttf"); font-weight:100; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Light.ttf"); font-weight:300; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-Regular.ttf"); font-weight:400; }
-  @font-face{ font-family:"Montserrat"; src:url("assets/Font/Montserrat-SemiBold.ttf"); font-weight:600; }
-  @font-face{ font-family:"League Spartan"; src:url("assets/Font/LeagueSpartan-ExtraBold.ttf"); font-weight:800; }
-  @font-face{ font-family:"Merriweather"; src:url("assets/Font/Merriweather-Italic.ttf"); font-weight:400; font-style:italic; }
-  @font-face{ font-family:"Merriweather"; src:url("assets/Font/Merriweather-BoldItalic.ttf"); font-weight:700; font-style:italic; }
+  /* Polices : voir assets/CSS/commun.css */
 
   :root{
     --ink:#eeeef7;
@@ -366,6 +361,7 @@
     margin-top: 20px;
   }
 </style>
+<script src="assets/JS/commun.js"></script>
 <script src="assets/JS/acces.js"></script>
 </head>
 <body>
@@ -381,8 +377,8 @@
   </nav>
   <h1 class="bandeau-titre">Écran MJ</h1>
   <div class="bandeau-groupe">
-    <button type="button" class="bandeau-btn" onclick="ouvrirModaleSauvegarde()">Sauvegarder…</button>
-    <button type="button" class="bandeau-btn" onclick="document.getElementById('ecranmj-load-input').click()">Charger un fichier</button>
+    <button type="button" class="bandeau-btn" data-clic="ouvrirModaleSauvegarde()">Sauvegarder…</button>
+    <button type="button" class="bandeau-btn" data-clic="document.getElementById('ecranmj-load-input').click()">Charger un fichier</button>
     <input type="file" id="ecranmj-load-input" accept="application/json,.json" style="display:none;" onchange="chargerEcranMJFichier(this)">
   </div>
 </div>
@@ -393,13 +389,13 @@
   <div class="colonne-memos glass">
     <h2>Mémos de table</h2>
     <div class="memo-tabs">
-      <button type="button" class="memo-tab actif" data-memo="etat" onclick="afficherMemo('etat')">État</button>
-      <button type="button" class="memo-tab" data-memo="portee" onclick="afficherMemo('portee')">Portée</button>
-      <button type="button" class="memo-tab" data-memo="combat" onclick="afficherMemo('combat')">Combat</button>
-      <button type="button" class="memo-tab" data-memo="repos" onclick="afficherMemo('repos')">Repos</button>
-      <button type="button" class="memo-tab" data-memo="peur" onclick="afficherMemo('peur')">Peur</button>
-      <button type="button" class="memo-tab" data-memo="mort" onclick="afficherMemo('mort')">Actes de mort</button>
-      <button type="button" class="memo-tab" data-memo="bataille" onclick="afficherMemo('bataille')">Guide bataille</button>
+      <button type="button" class="memo-tab actif" data-memo="etat" data-clic="afficherMemo('etat')">État</button>
+      <button type="button" class="memo-tab" data-memo="portee" data-clic="afficherMemo('portee')">Portée</button>
+      <button type="button" class="memo-tab" data-memo="combat" data-clic="afficherMemo('combat')">Combat</button>
+      <button type="button" class="memo-tab" data-memo="repos" data-clic="afficherMemo('repos')">Repos</button>
+      <button type="button" class="memo-tab" data-memo="peur" data-clic="afficherMemo('peur')">Peur</button>
+      <button type="button" class="memo-tab" data-memo="mort" data-clic="afficherMemo('mort')">Actes de mort</button>
+      <button type="button" class="memo-tab" data-memo="bataille" data-clic="afficherMemo('bataille')">Guide bataille</button>
     </div>
 
     <!-- ÉTAT -->
@@ -589,17 +585,17 @@
           <div class="bataille-compteur">
             <span class="bataille-compteur-label">Points max</span>
             <div class="bataille-compteur-controles">
-              <button type="button" class="ronde-btn" onclick="ajusterPointsBataille('max',-1)" title="-1">&minus;</button>
+              <button type="button" class="ronde-btn" data-clic="ajusterPointsBataille('max',-1)" title="-1">&minus;</button>
               <span class="bataille-compteur-valeur" id="bataille-points-max">0</span>
-              <button type="button" class="ronde-btn" onclick="ajusterPointsBataille('max',1)" title="+1">+</button>
+              <button type="button" class="ronde-btn" data-clic="ajusterPointsBataille('max',1)" title="+1">+</button>
             </div>
           </div>
           <div class="bataille-compteur">
             <span class="bataille-compteur-label">Points dépensés</span>
             <div class="bataille-compteur-controles">
-              <button type="button" class="ronde-btn" onclick="ajusterPointsBataille('depenses',-1)" title="-1">&minus;</button>
+              <button type="button" class="ronde-btn" data-clic="ajusterPointsBataille('depenses',-1)" title="-1">&minus;</button>
               <span class="bataille-compteur-valeur" id="bataille-points-depenses">0</span>
-              <button type="button" class="ronde-btn" onclick="ajusterPointsBataille('depenses',1)" title="+1">+</button>
+              <button type="button" class="ronde-btn" data-clic="ajusterPointsBataille('depenses',1)" title="+1">+</button>
             </div>
           </div>
         </div>
@@ -617,9 +613,9 @@
         <div class="peur-header">
           <h2>Peur</h2>
           <div class="peur-controles">
-            <button type="button" class="ronde-btn" onclick="ajusterPeur(-1)" title="-1">&minus;</button>
+            <button type="button" class="ronde-btn" data-clic="ajusterPeur(-1)" title="-1">&minus;</button>
             <span class="peur-valeur" id="peur-valeur-texte">0 / 12</span>
-            <button type="button" class="ronde-btn" onclick="ajusterPeur(1)" title="+1">+</button>
+            <button type="button" class="ronde-btn" data-clic="ajusterPeur(1)" title="+1">+</button>
           </div>
         </div>
         <div class="peur-track" id="peur-track"></div>
@@ -631,7 +627,7 @@
         <div class="cpt-form">
           <input type="text" id="cpt-label-input" placeholder="nom (ex : moral, tension…)" onkeydown="if(event.key==='Enter'){ document.getElementById('cpt-valeur-input').focus(); }">
           <input type="number" id="cpt-valeur-input" placeholder="valeur" value="0" onkeydown="if(event.key==='Enter'){ ajouterCompteur(); }">
-          <button type="button" class="btn" onclick="ajouterCompteur()">+</button>
+          <button type="button" class="btn" data-clic="ajouterCompteur()">+</button>
         </div>
         <div class="cpt-liste" id="cpt-liste">
           <div class="cpt-vide">Aucun compteur actif.</div>
@@ -646,18 +642,18 @@
           <input type="number" id="dice-mod-base" value="0">
           <label>+ bonus</label>
           <input type="number" id="dice-mod-bonus" value="0">
-          <button type="button" class="dice-roll-btn" onclick="lancerAttaqueCourante()">d20</button>
+          <button type="button" class="dice-roll-btn" data-clic="lancerAttaqueCourante()">d20</button>
         </div>
         <div class="dice-cible" id="dice-cible-label" style="font-size:.7rem; color:var(--muted);">Cible : aucune (clique "cibler" sur une fiche adversaire)</div>
         <div class="dice-custom-row">
           <input type="text" id="dice-custom-input" placeholder="jet perso : 1d8, d6+1…" onkeydown="if(event.key==='Enter'){ lancerDesPersonnalises(); }">
-          <button type="button" class="dice-roll-btn" onclick="lancerDesPersonnalises()">lancer</button>
+          <button type="button" class="dice-roll-btn" data-clic="lancerDesPersonnalises()">lancer</button>
         </div>
         <div class="dice-history" id="dice-history">
           <div class="dice-vide">Aucun jet pour l'instant.</div>
         </div>
         <div class="dice-clear-row">
-          <button type="button" class="sb-mini-btn retirer" id="dice-clear-btn" onclick="viderHistorique()" title="Effacer tous les jets de l'historique">vider l'historique</button>
+          <button type="button" class="sb-mini-btn retirer" id="dice-clear-btn" data-clic="viderHistorique()" title="Effacer tous les jets de l'historique">vider l'historique</button>
         </div>
       </div>
 
@@ -667,9 +663,9 @@
     <div class="notes-panel glass">
       <h2>Notes de la table</h2>
       <div class="notes-toolbar">
-        <button type="button" onmousedown="event.preventDefault()" onclick="formaterNotes('bold')" title="Gras"><b>G</b></button>
-        <button type="button" onmousedown="event.preventDefault()" onclick="formaterNotes('italic')" title="Italique"><i>I</i></button>
-        <button type="button" onmousedown="event.preventDefault()" onclick="formaterNotes('titre')" title="Titre">Titre</button>
+        <button type="button" onmousedown="event.preventDefault()" data-clic="formaterNotes('bold')" title="Gras"><b>G</b></button>
+        <button type="button" onmousedown="event.preventDefault()" data-clic="formaterNotes('italic')" title="Italique"><i>I</i></button>
+        <button type="button" onmousedown="event.preventDefault()" data-clic="formaterNotes('titre')" title="Titre">Titre</button>
       </div>
       <div class="notes-zone" id="notes-zone" contenteditable="true" oninput="planifierSauvegardeAutoEcranMJ()"></div>
     </div>
@@ -681,9 +677,9 @@
     <div class="adv-panel-header">
       <h2>Adversaires à l'écran</h2>
       <div class="adv-panel-actions">
-        <button type="button" class="btn" onclick="document.getElementById('adv-import-input').click()">Importer une liste…</button>
+        <button type="button" class="btn" data-clic="document.getElementById('adv-import-input').click()">Importer une liste…</button>
         <input type="file" id="adv-import-input" accept="application/json,.json" style="display:none;" onchange="importerAdversairesFichier(this)">
-        <button type="button" class="btn" onclick="viderBlocsAdversaires()">Vider les fiches</button>
+        <button type="button" class="btn" data-clic="viderBlocsAdversaires()">Vider les fiches</button>
       </div>
     </div>
 
@@ -724,15 +720,15 @@
 <!-- MODALE SAUVEGARDE -->
 <div class="modal-overlay" id="modal-sauvegarde">
   <div class="modal-box">
-    <button type="button" class="modal-close-btn" onclick="fermerModaleSauvegarde()">×</button>
+    <button type="button" class="modal-close-btn" data-clic="fermerModaleSauvegarde()">×</button>
     <h2 class="modal-title">Sauvegarder l'écran MJ</h2>
     <div class="champ">
       <label>nom du fichier</label>
       <input type="text" id="sauvegarde-filename">
     </div>
     <div class="modal-actions">
-      <button type="button" class="btn btn-primaire" onclick="lancerSauvegardeEcranMJ()">Télécharger</button>
-      <button type="button" class="btn" onclick="fermerModaleSauvegarde()">Annuler</button>
+      <button type="button" class="btn btn-primaire" data-clic="lancerSauvegardeEcranMJ()">Télécharger</button>
+      <button type="button" class="btn" data-clic="fermerModaleSauvegarde()">Annuler</button>
     </div>
   </div>
 </div>
@@ -749,34 +745,14 @@
 // ============================================================
 // UTILITAIRES
 // ============================================================
-function escapeHtml(t){
-  if(t===undefined || t===null) return '';
-  const d = document.createElement('div');
-  d.textContent = String(t);
-  return d.innerHTML;
-}
+function escapeHtml(t){ return DH.esc(t); }
 function attrSafe(t){
   return String(t||'').replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/"/g,'&quot;');
 }
-function telechargerJSON(obj, nomFichier){
-  const blob = new Blob([JSON.stringify(obj, null, 2)], { type:"application/json" });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = nomFichier;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
-}
-function normTxt(t){
-  return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-}
-function slugFichier(nom){
-  return normTxt(nom).replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'') || 'ecran-mj';
-}
-function dateDuJour(){
-  return new Date().toISOString().slice(0,10);
-}
+function telechargerJSON(obj, nomFichier){ DH.telechargerJSON(obj, nomFichier); }
+function normTxt(t){ return DH.normTxt(t); }
+function slugFichier(nom){ return DH.slug(nom, 'ecran-mj'); }
+function dateDuJour(){ return DH.dateDuJour(); }
 
 // ============================================================
 // ÉTAT GÉNÉRAL
@@ -842,7 +818,7 @@ function renderPeur(){
   const track = document.getElementById('peur-track');
   let html = '';
   for(let i=0;i<PEUR_MAX;i++){
-    html += '<div class="peur-box' + (i < peurNiveau ? ' filled' : '') + '" onclick="clicCasePeur(' + i + ')"></div>';
+    html += '<div class="peur-box' + (i < peurNiveau ? ' filled' : '') + '" data-clic="clicCasePeur(' + i + ')"></div>';
   }
   track.innerHTML = html;
   document.getElementById('peur-valeur-texte').textContent = peurNiveau + ' / ' + PEUR_MAX;
@@ -885,10 +861,10 @@ function renderCompteurs(){
     return '<div class="cpt-item">' +
       '<span class="cpt-item-label" title="' + attrSafe(c.label) + '">' + escapeHtml(c.label) + '</span>' +
       '<div class="cpt-item-controls">' +
-        '<button type="button" class="ronde-btn" onclick="ajusterCompteur(\'' + c.id + '\', -1)" title="-1">&minus;</button>' +
+        '<button type="button" class="ronde-btn" data-clic="ajusterCompteur(\'' + c.id + '\', -1)" title="-1">&minus;</button>' +
         '<span class="cpt-item-valeur">' + c.valeur + '</span>' +
-        '<button type="button" class="ronde-btn" onclick="ajusterCompteur(\'' + c.id + '\', 1)" title="+1">+</button>' +
-        '<button type="button" class="cpt-item-remove" onclick="retirerCompteur(\'' + c.id + '\')" title="Retirer">&times;</button>' +
+        '<button type="button" class="ronde-btn" data-clic="ajusterCompteur(\'' + c.id + '\', 1)" title="+1">+</button>' +
+        '<button type="button" class="cpt-item-remove" data-clic="retirerCompteur(\'' + c.id + '\')" title="Retirer">&times;</button>' +
       '</div></div>';
   }).join('');
 }
@@ -922,7 +898,7 @@ function enrichirTexteAvecDes(texte, contexteNom){
     if(motType){ type = motType.toLowerCase().startsWith('mag') ? 'mag' : 'phy'; }
     const exprPropre = expr.replace(/\s+/g,'');
     const cls = type ? (' ' + type) : '';
-    return '<button type="button" class="des-inline' + cls + '" onclick="lancerDegatsExpression(\'' + exprPropre + '\', \'' + type + '\', \'' + label + '\')">' + expr + '</button>' + (suite||'');
+    return '<button type="button" class="des-inline' + cls + '" data-clic="lancerDegatsExpression(\'' + exprPropre + '\', \'' + type + '\', \'' + label + '\')">' + expr + '</button>' + (suite||'');
   });
 }
 function ajouterEntreeHistorique(entree){
@@ -1000,14 +976,10 @@ const FILTRE_PERSO = '__perso__';
 let adversairesPerso = [];
 function chargerAdversairesPerso(){
   adversairesPerso = [];
-  try{
-    const brut = localStorage.getItem(LS_CLE_COMPENDIUM);
-    if(!brut) return;
-    const data = JSON.parse(brut);
-    if(data && Array.isArray(data.bestiaireCustom)){
-      adversairesPerso = data.bestiaireCustom.filter(a => a && a.id);
-    }
-  }catch(e){ adversairesPerso = []; }
+  const data = DH.stockage.lireJSON(LS_CLE_COMPENDIUM, null);
+  if(data && Array.isArray(data.bestiaireCustom)){
+    adversairesPerso = data.bestiaireCustom.filter(a => a && a.id);
+  }
 }
 function estAdversairePerso(id){
   return adversairesPerso.some(a => a.id === id);
@@ -1072,7 +1044,7 @@ function renderListeAdv(){
   }
   conteneur.innerHTML = items.map(function(a){
     const actif = blocsAdversaires.some(b=>b.id===a.id) ? ' active' : '';
-    return '<button type="button" class="fiche-item' + actif + '" onclick="toggleBlocAdversaire(\'' + a.id + '\')">' +
+    return '<button type="button" class="fiche-item' + actif + '" data-clic="toggleBlocAdversaire(\'' + a.id + '\')">' +
       '<span class="fiche-item-check"></span>' +
       '<span class="fiche-item-texte"><span class="fiche-item-nom">' + escapeHtml(a.nom) + '</span>' +
       '<span class="fiche-item-meta">Palier ' + a.palier + ' &middot; ' + escapeHtml(a.categorie||a.type||'') + (estAdversairePerso(a.id) ? ' &middot; ★ perso' : '') + '</span></span>' +
@@ -1118,33 +1090,25 @@ function renderBlocsAdversaires(){
 
 // --- Import d'une liste d'adversaires (même format que l'export du Compendium) ---
 function importerAdversairesFichier(input){
-  const fichier = input.files[0];
-  if(!fichier) return;
-  const reader = new FileReader();
-  reader.onload = function(e){
-    try{
-      const data = JSON.parse(e.target.result);
-      const liste = Array.isArray(data) ? data : (data.creatures || data.adversaires || []);
-      let ajoutes = 0;
-      liste.forEach(function(adv){
-        if(!adv || !adv.id) return;
-        if(!blocsAdversaires.some(b=>b.id===adv.id)){ blocsAdversaires.push(adv); ajoutes++; }
-      });
-      renderListeAdv();
-      renderBlocsAdversaires();
-      planifierSauvegardeAutoEcranMJ();
-      alert(ajoutes + ' adversaire(s) ajouté(s) à l\'écran.');
-    } catch(err){
-      alert("Ce fichier n'est pas une liste d'adversaires JSON valide.");
-    }
-    input.value = '';
-  };
-  reader.readAsText(fichier);
+  DH.lireJSONFichier(input, function(data){
+    const liste = Array.isArray(data) ? data : (data.creatures || data.adversaires || []);
+    let ajoutes = 0;
+    liste.forEach(function(adv){
+      if(!adv || !adv.id) return;
+      if(!blocsAdversaires.some(b=>b.id===adv.id)){ blocsAdversaires.push(adv); ajoutes++; }
+    });
+    renderListeAdv();
+    renderBlocsAdversaires();
+    planifierSauvegardeAutoEcranMJ();
+    DH.toast(ajoutes + ' adversaire(s) ajouté(s) à l\'écran.');
+  }, function(){
+    DH.alerte("Ce fichier n'est pas une liste d'adversaires JSON valide.");
+  }, { englober:true });
 }
 
 function genererCasesTrack(max){
   let html = '';
-  for(let i=0;i<max;i++){ html += '<div class="track-box" onclick="this.classList.toggle(\'filled\')"></div>'; }
+  for(let i=0;i<max;i++){ html += '<div class="track-box" data-clic="this.classList.toggle(\'filled\')"></div>'; }
   return html;
 }
 function ajouterInstanceCreature(id){
@@ -1157,7 +1121,7 @@ function ajouterInstanceCreature(id){
   div.className = 'sb-instance';
   div.innerHTML =
     '<div class="sb-instance-header"><span class="sb-instance-label">Cr&eacute;ature ' + numero + '</span>' +
-    '<button type="button" class="sb-instance-remove" onclick="this.closest(\'.sb-instance\').remove()" title="Retirer">&times;</button></div>' +
+    '<button type="button" class="sb-instance-remove" data-clic="this.closest(\'.sb-instance\').remove()" title="Retirer">&times;</button></div>' +
     '<div class="sb-tracks">' +
       '<div><div class="sb-track-label">blessure</div><div class="sb-track-boxes">' + genererCasesTrack(adv.blessure||0) + '</div></div>' +
       '<div><div class="sb-track-label">stress</div><div class="sb-track-boxes">' + genererCasesTrack(adv.stress||0) + '</div></div>' +
@@ -1170,8 +1134,8 @@ function renderFicheAdversaire(adv, suffix){
   let html = '<div class="glass stat-block">';
   html += '<div class="sb-header"><h2 class="sb-nom">' + escapeHtml(adv.nom) + '</h2>' +
     '<div class="sb-header-actions">' +
-      '<button type="button" class="sb-mini-btn" onclick="ciblerPourD20(\'' + adv.id + '\')" title="Utiliser le mod. d\'attaque pour le d20 des Jets du MJ">cibler</button>' +
-      '<button type="button" class="sb-mini-btn retirer" onclick="retirerBlocAdversaire(\'' + adv.id + '\')" title="Retirer cette fiche">retirer</button>' +
+      '<button type="button" class="sb-mini-btn" data-clic="ciblerPourD20(\'' + adv.id + '\')" title="Utiliser le mod. d\'attaque pour le d20 des Jets du MJ">cibler</button>' +
+      '<button type="button" class="sb-mini-btn retirer" data-clic="retirerBlocAdversaire(\'' + adv.id + '\')" title="Retirer cette fiche">retirer</button>' +
     '</div></div>';
   html += '<div class="sb-badges"><span class="badge badge-palier">Palier ' + adv.palier + '</span><span class="badge">' + escapeHtml(adv.type||'') + '</span>' + (adv.categorie ? '<span class="badge badge-categorie">' + escapeHtml(adv.categorie) + '</span>' : '') + '</div>';
   if(adv.description) html += '<div class="sb-desc">' + escapeHtml(adv.description) + '</div>';
@@ -1187,13 +1151,13 @@ function renderFicheAdversaire(adv, suffix){
   html += '<div><div class="sb-track-label">stress</div><div class="sb-track-boxes">' + genererCasesTrack(adv.stress||0) + '</div></div>';
   html += '</div>';
   html += '<div class="sb-instances" id="sb-instances-' + suffix + '"></div>';
-  html += '<button type="button" class="sb-add-instance-btn" onclick="ajouterInstanceCreature(\'' + adv.id + '\')">+ créature identique</button>';
+  html += '<button type="button" class="sb-add-instance-btn" data-clic="ajouterInstanceCreature(\'' + adv.id + '\')">+ créature identique</button>';
   if(adv.attaqueStandard){
     html += '<div class="sb-attaque"><div class="sb-attaque-texte"><b>Attaque :</b> ' + escapeHtml(adv.attaqueStandard) + '</div>';
     if(attStd){
       const cls = attStd.type ? (' ' + attStd.type) : '';
       const labelAtt = attrSafe(adv.nom) + ' : attaque standard';
-      html += '<button type="button" class="dice-roll-btn' + cls + '" onclick="lancerDegatsExpression(\'' + attStd.expr + '\', \'' + attStd.type + '\', \'' + labelAtt + '\')">lancer ' + attStd.expr + '</button>';
+      html += '<button type="button" class="dice-roll-btn' + cls + '" data-clic="lancerDegatsExpression(\'' + attStd.expr + '\', \'' + attStd.type + '\', \'' + labelAtt + '\')">lancer ' + attStd.expr + '</button>';
     }
     html += '</div>';
   }
@@ -1255,7 +1219,7 @@ function renderListeEnv(){
   conteneur.innerHTML = items.map(function(e){
     const actif = e.id === environnementCourantId ? ' active' : '';
     const meta = ['Palier ' + e.palier, e.type || '', (typeof e.difficulte === 'number' ? 'Diff. ' + e.difficulte : '')].filter(Boolean).map(escapeHtml).join(' &middot; ');
-    return '<button type="button" class="fiche-item' + actif + '" onclick="selectionnerEnvironnement(\'' + e.id + '\')">' +
+    return '<button type="button" class="fiche-item' + actif + '" data-clic="selectionnerEnvironnement(\'' + e.id + '\')">' +
       '<span class="fiche-item-texte"><span class="fiche-item-nom">' + escapeHtml(e.nom) + '</span>' +
       '<span class="fiche-item-meta">' + meta + '</span></span>' +
       '</button>';
@@ -1301,7 +1265,7 @@ function formaterTexteEnv(texte, contexte){
 function renderFicheEnvironnement(env){
   let html = '<div class="glass stat-block">';
   html += '<div class="sb-header"><h2 class="sb-nom">' + escapeHtml(env.nom) + '</h2>' +
-    '<div class="sb-header-actions"><button type="button" class="sb-mini-btn retirer" onclick="fermerEnvironnement()" title="Fermer cette fiche">fermer</button></div></div>';
+    '<div class="sb-header-actions"><button type="button" class="sb-mini-btn retirer" data-clic="fermerEnvironnement()" title="Fermer cette fiche">fermer</button></div></div>';
   html += '<div class="sb-badges">' +
     (env.palier ? '<span class="badge badge-palier">Palier ' + env.palier + '</span>' : '') +
     (env.type ? '<span class="badge badge-categorie">' + escapeHtml(env.type) + '</span>' : '') + '</div>';
@@ -1406,35 +1370,24 @@ function lancerSauvegardeEcranMJ(){
   fermerModaleSauvegarde();
 }
 function chargerEcranMJFichier(input){
-  const fichier = input.files[0];
-  if(!fichier) return;
-  const reader = new FileReader();
-  reader.onload = function(e){
-    try{
-      const data = JSON.parse(e.target.result);
-      restaurerEtatEcranMJ(data);
-      planifierSauvegardeAutoEcranMJ();
-      alert('Écran MJ chargé.');
-    } catch(err){
-      alert("Ce fichier n'est pas une sauvegarde d'écran MJ valide.");
-    }
-    input.value = '';
-  };
-  reader.readAsText(fichier);
+  DH.lireJSONFichier(input, function(data){
+    restaurerEtatEcranMJ(data);
+    planifierSauvegardeAutoEcranMJ();
+    DH.toast('Écran MJ chargé.');
+  }, function(){
+    DH.alerte("Ce fichier n'est pas une sauvegarde d'écran MJ valide.");
+  }, { englober:true });
 }
 
 // Sauvegarde automatique locale (au cas où l'onglet se ferme sans export manuel)
 function planifierSauvegardeAutoEcranMJ(){
   clearTimeout(sauvegardeAutoTimer);
   sauvegardeAutoTimer = setTimeout(function(){
-    try{ localStorage.setItem(LS_CLE_ECRANMJ, JSON.stringify(collecterEtatEcranMJ())); }
-    catch(e){ /* stockage indisponible : on ignore */ }
+    DH.stockage.ecrireJSON(LS_CLE_ECRANMJ, collecterEtatEcranMJ());
   }, 400);
 }
 function restaurerSauvegardeAutoEcranMJ(){
-  let brut;
-  try{ brut = localStorage.getItem(LS_CLE_ECRANMJ); }
-  catch(e){ return; }
+  const brut = DH.stockage.lire(LS_CLE_ECRANMJ);
   if(!brut) return;
   try{ restaurerEtatEcranMJ(JSON.parse(brut)); }
   catch(e){ /* sauvegarde corrompue : on ignore */ }

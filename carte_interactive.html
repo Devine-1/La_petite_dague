@@ -3,9 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="assets/images/Anarchy.png">
 <title>Carte Interactive // CYBERMONDE</title>
 <link rel="icon" type="image/svg+xml" href="assets/Image/onglet.svg">
+<link rel="stylesheet" href="assets/CSS/commun.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14162b">
+<link rel="apple-touch-icon" href="assets/Image/icone-apple-180.png">
 <style>
 :root {
   --bg:#050508;
@@ -892,6 +895,7 @@ body.mode-joueur #tokenDetail { display:none !important; }
   </div>
 </div>
 
+<script src="assets/JS/commun.js"></script>
 <script src="assets/JS/acces.js"></script>
 <script>window.MODE_JOUEUR = /[?&]session=/.test(location.search); if(window.MODE_JOUEUR) document.body.classList.add('mode-joueur');</script>
 <script>
@@ -999,7 +1003,7 @@ function applyTheme(themeId, persist=true){
   if(titleEl) titleEl.textContent = THEMES[themeId].title;
   const select = $('themeSelect');
   if(select) select.value = themeId;
-  if(persist) localStorage.setItem('cyber_map_theme', themeId);
+  if(persist) DH.stockage.ecrire('cyber_map_theme', themeId, true);
 }
 function genId(){ return 'm_'+Date.now()+'_'+Math.random().toString(36).slice(2,7); }
 function genPnjId(){ return 'p_'+Date.now()+'_'+Math.random().toString(36).slice(2,5); }
@@ -1649,13 +1653,13 @@ function renderFilters(){
 }
 
 // Retire un type (base ou personnalisé) de toutes les listes, si plus aucun signal ne l'utilise
-function removeType(type){
+async function removeType(type){
   const count = state.markers.filter(m=>m.type===type).length;
   if(count>0){
-    alert('❌ Impossible de retirer ce type : '+count+' signal(aux) l\'utilise(nt) encore.\nSupprimez-les ou changez leur type avant.');
+    DH.alerte('❌ Impossible de retirer ce type : '+count+' signal(aux) l\'utilise(nt) encore.\nSupprimez-les ou changez leur type avant.');
     return;
   }
-  if(!confirm('Retirer définitivement le type "'+(TYPE_LABELS[type]||type)+'" de la liste ?')) return;
+  if(!(await DH.confirmer('Retirer définitivement le type "'+(TYPE_LABELS[type]||type)+'" de la liste ?', { danger: true, oui: 'confirmer' }))) return;
   if(isBaseType(type)){
     if(!state.removedBaseTypes.includes(type)) state.removedBaseTypes.push(type);
   } else {
@@ -1684,10 +1688,11 @@ function saveToStorage(){
     theme:state.theme,
     systeme:state.systeme
   };
-  localStorage.setItem('cyber_map_data', JSON.stringify(data));
+  // Si l'écriture échoue (carte trop lourde, stockage plein), commun.js prévient l'utilisateur.
+  DH.stockage.ecrireJSON('cyber_map_data', data);
 }
 function loadFromStorage(){
-  const raw = localStorage.getItem('cyber_map_data');
+  const raw = DH.stockage.lire('cyber_map_data');
   if(!raw) return false;
   try{
     const data = JSON.parse(raw);
@@ -1752,21 +1757,14 @@ function buildExportPayload(scope){
     customTypes:state.customTypes, scale:state.scale, tokens:state.tokens, labelFontSize:state.labelFontSize, markerIconSize:state.markerIconSize, theme:state.theme, systeme:state.systeme };
 }
 function downloadJSON(data, filenamePrefix){
-  const blob = new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href=url; a.download=filenamePrefix+'_'+new Date().toISOString().slice(0,10)+'.json';
-  a.click(); URL.revokeObjectURL(url);
+  DH.telechargerJSON(data, filenamePrefix+'_'+DH.dateDuJour()+'.json');
 }
 function exportJSON(){ downloadJSON(buildExportPayload('full'), 'carte_cyber_complet'); }
 function exportTokensJSON(){ downloadJSON(buildExportPayload('tokens'), 'carte_cyber_tokens'); }
 function exportMarkersJSON(){ downloadJSON(buildExportPayload('markers'), 'carte_cyber_points'); }
 
 function importJSON(file){
-  const reader = new FileReader();
-  reader.onload = e=>{
-    try{
-      const data = JSON.parse(e.target.result);
+  DH.lireJSONFichier(file, data=>{
       // Rétrocompatibilité : les anciens exports n'ont pas de champ "type" -> traités comme "full"
       const type = data.type || 'full';
 
@@ -1774,7 +1772,7 @@ function importJSON(file){
         const incoming = (data.tokens||[]).map(t=>({ ...t, id:genTokenId() }));
         state.tokens.push(...incoming);
         renderTokenList(); renderMarkers(); saveToStorage();
-        alert('✅ '+incoming.length+' token(s) ajouté(s) à la carte !');
+        DH.toast('✅ '+incoming.length+' token(s) ajouté(s) à la carte !');
 
       } else if(type === 'markers'){
         if(data.customTypes){
@@ -1793,7 +1791,7 @@ function importJSON(file){
         state.markers.push(...incoming);
         incoming.forEach(m=>state.activeFilters.add(m.type));
         renderMarkers(); renderSidebar(); renderFilters(); renderTypeSelect(); saveToStorage();
-        alert('✅ '+incoming.length+' point(s) d\'intérêt ajouté(s) à la carte !');
+        DH.toast('✅ '+incoming.length+' point(s) d\'intérêt ajouté(s) à la carte !');
 
       } else {
         // Import complet : remplace l'état actuel (comportement historique)
@@ -1815,11 +1813,9 @@ function importJSON(file){
         if(data.theme) applyTheme(data.theme);
         applySysteme(dhSystemeDe(data), false);
         renderMarkers(); renderTokenList(); renderSidebar(); renderFilters(); renderTypeSelect(); hideMarkerDetail(); saveToStorage();
-        if(data.markers) alert('✅ '+data.markers.length+' signaux importés !');
+        if(data.markers) DH.toast('✅ '+data.markers.length+' signaux importés !');
       }
-    }catch(err){ alert('❌ Fichier JSON invalide'); }
-  };
-  reader.readAsText(file);
+  }, ()=>{ DH.alerte('❌ Fichier JSON invalide'); }, { englober:true });
 }
 
 // ==================== LOAD MAP ====================
@@ -2367,7 +2363,7 @@ window.addEventListener('keydown', e=>{
 
 // ==================== SAUVEGARDE IMAGE ====================
 async function saveMapImage() {
-  if (!state.mapWidth) { alert('Aucune carte chargée'); return; }
+  if (!state.mapWidth) { DH.alerte('Aucune carte chargée'); return; }
 
   // Créer un canvas de la taille de la carte
   const canvas = document.createElement('canvas');
@@ -2444,14 +2440,7 @@ async function saveMapImage() {
 
   // Exporter
   const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = 'carte_cyber_' + new Date().toISOString().slice(0, 10) + '.png';
-  a.style.display = 'none';
-  document.body.appendChild(a);
-  a.click();
-  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 1000);
+  DH.telecharger(blob, 'carte_cyber_' + DH.dateDuJour() + '.png');
 }
 
 
@@ -2533,7 +2522,7 @@ const LS_COMPENDIUM = 'daggerheart-compendium-autosave-v1';
 const LS_FICHE_RESUME = 'daggerheart-fiche-resume-v1';
 let tokenModalDh = null, dhDernierNomAuto = '';
 
-function dhEsc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function dhEsc(s){ return DH.esc(s); }
 function dhEstMJ(){ try{ return !!(window.DHAcces && window.DHAcces.estMJ()); }catch(e){ return false; } }
 function dhSystemeDe(data){
   if(data && data.systeme) return data.systeme;
@@ -2579,7 +2568,7 @@ function dhDepuisResume(r){
     blessure:dhMarques(r.blessure), stress:dhMarques(r.stress), armure:dhMarques(r.armure) };
 }
 function dhLireResumeActif(){
-  try{ const r = JSON.parse(localStorage.getItem(LS_FICHE_RESUME)||'null'); return (r && r.v===1) ? r : null; }catch(e){ return null; }
+  const r = DH.stockage.lireJSON(LS_FICHE_RESUME, null); return (r && r.v===1) ? r : null;
 }
 
 // ---- bestiaire (chargé seulement à la demande, réservé au MJ) ----
@@ -2593,10 +2582,8 @@ function dhChargerBestiaire(cb){
 function dhListeAdversaires(){
   const base = (typeof BESTIAIRE_DATA!=='undefined' && BESTIAIRE_DATA.adversaires) ? BESTIAIRE_DATA.adversaires : [];
   let perso = [];
-  try{
-    const d = JSON.parse(localStorage.getItem(LS_COMPENDIUM)||'null');
-    if(d && Array.isArray(d.bestiaireCustom)) perso = d.bestiaireCustom.filter(a=>a && a.id && a.nom);
-  }catch(e){}
+  const d = DH.stockage.lireJSON(LS_COMPENDIUM, null);
+  if(d && Array.isArray(d.bestiaireCustom)) perso = d.bestiaireCustom.filter(a=>a && a.id && a.nom);
   const ids = new Set(base.map(a=>a.id));
   return base.map(a=>({a, perso:false}))
     .concat(perso.filter(a=>!ids.has(a.id)).map(a=>({a, perso:true})))
@@ -2656,7 +2643,7 @@ $('dhMonstreSelect').addEventListener('change', e=>{
 });
 $('dhBtnFiche').addEventListener('click', ()=>{
   const r = dhLireResumeActif();
-  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.\nOuvrez d\'abord la page Fiche (mise à jour), ou importez un fichier de fiche.'); return; }
+  if(!r){ DH.alerte('Aucune fiche active trouvée sur ce navigateur.\nOuvrez d\'abord la page Fiche (mise à jour), ou importez un fichier de fiche.'); return; }
   tokenModalDh = dhDepuisResume(r);
   dhMajNom(r.nom);
   dhMajModal();
@@ -2665,18 +2652,13 @@ $('dhBtnFichier').addEventListener('click', ()=>$('dhFicheFile').click());
 $('dhFicheFile').addEventListener('change', e=>{
   const f = e.target.files[0]; e.target.value = '';
   if(!f) return;
-  const rd = new FileReader();
-  rd.onload = ev=>{
-    try{
-      const data = JSON.parse(ev.target.result);
-      const r = data && data.etat && data.etat.resume;
-      if(!r || r.v!==1){ alert('Cette sauvegarde ne contient pas le résumé de fiche.\nOuvrez-la dans la fiche mise à jour, puis sauvegardez-la à nouveau.'); return; }
-      tokenModalDh = dhDepuisResume(r);
-      dhMajNom(r.nom);
-      dhMajModal();
-    }catch(err){ alert('Fichier de fiche invalide.'); }
-  };
-  rd.readAsText(f);
+  DH.lireJSONFichier(f, data=>{
+    const r = data && data.etat && data.etat.resume;
+    if(!r || r.v!==1){ DH.alerte('Cette sauvegarde ne contient pas le résumé de fiche.\nOuvrez-la dans la fiche mise à jour, puis sauvegardez-la à nouveau.'); return; }
+    tokenModalDh = dhDepuisResume(r);
+    dhMajNom(r.nom);
+    dhMajModal();
+  }, ()=>{ DH.alerte('Fichier de fiche invalide.'); }, { englober:true });
 });
 $('dhBtnRetirer').addEventListener('click', ()=>{ tokenModalDh = null; dhMajModal(); });
 
@@ -2726,13 +2708,13 @@ $('tokenDhSheet').addEventListener('change', e=>{
   token.dh[t.dataset.piste][+t.dataset.i] = t.checked;
   saveToStorage(); renderTokenList();
 });
-$('tokenDhSheet').addEventListener('click', e=>{
+$('tokenDhSheet').addEventListener('click', async e=>{
   if(!e.target.dataset || e.target.dataset.act!=='resync') return;
   const token = state.tokens.find(x=>x.id===state.selectedTokenId);
   if(!token || !token.dh || token.dh.kind!=='pj') return;
   const r = dhLireResumeActif();
-  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.'); return; }
-  if(token.dh.fiche.nom && r.nom && token.dh.fiche.nom!==r.nom && !confirm('La fiche active est "'+r.nom+'", ce token est "'+token.dh.fiche.nom+'". Remplacer ses données ?')) return;
+  if(!r){ DH.alerte('Aucune fiche active trouvée sur ce navigateur.'); return; }
+  if(token.dh.fiche.nom && r.nom && token.dh.fiche.nom!==r.nom && !(await DH.confirmer('La fiche active est "'+r.nom+'", ce token est "'+token.dh.fiche.nom+'". Remplacer ses données ?', {}))) return;
   token.dh = dhDepuisResume(r);
   saveToStorage(); renderTokenList(); renderTokenDhSheet(token);
 });
@@ -2847,18 +2829,14 @@ function dndDepuisResume(r){
     pvTemp:Math.max(0,Math.round(dndNum(r.pvTemp))), ca:(r.ca==null?null:Math.round(dndNum(r.ca))), vitesse:dndNum(r.vitesse), init:Math.round(dndNum(r.init)) };
 }
 function dndLireResumeActif(){
-  try{
-    const r = JSON.parse(localStorage.getItem(LS_RESUME_DND)||'null');
-    if(r && r.v===1) return r;
-  }catch(e){}
-  try{
-    const f = JSON.parse(localStorage.getItem(LS_FICHE_DND)||'null');
-    if(f && f.resume && f.resume.v===1) return f.resume;
-  }catch(e){}
+  const r = DH.stockage.lireJSON(LS_RESUME_DND, null);
+  if(r && r.v===1) return r;
+  const f = DH.stockage.lireJSON(LS_FICHE_DND, null);
+  if(f && f.resume && f.resume.v===1) return f.resume;
   return null;
 }
 function dndLireImageActive(){
-  try{ const f = JSON.parse(localStorage.getItem(LS_FICHE_DND)||'null'); return (f && typeof f.img==='string' && f.img) ? f.img : null; }catch(e){ return null; }
+  const f = DH.stockage.lireJSON(LS_FICHE_DND, null); return (f && typeof f.img==='string' && f.img) ? f.img : null;
 }
 
 // ---- liste des monstres : Compendium (IndexedDB, avec les fiches personnalisées) + ListeMonstres.json ----
@@ -2985,23 +2963,18 @@ $('dndMonstreSelect').addEventListener('change', e=>{
 });
 $('dndBtnFiche').addEventListener('click', ()=>{
   const r = dndLireResumeActif();
-  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.\nOuvrez d\'abord la fiche de personnage (index), ou importez un fichier de fiche.'); return; }
+  if(!r){ DH.alerte('Aucune fiche active trouvée sur ce navigateur.\nOuvrez d\'abord la fiche de personnage (index), ou importez un fichier de fiche.'); return; }
   dndFixerFiche(dndDepuisResume(r), dndLireImageActive());
 });
 $('dndBtnFichier').addEventListener('click', ()=>$('dndFicheFile').click());
 $('dndFicheFile').addEventListener('change', e=>{
   const f = e.target.files[0]; e.target.value = '';
   if(!f) return;
-  const rd = new FileReader();
-  rd.onload = ev=>{
-    try{
-      const data = JSON.parse(ev.target.result);
-      const r = (data && data.resume && data.resume.v===1) ? data.resume : (data && data.etat && data.etat.resume && data.etat.resume.v===1 ? data.etat.resume : null);
-      if(!r){ alert('Cette sauvegarde ne contient pas le résumé de la fiche.\nOuvrez-la dans la fiche de personnage mise à jour, puis exportez-la à nouveau en JSON.'); return; }
-      dndFixerFiche(dndDepuisResume(r), (typeof data.img==='string' && data.img) ? data.img : null);
-    }catch(err){ alert('Fichier de fiche invalide.'); }
-  };
-  rd.readAsText(f);
+  DH.lireJSONFichier(f, data=>{
+    const r = (data && data.resume && data.resume.v===1) ? data.resume : (data && data.etat && data.etat.resume && data.etat.resume.v===1 ? data.etat.resume : null);
+    if(!r){ DH.alerte('Cette sauvegarde ne contient pas le résumé de la fiche.\nOuvrez-la dans la fiche de personnage mise à jour, puis exportez-la à nouveau en JSON.'); return; }
+    dndFixerFiche(dndDepuisResume(r), (typeof data.img==='string' && data.img) ? data.img : null);
+  }, ()=>{ DH.alerte('Fichier de fiche invalide.'); }, { englober:true });
 });
 $('dndBtnRetirer').addEventListener('click', ()=>{ tokenModalDnd = null; dndMajModal(); });
 
@@ -3072,7 +3045,7 @@ $('tokenDndSheet').addEventListener('change', e=>{
   if(f==='pv') d.pv = Math.min(d.pv, d.pvMax);
   dndMajToken(token);
 });
-$('tokenDndSheet').addEventListener('click', e=>{
+$('tokenDndSheet').addEventListener('click', async e=>{
   const b = e.target.closest ? e.target.closest('[data-act]') : null;
   if(!b) return;
   const token = dndTokenSel();
@@ -3095,8 +3068,8 @@ $('tokenDndSheet').addEventListener('click', e=>{
     dndMajToken(token);
   } else if(act==='resync'){
     const r = dndLireResumeActif();
-    if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.'); return; }
-    if(d.nom && r.nom && d.nom!==r.nom && !confirm('La fiche active est « '+r.nom+' », ce token est « '+d.nom+' ». Remplacer ses données ?')) return;
+    if(!r){ DH.alerte('Aucune fiche active trouvée sur ce navigateur.'); return; }
+    if(d.nom && r.nom && d.nom!==r.nom && !(await DH.confirmer('La fiche active est « '+r.nom+' », ce token est « '+d.nom+' ». Remplacer ses données ?', {}))) return;
     token.dnd = dndDepuisResume(r);
     dndMajToken(token);
   } else if(act==='iniroll'){
@@ -3169,16 +3142,16 @@ function iniRetirer(token){
   }
   delete token.ini;
 }
-function iniLancerGroupe(genre){
+async function iniLancerGroupe(genre){
   const cibles = state.tokens.filter(t=>t.dnd && (genre==='tous' || (genre==='pj' && t.dnd.kind==='pj') || (genre==='mon' && t.dnd.kind==='mon')));
-  if(!cibles.length){ alert(genre==='pj' ? 'Aucun token de personnage avec fiche D&D sur la carte.' : genre==='mon' ? 'Aucun token de monstre avec fiche D&D sur la carte.' : 'Aucun token avec fiche D&D sur la carte.'); return; }
-  if(cibles.some(t=>t.ini) && !confirm('Relancer l\'initiative ? Les valeurs actuelles de ces tokens seront remplacées.')) return;
+  if(!cibles.length){ DH.alerte(genre==='pj' ? 'Aucun token de personnage avec fiche D&D sur la carte.' : genre==='mon' ? 'Aucun token de monstre avec fiche D&D sur la carte.' : 'Aucun token avec fiche D&D sur la carte.'); return; }
+  if(cibles.some(t=>t.ini) && !(await DH.confirmer('Relancer l\'initiative ? Les valeurs actuelles de ces tokens seront remplacées.', {}))) return;
   cibles.forEach(iniLancer);
   iniApres(); iniOuvrir();
 }
 function iniDebut(garderTour){
   const ordre = iniTrier(state.tokens.filter(t=>t.ini));
-  if(!ordre.length){ alert('Lancez d\'abord l\'initiative (joueurs et monstres).'); return; }
+  if(!ordre.length){ DH.alerte('Lancez d\'abord l\'initiative (joueurs et monstres).'); return; }
   const r = garderTour ? iniRound() : 1;
   state.tokens.forEach(t=>{ if(t.ini){ t.ini.tour = false; t.ini.rnd = r; } });
   ordre[0].ini.tour = true;
@@ -3186,7 +3159,7 @@ function iniDebut(garderTour){
 }
 function iniSuivant(){
   const ordre = iniTrier(state.tokens.filter(t=>t.ini));
-  if(!ordre.length){ alert('Lancez d\'abord l\'initiative (joueurs et monstres).'); return; }
+  if(!ordre.length){ DH.alerte('Lancez d\'abord l\'initiative (joueurs et monstres).'); return; }
   const cur = iniTour();
   if(!cur) return iniDebut(true);
   const i = ordre.indexOf(cur);
@@ -3197,9 +3170,9 @@ function iniSuivant(){
   iniApres();
   if(!window.MODE_JOUEUR) centrerSurToken(ordre[j]);
 }
-function iniFin(){
+async function iniFin(){
   if(!state.tokens.some(t=>t.ini)) return;
-  if(!confirm('Terminer le combat et effacer l\'ordre d\'initiative ?')) return;
+  if(!(await DH.confirmer('Terminer le combat et effacer l\'ordre d\'initiative ?', { danger: true, oui: 'confirmer' }))) return;
   state.tokens.forEach(t=>{ delete t.ini; });
   iniApres();
 }
@@ -3250,7 +3223,7 @@ function renderInitiative(){
     $('initBtnDebut').textContent = cur ? 'Recommencer' : 'Commencer';
   }
 }
-$('initPanel').addEventListener('click', e=>{
+$('initPanel').addEventListener('click', async e=>{
   const t = e.target;
   const b = t.closest ? t.closest('[data-i]') : null;
   if(b){
@@ -3258,7 +3231,7 @@ $('initPanel').addEventListener('click', e=>{
     if(i==='lancer-pj') iniLancerGroupe('pj');
     else if(i==='lancer-mon') iniLancerGroupe('mon');
     else if(i==='lancer-tous') iniLancerGroupe('tous');
-    else if(i==='debut'){ if(iniTour() && !confirm('Recommencer au round 1 avec le premier de la liste ?')) return; iniDebut(false); }
+    else if(i==='debut'){ if(iniTour() && !(await DH.confirmer('Recommencer au round 1 avec le premier de la liste ?', {}))) return; iniDebut(false); }
     else if(i==='suivant') iniSuivant();
     else if(i==='fin') iniFin();
     else if(i==='fermer'){ if(window.MODE_JOUEUR){ iniMasque = true; } $('initPanel').classList.remove('open'); }
