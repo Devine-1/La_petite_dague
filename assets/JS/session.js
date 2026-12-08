@@ -18,7 +18,7 @@
   var PEERJS_LOCAL = 'assets/JS/peerjs.min.js';
   var PEERJS_CDN = 'https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js';
   var LS_RESUME = 'daggerheart-fiche-resume-v1';
-  var BUILD = 'r14'; // numéro de version affiché dans la fenêtre Session du MJ
+  var BUILD = 'r17'; // numéro de version affiché dans la fenêtre Session du MJ
 
   function el(tag, cls, txt) { var n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
   function alea(n, a) { var s = ''; for (var i = 0; i < n; i++) s += a[Math.floor(Math.random() * a.length)]; return s; }
@@ -157,19 +157,26 @@
   }
   function etatPublic() {
     var bp = brouillardPublic();
+    // Rang de chaque token dans l'ordre d'initiative du MJ (pour que les joueurs voient exactement le même ordre)
+    var rangIni = {};
+    try { iniTrier(state.tokens.filter(function (t) { return t.ini; })).forEach(function (t, i) { rangIni[t.id] = i; }); } catch (e) {}
     // Un token (hors token de joueur) situé sous le brouillard n'est pas envoyé : il ne doit pas fuiter
     var toks = state.tokens.filter(function (t) {
       return !t.cache && (t.owner || !bp.set[Math.floor(t.x / bp.S) + ',' + Math.floor(t.y / bp.S)]);
     }).map(function (t) {
       var o = { id: t.id, name: t.name, x: t.x, y: t.y, borderColor: t.borderColor, fillColor: t.fillColor, size: t.size };
       if (t.owner) o.owner = t.owner;
+      // D&D : initiative visible de tous ; PV seulement pour les personnages, un monstre à terre est signalé sans autre détail
+      if (t.ini) o.ini = { v: t.ini.v, tour: !!t.ini.tour, rnd: t.ini.rnd, o: rangIni[t.id] };
+      if (t.dnd && t.dnd.kind === 'pj') o.dnd = { kind: 'pj', pv: t.dnd.pv, pvMax: t.dnd.pvMax, pvTemp: t.dnd.pvTemp, init: t.dnd.init };
+      else if (t.dnd && t.dnd.pvMax > 0 && t.dnd.pv <= 0) o.dnd = { kind: 'mon', pv: 0 };
       if (t.statuts && t.statuts.length) o.statuts = t.statuts.map(function (s) { return { n: s.n, d: s.d }; });
       if (t.image) o.img = cleImage('t' + t.id, t.image);
       if (t.dh && t.dh.kind === 'pj') o.dh = t.dh;
       return o;
     });
     var echelle = state.scale && state.scale.pixelsPerUnit > 0 ? { p: state.scale.pixelsPerUnit, u: state.scale.unitName } : null;
-    var carte = { echelle: echelle, w: state.mapWidth, h: state.mapHeight, gridColor: state.gridColor, gridOpacity: state.gridOpacity, gridSize: state.gridSize, showGrid: state.showGrid };
+    var carte = { echelle: echelle, diag: state.diag || 'un', w: state.mapWidth, h: state.mapHeight, gridColor: state.gridColor, gridOpacity: state.gridOpacity, gridSize: state.gridSize, showGrid: state.showGrid };
     if (mapImage.src && mapImage.src.indexOf('data:') === 0) carte.key = cleImage('map', mapImage.src);
     return { t: 'etat', tokens: toks, carte: carte, gabarits: state.gabarits || [], fog: bp.fog, systeme: state.systeme };
   }
@@ -336,6 +343,7 @@
       Object.assign(ex, o);
     });
     renderTokens(); majFiche();
+    if (typeof renderInitiative === 'function') renderInitiative();
   }
   function lireResume() { var r = DH.stockage.lireJSON(LS_RESUME, null); return r && r.v === 1 ? r : null; }
   function appliquerEtat(m) {
@@ -344,6 +352,7 @@
     state.gridSize = c.gridSize || state.gridSize; state.showGrid = !!c.showGrid;
     state.tokens = m.tokens.map(function (t) { var o = Object.assign({}, t); if (t.img) o.image = imgs[t.img]; return o; });
     state.gabarits = Array.isArray(m.gabarits) ? m.gabarits : [];
+    if (c.diag) state.diag = c.diag;
     if (c.echelle && c.echelle.p > 0) { state.scale.pixelsPerUnit = +c.echelle.p; state.scale.unitName = String(c.echelle.u || ''); }
     if (m.systeme && m.systeme !== state.systeme) applySysteme(m.systeme, false);
     var cs = {};
@@ -355,6 +364,7 @@
     else { renderMarkers(); renderTokens(); }
     statut('Connecté' + (state.tokens.length ? '' : ' · en attente du MJ'));
     majFiche();
+    if (typeof renderInitiative === 'function') renderInitiative();
   }
   function connecter() {
     statut('Connexion au MJ...');

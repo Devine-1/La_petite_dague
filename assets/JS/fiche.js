@@ -4548,6 +4548,8 @@
       document.addEventListener("input", planifierSauvegardeAuto);
       document.addEventListener("change", planifierSauvegardeAuto);
       document.addEventListener("click", planifierSauvegardeAuto);
+      // Clic droit sur une case de blessure / stress (activer une case en plus) : à enregistrer aussi
+      document.addEventListener("contextmenu", planifierSauvegardeAuto);
 
       // ============================================================
       // EFFET D'OUVERTURE : scintillement d'étoiles (une fois au chargement)
