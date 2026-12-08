@@ -229,6 +229,7 @@
   }
 </style>
 <script src="assets/JS/commun.js"></script>
+<script src="assets/JS/campagne.js"></script>
 <script src="assets/JS/acces.js"></script>
 </head>
 <body>
@@ -238,7 +239,7 @@
     <span class="bandeau-nav-link actif" aria-current="page">Marché noir</span>
     <a href="carte_interactive.html" class="bandeau-nav-link">Carte</a>
   </nav>
-  <h1 class="bandeau-titre">Catalogue d'équipement</h1>
+  <h1 class="bandeau-titre">Catalogue et créations</h1>
   <div class="bandeau-groupe"></div>
 </div>
 <div class="page">
@@ -266,6 +267,10 @@
 <script src="assets/JS/butin.js"></script>
 <script src="assets/JS/consommable.js"></script>
 <script src="assets/JS/carte.js"></script>
+<script src="assets/JS/classes.js"></script>
+<script src="assets/JS/domaines.js"></script>
+<script src="assets/JS/environnements.js"></script>
+<script src="assets/JS/contenu_perso.js"></script>
 <script>
 // --- Définition des catégories : source des données, colonnes, filtres ---
 const CATEGORIES = [
@@ -370,6 +375,71 @@ const CATEGORIES = [
       { cle:'source', label:'Source' }
     ],
     recherche: ['nom','description']
+  },
+  {
+    id: 'classe',
+    triDefaut: ['nom'],
+    label: 'Classes',
+    data: () => (typeof CLASSES_DATA !== 'undefined' ? CLASSES_DATA.classes.map(c => Object.assign({}, c, { _sc: (c.sous_classes || []).map(s => s.nom) })) : []),
+    colonnes: [
+      { cle:'nom', label:'Nom', tri:true, rendu: v => '<span class="apt-nom">' + esc(v) + '</span>' },
+      { cle:'domaines', label:'Domaines', tri:false, rendu: v => esc((v || []).join(', ')) },
+      { cle:'description', label:'Description', tri:false, rendu: v => '<span class="apt-desc">' + nl(esc(coupe(v, 220))) + '</span>' },
+      { cle:'aptitude_espoir', label:'Aptitude d\'espoir', tri:false, rendu: v => renduAptitudeSure(v) },
+      { cle:'aptitudes_classe', label:'Aptitudes de classe', tri:false, rendu: v => (v || []).map(renduAptitudeSure).join('<br>') || '-' },
+      { cle:'_sc', label:'Sous-classes', tri:false, rendu: v => esc((v || []).join(', ')) || '-' },
+      { cle:'source', label:'Source', tri:true, rendu: v => renduSource(esc(v)) }
+    ],
+    filtres: [ { cle:'source', label:'Source' } ],
+    recherche: ['nom','description']
+  },
+  {
+    id: 'sous_classe',
+    triDefaut: ['classe', 'nom'],
+    label: 'Sous-classes',
+    data: () => (typeof CLASSES_DATA !== 'undefined'
+      ? CLASSES_DATA.classes.reduce((acc, c) => acc.concat((c.sous_classes || []).map(s => ({
+          classe: c.nom, nom: s.nom, description: s.description, trait_incantation: s.trait_incantation,
+          base: (s.paliers || {}).base, specialisation: (s.paliers || {}).specialisation, maitrise: (s.paliers || {}).maitrise,
+          source: s.source || c.source, perso: s.perso
+        }))), [])
+      : []),
+    colonnes: [
+      { cle:'classe', label:'Classe', tri:true, rendu: v => esc(v) },
+      { cle:'nom', label:'Nom', tri:true, rendu: v => '<span class="apt-nom">' + esc(v) + '</span>' },
+      { cle:'trait_incantation', label:'Incantation', tri:true, rendu: v => esc(v || '-') },
+      { cle:'base', label:'Fondation', tri:false, rendu: v => (v || []).map(renduAptitudeSure).join('<br>') || '-' },
+      { cle:'specialisation', label:'Spécialisation', tri:false, rendu: v => (v || []).map(renduAptitudeSure).join('<br>') || '-' },
+      { cle:'maitrise', label:'Maîtrise', tri:false, rendu: v => (v || []).map(renduAptitudeSure).join('<br>') || '-' },
+      { cle:'source', label:'Source', tri:true, rendu: v => renduSource(esc(v)) }
+    ],
+    filtres: [
+      { cle:'classe', label:'Classe' },
+      { cle:'trait_incantation', label:'Incantation' },
+      { cle:'source', label:'Source' }
+    ],
+    recherche: ['nom','classe','description']
+  },
+  {
+    id: 'environnement',
+    triDefaut: ['palier', 'nom'],
+    label: 'Environnements',
+    data: () => (typeof ENVIRONNEMENTS_DATA !== 'undefined' ? ENVIRONNEMENTS_DATA.environnements : []),
+    colonnes: [
+      { cle:'palier', label:'Palier', tri:true, rendu: v => badgePalier(v) },
+      { cle:'nom', label:'Nom', tri:true, rendu: v => '<span class="apt-nom">' + esc(v) + '</span>' },
+      { cle:'type', label:'Type', tri:true, rendu: v => esc(v) },
+      { cle:'difficulte', label:'Difficulté', tri:true },
+      { cle:'description', label:'Description', tri:false, rendu: v => '<span class="apt-desc">' + nl(esc(v || '')) + '</span>' },
+      { cle:'aptitudes', label:'Aptitudes', tri:false, rendu: v => (v || []).map(a => '<span class="apt-nom">' + esc(a.nom) + '</span> <span class="apt-desc">(' + esc(a.tag || '') + ')</span>').join('<br>') || '-' },
+      { cle:'source', label:'Source', tri:true, rendu: v => renduSource(esc(v)) }
+    ],
+    filtres: [
+      { cle:'palier', label:'Palier' },
+      { cle:'type', label:'Type' },
+      { cle:'source', label:'Source' }
+    ],
+    recherche: ['nom','description']
   }
 ];
 
@@ -382,6 +452,17 @@ CATEGORIES.forEach(cat => {
 // Convertit les retours à la ligne (vrais \n ou séquences littérales « \\n ») en <br>
 function nl(v){
   return String(v).replace(/\\r\\n|\\n|\r\n|\n|\r/g, '<br>');
+}
+function esc(v){
+  return String(v === null || v === undefined ? '' : v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function coupe(v, n){
+  v = String(v || '');
+  return v.length > n ? v.slice(0, n).replace(/\s+\S*$/, '') + '…' : v;
+}
+function renduAptitudeSure(apt){
+  if(!apt || !apt.nom) return '<span class="apt-desc">-</span>';
+  return '<span class="apt-nom">' + esc(apt.nom) + '.</span> <span class="apt-desc">' + nl(esc(apt.description || '')) + '</span>';
 }
 function badgePalier(p){
   return '<span class="badge badge-p' + p + '">Palier ' + p + '</span>';
@@ -582,12 +663,19 @@ const COULEURS_DOMAINE = {
   'Splendeur': '#b8860b',
   'Vaillance': '#a13a2a'
 };
+// Domaines créés par l'utilisateur (assets/JS/contenu_perso.js) : leur couleur est ajoutée ici
+if (typeof DOMAINES_DATA !== 'undefined') {
+  DOMAINES_DATA.domaines.forEach(d => { if (d.perso && d.couleur) COULEURS_DOMAINE[d.nom] = d.couleur; });
+}
 const ORDRE_DOMAINES = Object.keys(COULEURS_DOMAINE).sort((a, b) => a.localeCompare(b));
 const etatCartes = { recherche:'', niveau:'', type:'', source:'', domaine:'' };
 
 function domainIconHTML(domainName){
   const source = document.querySelector('.icon-sources [data-domain="' + domainName + '"]');
-  return source ? source.innerHTML : '';
+  if (source) return source.innerHTML;
+  // domaine créé : pas d'illustration, on affiche sa première lettre
+  const lettre = String(domainName || '?').charAt(0).toUpperCase().replace(/[&<>"]/g, '?');
+  return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" style="fill:none;stroke:var(--domaine-color,currentColor);stroke-width:1.5"/><text x="12" y="16.8" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--domaine-color,currentColor)">' + lettre + '</text></svg>';
 }
 
 function construireOngletCartes(){
@@ -741,6 +829,7 @@ function rendreCartesDomaine(){
 
 document.addEventListener('DOMContentLoaded', initialiser);
 </script>
+<script src="assets/JS/catalogue_perso.js"></script>
 
 <!-- Illustrations SVG de chaque domaine, reprises telles quelles de la fiche de personnage -->
 <div class="icon-sources" style="display:none;">

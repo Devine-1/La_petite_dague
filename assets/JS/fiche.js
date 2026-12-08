@@ -476,6 +476,12 @@
         Splendeur: "#b8860b",
         Vaillance: "#a13a2a",
       };
+      // Domaines créés par l'utilisateur (assets/JS/contenu_perso.js)
+      if (typeof DOMAINES_DATA !== "undefined") {
+        DOMAINES_DATA.domaines.forEach((d) => {
+          if (d.perso && d.couleur) COULEURS_DOMAINE[d.nom] = d.couleur;
+        });
+      }
       function couleurDomaine(nom) {
         return COULEURS_DOMAINE[nom] || null;
       }
@@ -2391,7 +2397,18 @@
         const source = document.querySelector(
           '.icon-sources [data-domain="' + domainName + '"]',
         );
-        return source ? source.innerHTML : "";
+        if (source) return source.innerHTML;
+        // domaine créé : pas d'illustration, on affiche sa première lettre
+        const lettre = String(domainName || "?")
+          .charAt(0)
+          .toUpperCase()
+          .replace(/[&<>"]/g, "?");
+        return (
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/>' +
+          '<text x="12" y="16.8" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">' +
+          lettre +
+          "</text></svg>"
+        );
       }
 
       // Déplie/replie la description d'une carte au clic, sauf si on a cliqué sur un bouton
@@ -4013,7 +4030,7 @@
         definirCompteur(compteurPerso + delta);
       }
       // ---------- résumé de la fiche pour la carte interactive ----------
-      // Nom, esquive, pistes blessure / stress / armure (cases actives et cochées).
+      // Nom, esquive, seuils de dommages, pistes blessure / stress / armure (cases actives et cochées).
       // Écrit à part dans le localStorage et dans la sauvegarde (etat.resume) :
       // la carte n'a ainsi pas à relire les champs, qui sont rangés par position.
       const LS_CLE_RESUME = "daggerheart-fiche-resume-v1";
@@ -4042,10 +4059,18 @@
           document.getElementById("armure-score-esquive").value,
           10,
         );
+        // Seuils de dommages (mineurs / majeurs) tels qu'affichés dans la fiche :
+        // armure + niveau, éventuellement modifiés à la main
+        const seuil = function (id) {
+          const el = document.getElementById(id);
+          const n = el ? parseInt(el.value, 10) : NaN;
+          return isNaN(n) ? null : n;
+        };
         return {
           v: 1,
           nom: (nomInput && nomInput.value.trim()) || "",
           esquive: isNaN(esq) ? null : esq,
+          seuils: { mineur: seuil("seuil-mineurs"), majeur: seuil("seuil-majeurs") },
           blessure: piste("#blessure-boxes .box"),
           stress: piste("#stress-boxes .box"),
           armure: {
@@ -4471,26 +4496,30 @@
       // ============================================================
       // SAUVEGARDE AUTOMATIQUE LOCALE (persistance entre pages/onglets)
       // ============================================================
-      const LS_CLE_FICHE = "daggerheart-fiche-autosave-v1";
+      // L'emplacement de sauvegarde dépend du personnage ouvert : voir personnages.js
       let autoSaveFicheTimer = null;
+      function sauvegardeImmediate() {
+        clearTimeout(autoSaveFicheTimer);
+        let texte = null;
+        try {
+          texte = JSON.stringify(collecterFiche());
+        } catch (e) {
+          console.warn("Sauvegarde automatique impossible :", e);
+          return false;
+        }
+        // Si l'écriture échoue (espace plein, stockage bloqué), commun.js
+        // prévient l'utilisateur par un message discret.
+        DH.stockage.ecrire(Personnages.cleActive(), texte);
+        ecrireResumeFiche();
+        Personnages.apresSauvegarde(texte);
+        return true;
+      }
       function planifierSauvegardeAuto() {
         clearTimeout(autoSaveFicheTimer);
-        autoSaveFicheTimer = setTimeout(function () {
-          let fiche = null;
-          try {
-            fiche = collecterFiche();
-          } catch (e) {
-            console.warn("Sauvegarde automatique impossible :", e);
-            return;
-          }
-          // Si l'écriture échoue (espace plein, stockage bloqué), commun.js
-          // prévient l'utilisateur par un message discret.
-          DH.stockage.ecrireJSON(LS_CLE_FICHE, fiche);
-          ecrireResumeFiche();
-        }, 400);
+        autoSaveFicheTimer = setTimeout(sauvegardeImmediate, 400);
       }
       function restaurerSauvegardeAuto() {
-        const brut = DH.stockage.lire(LS_CLE_FICHE);
+        const brut = DH.stockage.lire(Personnages.cleActive());
         if (!brut) return;
         try {
           const data = JSON.parse(brut);
@@ -4503,14 +4532,19 @@
       async function viderSauvegardeAuto() {
         if (
           !(await DH.confirmer(
-            "Effacer la sauvegarde automatique de cette fiche et repartir d'une fiche vierge ?",
-            { titre: "Nouvelle fiche", oui: "effacer", danger: true },
+            "Vider la fiche de « " +
+              Personnages.nomActif() +
+              " » et repartir d'une fiche vierge ? (Vos autres personnages ne sont pas touchés.)",
+            { titre: "Vider la fiche", oui: "vider", danger: true },
           ))
         )
           return;
-        DH.stockage.supprimer(LS_CLE_FICHE);
-        location.reload();
+        clearTimeout(autoSaveFicheTimer);
+        DH.stockage.supprimer(Personnages.cleActive());
+        DH.recharger();
       }
+      // Sauvegarde de campagne : on écrit d'abord les modifications en attente
+      DH.avantSauvegardeCampagne.push(sauvegardeImmediate);
       document.addEventListener("input", planifierSauvegardeAuto);
       document.addEventListener("change", planifierSauvegardeAuto);
       document.addEventListener("click", planifierSauvegardeAuto);
@@ -4546,6 +4580,8 @@
 
       chargerDonnees();
       NotesSession.init();
+      Personnages.init();
       restaurerSauvegardeAuto();
+      Personnages.baseline();
       ecrireResumeFiche();
       lancerEffetOuverture();

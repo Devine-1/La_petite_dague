@@ -275,6 +275,7 @@
   }
 </style>
 <script src="assets/JS/commun.js"></script>
+<script src="assets/JS/campagne.js"></script>
 <script src="assets/JS/acces.js"></script>
 </head>
 <body>
@@ -1010,19 +1011,22 @@ function chargerBestiaireFichier(input){
 // ============================================================
 const LS_CLE_COMPENDIUM = 'daggerheart-compendium-autosave-v1';
 let autoSaveCompendiumTimer = null;
+function sauvegarderCompendiumMaintenant(){
+  clearTimeout(autoSaveCompendiumTimer);
+  // Si l'écriture échoue, commun.js prévient l'utilisateur par un message discret.
+  DH.stockage.ecrireJSON(LS_CLE_COMPENDIUM, {
+    bestiaireCustom: bestiaireCustom,
+    etat: etat,
+    adversaireCourantId: adversaireCourantId,
+    peurNiveau: peurNiveau,
+    comptesARebours: comptesARebours
+  });
+}
 function planifierSauvegardeAutoCompendium(){
   clearTimeout(autoSaveCompendiumTimer);
-  autoSaveCompendiumTimer = setTimeout(function(){
-    // Si l'écriture échoue, commun.js prévient l'utilisateur par un message discret.
-    DH.stockage.ecrireJSON(LS_CLE_COMPENDIUM, {
-      bestiaireCustom: bestiaireCustom,
-      etat: etat,
-      adversaireCourantId: adversaireCourantId,
-      peurNiveau: peurNiveau,
-      comptesARebours: comptesARebours
-    });
-  }, 400);
+  autoSaveCompendiumTimer = setTimeout(sauvegarderCompendiumMaintenant, 400);
 }
+DH.avantSauvegardeCampagne.push(sauvegarderCompendiumMaintenant);
 function restaurerCompendiumAuto(){
   const brut = DH.stockage.lire(LS_CLE_COMPENDIUM);
   if(!brut) return;

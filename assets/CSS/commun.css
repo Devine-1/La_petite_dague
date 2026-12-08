@@ -168,3 +168,126 @@
   white-space: pre-line;
   color: var(--ink, #eeeef7);
 }
+
+/* ---------- Sauvegarde de campagne (campagne.js) ---------- */
+/* Le bouton « Campagne » reprend le style des liens du menu de chaque page */
+button.bandeau-nav-campagne {
+  cursor: pointer;
+}
+.dh-campagne-boite {
+  width: min(440px, 100%);
+}
+.dh-campagne-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.dh-campagne-rappel {
+  display: block;
+  margin: 10px 0 0;
+  font-size: 0.8rem;
+  color: var(--muted, #a9a6c8);
+}
+.dh-campagne-rappel select {
+  font: inherit;
+  margin-left: 4px;
+  padding: 3px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--rule, rgba(190, 194, 230, 0.25));
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink, #eeeef7);
+}
+.dh-campagne-rappel select option {
+  color: #14162b;
+}
+.dh-rappel {
+  position: fixed;
+  left: 50%;
+  bottom: 70px;
+  transform: translateX(-50%);
+  z-index: 99998;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: min(94vw, 560px);
+  background: var(--charcoal, #14162b);
+  color: var(--ink, #eeeef7);
+  border: 1px solid var(--accent, #a691d2);
+  border-radius: 14px;
+  padding: 10px 16px;
+  font-size: 0.8rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- Plusieurs personnages (personnages.js) ---------- */
+.dhperso-boite {
+  width: min(640px, 100%);
+  max-height: 90vh;
+  overflow: auto;
+}
+.dhperso-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+.dhperso-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--rule, rgba(190, 194, 230, 0.25));
+  border-radius: 10px;
+}
+.dhperso-ligne.actif {
+  border-color: var(--accent, #a691d2);
+  background: rgba(166, 145, 210, 0.12);
+}
+.dhperso-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.dhperso-nom {
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+.dhperso-badge {
+  align-self: flex-start;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent, #a691d2);
+  color: #14162b;
+}
+.dhperso-date {
+  font-size: 0.7rem;
+  color: var(--muted, #a9a6c8);
+}
+.dhperso-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.dhperso-actions .dhacces-btn {
+  padding: 4px 11px;
+  font-size: 0.72rem;
+}
+.dhacces-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.dhperso-pied {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}

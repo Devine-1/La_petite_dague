@@ -22,6 +22,8 @@
     <script src="assets/JS/artiste_martiale.js"></script>
     <script src="assets/JS/transformation.js"></script>
     <script src="assets/JS/commun.js"></script>
+    <script src="assets/JS/contenu_perso.js"></script>
+    <script src="assets/JS/campagne.js"></script>
     <script src="assets/JS/acces.js"></script>
     <script src="assets/JS/notes_session.js"></script>
     <script src="assets/JS/export_pdf.js"></script>
@@ -48,11 +50,49 @@
           Ascendance mixte…
         </button>
         <div class="bandeau-separateur"></div>
-        <button type="button" class="bandeau-btn" data-clic="ouvrirModalRejoindre()" title="Rejoindre la session d'un MJ avec cette fiche">
+        <button
+          type="button"
+          class="bandeau-btn bandeau-btn-perso"
+          data-clic="Personnages.ouvrirGestion()"
+          title="Gérer plusieurs personnages : ouvrir, renommer, dupliquer, supprimer"
+        >
+          Personnages : <span id="perso-nom-actif"></span>
+        </button>
+        <button
+          type="button"
+          class="bandeau-btn"
+          id="btn-annuler"
+          data-clic="Personnages.annuler()"
+          disabled
+          title="Annuler la dernière modification"
+        >
+          ↶
+        </button>
+        <button
+          type="button"
+          class="bandeau-btn"
+          id="btn-retablir"
+          data-clic="Personnages.retablir()"
+          disabled
+          title="Rétablir la modification annulée"
+        >
+          ↷
+        </button>
+        <div class="bandeau-separateur"></div>
+        <button
+          type="button"
+          class="bandeau-btn"
+          data-clic="ouvrirModalRejoindre()"
+          title="Rejoindre la session d'un MJ avec cette fiche"
+        >
           Rejoindre
         </button>
         <div class="bandeau-separateur"></div>
-        <button type="button" class="bandeau-btn" data-clic="ouvrirModalExport()">
+        <button
+          type="button"
+          class="bandeau-btn"
+          data-clic="ouvrirModalExport()"
+        >
           Export
         </button>
         <input
@@ -81,7 +121,9 @@
         sous-classe et le domaine multiclassé dans l'entête, dans les champs
         encadrés en couleur.</span
       >
-      <button type="button" data-clic="fermerAlerteMulticlasse()">fermer</button>
+      <button type="button" data-clic="fermerAlerteMulticlasse()">
+        fermer
+      </button>
     </div>
     <div class="sheet">
       <div class="header">
@@ -1009,8 +1051,16 @@
                   >
                 </div>
               </div>
-              <div class="monnaie-perso-sep" id="monnaie-sep" style="display: none"></div>
-              <div class="monnaie-perso" id="monnaie-perso" style="display: none">
+              <div
+                class="monnaie-perso-sep"
+                id="monnaie-sep"
+                style="display: none"
+              ></div>
+              <div
+                class="monnaie-perso"
+                id="monnaie-perso"
+                style="display: none"
+              >
                 <div class="monnaie-col">
                   <input
                     type="text"
@@ -1028,8 +1078,20 @@
                     aria-label="Quantité de la monnaie 1"
                   />
                   <div class="compteur-ctrl">
-                    <button type="button" data-clic="changerMonnaie(0, -1)" aria-label="Diminuer">−</button>
-                    <button type="button" data-clic="changerMonnaie(0, 1)" aria-label="Augmenter">+</button>
+                    <button
+                      type="button"
+                      data-clic="changerMonnaie(0, -1)"
+                      aria-label="Diminuer"
+                    >
+                      −
+                    </button>
+                    <button
+                      type="button"
+                      data-clic="changerMonnaie(0, 1)"
+                      aria-label="Augmenter"
+                    >
+                      +
+                    </button>
                   </div>
                 </div>
                 <div class="monnaie-col">
@@ -1049,8 +1111,20 @@
                     aria-label="Quantité de la monnaie 2"
                   />
                   <div class="compteur-ctrl">
-                    <button type="button" data-clic="changerMonnaie(1, -1)" aria-label="Diminuer">−</button>
-                    <button type="button" data-clic="changerMonnaie(1, 1)" aria-label="Augmenter">+</button>
+                    <button
+                      type="button"
+                      data-clic="changerMonnaie(1, -1)"
+                      aria-label="Diminuer"
+                    >
+                      −
+                    </button>
+                    <button
+                      type="button"
+                      data-clic="changerMonnaie(1, 1)"
+                      aria-label="Augmenter"
+                    >
+                      +
+                    </button>
                   </div>
                 </div>
                 <div class="monnaie-col">
@@ -1070,8 +1144,20 @@
                     aria-label="Quantité de la monnaie 3"
                   />
                   <div class="compteur-ctrl">
-                    <button type="button" data-clic="changerMonnaie(2, -1)" aria-label="Diminuer">−</button>
-                    <button type="button" data-clic="changerMonnaie(2, 1)" aria-label="Augmenter">+</button>
+                    <button
+                      type="button"
+                      data-clic="changerMonnaie(2, -1)"
+                      aria-label="Diminuer"
+                    >
+                      −
+                    </button>
+                    <button
+                      type="button"
+                      data-clic="changerMonnaie(2, 1)"
+                      aria-label="Augmenter"
+                    >
+                      +
+                    </button>
                   </div>
                 </div>
                 <div class="monnaie-col">
@@ -1091,8 +1177,20 @@
                     aria-label="Quantité de la monnaie 4"
                   />
                   <div class="compteur-ctrl">
-                    <button type="button" data-clic="changerMonnaie(3, -1)" aria-label="Diminuer">−</button>
-                    <button type="button" data-clic="changerMonnaie(3, 1)" aria-label="Augmenter">+</button>
+                    <button
+                      type="button"
+                      data-clic="changerMonnaie(3, -1)"
+                      aria-label="Diminuer"
+                    >
+                      −
+                    </button>
+                    <button
+                      type="button"
+                      data-clic="changerMonnaie(3, 1)"
+                      aria-label="Augmenter"
+                    >
+                      +
+                    </button>
                   </div>
                 </div>
               </div>
@@ -2465,35 +2563,100 @@
         <div class="sn-outils" id="sn-outils">
           <span class="sn-outils-titre">Mise en forme</span>
           <select id="sn-police" title="Police du texte sélectionné"></select>
-          <input type="color" id="sn-couleur" value="#a691d2" title="Couleur du texte sélectionné" />
-          <button type="button" data-clic="NotesSession.formater('titre')" title="Transformer en titre">Titre</button>
-          <button type="button" data-clic="NotesSession.formater('bold')" title="Gras"><b>G</b></button>
-          <button type="button" data-clic="NotesSession.formater('italic')" title="Italique"><i>I</i></button>
-          <button type="button" data-clic="NotesSession.formater('removeFormat')" title="Effacer la mise en forme">Effacer</button>
-          <span class="sn-outils-aide">Cliquez dans un champ, sélectionnez du texte, puis appliquez.</span>
+          <input
+            type="color"
+            id="sn-couleur"
+            value="#a691d2"
+            title="Couleur du texte sélectionné"
+          />
+          <button
+            type="button"
+            data-clic="NotesSession.formater('titre')"
+            title="Transformer en titre"
+          >
+            Titre
+          </button>
+          <button
+            type="button"
+            data-clic="NotesSession.formater('bold')"
+            title="Gras"
+          >
+            <b>G</b>
+          </button>
+          <button
+            type="button"
+            data-clic="NotesSession.formater('italic')"
+            title="Italique"
+          >
+            <i>I</i>
+          </button>
+          <button
+            type="button"
+            data-clic="NotesSession.formater('removeFormat')"
+            title="Effacer la mise en forme"
+          >
+            Effacer
+          </button>
+          <span class="sn-outils-aide"
+            >Cliquez dans un champ, sélectionnez du texte, puis appliquez.</span
+          >
         </div>
 
         <div class="panel">
           <h2>Notes de session</h2>
           <div id="sn-blocs"></div>
-          <button type="button" class="sn-btn" data-clic="NotesSession.ajouterBloc()">+ Ajouter un bloc</button>
+          <button
+            type="button"
+            class="sn-btn"
+            data-clic="NotesSession.ajouterBloc()"
+          >
+            + Ajouter un bloc
+          </button>
         </div>
 
         <div class="panel">
           <h2>Quêtes</h2>
           <div class="sn-grille" id="sn-quetes"></div>
-          <button type="button" class="sn-btn" data-clic="NotesSession.ajouterQuete()">+ Ajouter une quête</button>
+          <button
+            type="button"
+            class="sn-btn"
+            data-clic="NotesSession.ajouterQuete()"
+          >
+            + Ajouter une quête
+          </button>
         </div>
 
         <div class="panel">
           <h2>Personnages</h2>
           <div class="sn-grille" id="sn-persos"></div>
-          <button type="button" class="sn-btn" data-clic="NotesSession.ajouterPerso()">+ Ajouter un personnage</button>
+          <button
+            type="button"
+            class="sn-btn"
+            data-clic="NotesSession.ajouterPerso()"
+          >
+            + Ajouter un personnage
+          </button>
           <div class="sn-relation-form">
             <span>Autre type de relation :</span>
-            <input type="text" id="sn-rel-nom" placeholder="ex. Amoureux, Rival..." maxlength="30" />
-            <input type="color" id="sn-rel-couleur" value="#e68ab8" title="Couleur du type" />
-            <button type="button" class="sn-btn sn-btn-petit" data-clic="NotesSession.ajouterRelation()">Créer</button>
+            <input
+              type="text"
+              id="sn-rel-nom"
+              placeholder="ex. Amoureux, Rival..."
+              maxlength="30"
+            />
+            <input
+              type="color"
+              id="sn-rel-couleur"
+              value="#e68ab8"
+              title="Couleur du type"
+            />
+            <button
+              type="button"
+              class="sn-btn sn-btn-petit"
+              data-clic="NotesSession.ajouterRelation()"
+            >
+              Créer
+            </button>
             <span id="sn-relations"></span>
           </div>
         </div>
@@ -2501,7 +2664,13 @@
         <div class="panel">
           <h2>Lieux</h2>
           <div class="sn-grille" id="sn-lieux"></div>
-          <button type="button" class="sn-btn" data-clic="NotesSession.ajouterLieu()">+ Ajouter un lieu</button>
+          <button
+            type="button"
+            class="sn-btn"
+            data-clic="NotesSession.ajouterLieu()"
+          >
+            + Ajouter un lieu
+          </button>
         </div>
       </div>
       <!-- /tab-notes-session -->
@@ -3258,6 +3427,18 @@
           >
             Charger une fiche
           </button>
+          <button
+            type="button"
+            class="export-choix-btn"
+            data-campagne-export
+            data-clic="
+              fermerModalExport();
+              DH.campagne.ouvrirMenu();
+            "
+            title="Un seul fichier pour tout sauvegarder ou charger : fiches, carte, écran MJ, compendium et créations du marché noir"
+          >
+            Campagne complète…
+          </button>
         </div>
       </div>
     </div>
@@ -3268,13 +3449,36 @@
       data-clic="if (event.target === this) fermerModalRejoindre();"
     >
       <div class="modal-box modal-export-box">
-        <button type="button" class="modal-close-btn" data-clic="fermerModalRejoindre()" title="fermer">×</button>
+        <button
+          type="button"
+          class="modal-close-btn"
+          data-clic="fermerModalRejoindre()"
+          title="fermer"
+        >
+          ×
+        </button>
         <div class="modal-title">Rejoindre une session</div>
-        <p class="rejoindre-aide">Colle le lien envoyé par ton MJ. La carte s'ouvre dans un nouvel onglet et reçoit ta fiche directement.</p>
-        <input type="text" id="rejoindre-lien" class="rejoindre-champ" placeholder="Lien de la session (ou code)" autocomplete="off" onkeydown="if (event.key === 'Enter') rejoindreSession();" />
+        <p class="rejoindre-aide">
+          Colle le lien envoyé par ton MJ. La carte s'ouvre dans un nouvel
+          onglet et reçoit ta fiche directement.
+        </p>
+        <input
+          type="text"
+          id="rejoindre-lien"
+          class="rejoindre-champ"
+          placeholder="Lien de la session (ou code)"
+          autocomplete="off"
+          onkeydown="if (event.key === 'Enter') rejoindreSession();"
+        />
         <div class="rejoindre-erreur" id="rejoindre-erreur"></div>
         <div class="export-choix">
-          <button type="button" class="export-choix-btn" data-clic="rejoindreSession()">Rejoindre</button>
+          <button
+            type="button"
+            class="export-choix-btn"
+            data-clic="rejoindreSession()"
+          >
+            Rejoindre
+          </button>
         </div>
       </div>
     </div>
@@ -3480,7 +3684,11 @@
                 −
               </button>
               <span class="avdis-valeur" id="avdis-valeur">0</span>
-              <button type="button" class="avdis-btn" data-clic="ajusterAvDis(1)">
+              <button
+                type="button"
+                class="avdis-btn"
+                data-clic="ajusterAvDis(1)"
+              >
                 +
               </button>
             </div>
@@ -3993,6 +4201,7 @@
         </svg>
       </div>
     </div>
+    <script src="assets/JS/personnages.js"></script>
     <script src="assets/JS/fiche.js"></script>
   </body>
 </html>

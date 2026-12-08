@@ -115,8 +115,18 @@
       }
     },
     ecrire: function (cle, valeur, silencieux) {
+      // Pendant un rechargement voulu (changement de personnage, chargement
+      // d'une campagne...), aucune sauvegarde automatique ne doit écraser les données.
+      if (DH.ecrituresBloquees) return false;
       try {
+        var ancien = localStorage.getItem(cle);
         localStorage.setItem(cle, valeur);
+        // compteur de modifications pour le rappel de sauvegarde de campagne
+        if (ancien !== valeur && DH.campagne && DH.campagne.noterEcriture) {
+          try {
+            DH.campagne.noterEcriture(cle);
+          } catch (e2) {}
+        }
         return true;
       } catch (e) {
         if (!silencieux) avertirStockage();
@@ -141,6 +151,12 @@
         return false;
       }
     },
+  };
+
+  // Recharge la page en bloquant d'abord toute écriture automatique
+  DH.recharger = function () {
+    DH.ecrituresBloquees = true;
+    location.reload();
   };
 
   // ============================================================

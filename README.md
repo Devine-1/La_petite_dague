@@ -20,6 +20,16 @@ Fonctions principales :
 
 Liste consultable des armes, armures, objets de butin et consommables du jeu, avec leurs caractéristiques.
 
+### Créations personnalisées (onglet « Mes créations » du catalogue)
+
+Dans catalogue.html, l'onglet « Mes créations » permet de créer ses propres classes, sous-classes, domaines (avec leurs 21 cartes : 3 de niveau 1, puis 2 par niveau de 2 à 10), cartes de domaine, environnements, armes principales et secondaires, armures, butins et consommables, un par un ou plusieurs à la suite (« Enregistrer et en créer une autre »). Chaque création peut être modifiée, dupliquée, masquée ou supprimée.
+
+- Export et import en JSON, à l'unité ou en lot (sélection ou tout). L'export d'une classe peut joindre ses sous-classes.
+- Les créations apparaissent automatiquement dans les listes de la fiche (classes, sous-classes, armes, armures, cartes), dans les onglets du catalogue (colonne Source : « Création personnelle ») et, pour les environnements, dans l'écran MJ.
+- Elles sont incluses dans la sauvegarde de campagne.
+- Les domaines du jeu ne sont pas modifiables : une carte créée appartient toujours à un domaine créé. Un domaine supprimé emporte ses cartes.
+- Fichiers : assets/JS/contenu_perso.js (données, fusion, import/export) et assets/JS/catalogue_perso.js (interface).
+
 ### Compendium (Compendium.html)
 
 Bestiaire d'adversaires avec fiches de statistiques incluant les pistes de blessure et de stress à cocher. Permet de dupliquer une fiche pour suivre plusieurs créatures identiques en combat et inclut un éditeur pour créer ou modifier des adversaires personnalisés.
@@ -32,7 +42,7 @@ Le site peut être ouvert directement en local en ouvrant index.html dans un nav
 
 ```
 index.html            Fiche de personnage
-catalogue.html         Catalogue d'équipement
+catalogue.html         Catalogue et créations personnalisées
 Compendium.html         Compendium des adversaires
 carte_interactive.html  Carte personnalisable multi-univers
 assets/JS/             Données du jeu et scripts (classes, ascendances, communautes, domaines, armes, armure, bestiaire, etc.)

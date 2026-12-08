@@ -3288,3 +3288,18 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* Boutons Annuler / Rétablir et nom du personnage dans le bandeau */
+.bandeau-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.bandeau-btn-perso #perso-nom-actif {
+  font-weight: bold;
+  display: inline-block;
+  max-width: 14ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+}

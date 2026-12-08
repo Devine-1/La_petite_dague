@@ -17,7 +17,7 @@
    ============================================================ */
 "use strict";
 
-var VERSION = "2026-12-04-1";
+var VERSION = "2026-12-06-1";
 var CACHE = "dh-" + VERSION;
 var DELAI_RESEAU_MS = 4000;
 
@@ -42,7 +42,11 @@ var FICHIERS = [
   "assets/JS/butin.js",
   "assets/JS/carte.js",
   "assets/JS/classes.js",
+  "assets/JS/catalogue_perso.js",
   "assets/JS/commun.js",
+  "assets/JS/contenu_perso.js",
+  "assets/JS/campagne.js",
+  "assets/JS/personnages.js",
   "assets/JS/communautes.js",
   "assets/JS/consommable.js",
   "assets/JS/domaines.js",

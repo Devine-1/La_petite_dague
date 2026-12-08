@@ -100,6 +100,18 @@
       el.textContent = p.nom;
       nav.appendChild(el);
     });
+    // Sauvegarde / chargement de toute la campagne (voir campagne.js)
+    // Si la page propose déjà la campagne dans son bouton « export » (attribut data-campagne-export),
+    // on n'ajoute pas de bouton dans le menu.
+    if (window.DH && DH.campagne && !document.querySelector('[data-campagne-export]')) {
+      var bc = document.createElement('button');
+      bc.type = 'button';
+      bc.className = 'bandeau-nav-link bandeau-nav-campagne';
+      bc.textContent = 'Campagne';
+      bc.title = 'Sauvegarder ou charger toute la campagne (fiches, carte, écran MJ, compendium, créations du marché noir)';
+      bc.addEventListener('click', DH.campagne.ouvrirMenu);
+      nav.appendChild(bc);
+    }
   }
 
   // ---------- FENÊTRE CLÉ / VERROU ----------

@@ -362,6 +362,7 @@
   }
 </style>
 <script src="assets/JS/commun.js"></script>
+<script src="assets/JS/campagne.js"></script>
 <script src="assets/JS/acces.js"></script>
 </head>
 <body>
@@ -741,6 +742,7 @@
 
 <script src="assets/JS/bestiaire.js"></script>
 <script src="assets/JS/environnements.js"></script>
+<script src="assets/JS/contenu_perso.js"></script>
 <script>
 // ============================================================
 // UTILITAIRES
@@ -1380,12 +1382,15 @@ function chargerEcranMJFichier(input){
 }
 
 // Sauvegarde automatique locale (au cas où l'onglet se ferme sans export manuel)
+function sauvegarderEcranMJMaintenant(){
+  clearTimeout(sauvegardeAutoTimer);
+  DH.stockage.ecrireJSON(LS_CLE_ECRANMJ, collecterEtatEcranMJ());
+}
 function planifierSauvegardeAutoEcranMJ(){
   clearTimeout(sauvegardeAutoTimer);
-  sauvegardeAutoTimer = setTimeout(function(){
-    DH.stockage.ecrireJSON(LS_CLE_ECRANMJ, collecterEtatEcranMJ());
-  }, 400);
+  sauvegardeAutoTimer = setTimeout(sauvegarderEcranMJMaintenant, 400);
 }
+DH.avantSauvegardeCampagne.push(sauvegarderEcranMJMaintenant);
 function restaurerSauvegardeAutoEcranMJ(){
   const brut = DH.stockage.lire(LS_CLE_ECRANMJ);
   if(!brut) return;
