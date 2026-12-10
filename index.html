@@ -27,6 +27,30 @@
     <script src="assets/JS/acces.js"></script>
     <script src="assets/JS/notes_session.js"></script>
     <script src="assets/JS/export_pdf.js"></script>
+    <script>
+      // Ouverture de la page toujours tout en haut (pas de position restaurée ni de décalage dû au rendu JS)
+      (function () {
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        var utilisateurAScrolle = false;
+        ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (e) {
+          window.addEventListener(e, function () { utilisateurAScrolle = true; }, { passive: true, once: true });
+        });
+        function enHaut() {
+          if (location.hash || utilisateurAScrolle) return;
+          window.scrollTo(0, 0);
+        }
+        document.addEventListener("DOMContentLoaded", function () {
+          enHaut();
+          setTimeout(enHaut, 100);
+          setTimeout(enHaut, 400);
+        });
+        window.addEventListener("load", function () {
+          enHaut();
+          setTimeout(enHaut, 150);
+        });
+        window.addEventListener("pageshow", enHaut);
+      })();
+    </script>
   </head>
   <body>
     <div class="effet-ouverture" id="effet-ouverture" aria-hidden="true"></div>
