@@ -15,19 +15,19 @@ const ARTISTE_MARTIALE_DATA = {
       note: "Prenez la fiche des Postures Martiales et choisissez deux postures du palier 1. À chaque montée de niveau, choisissez une posture supplémentaire du même tier ou d'un tier inférieur.",
     },
     focus: {
-      titre: "Focus",
+      titre: "Concentration",
       texte:
-        "Le Focus représente l'équilibre, la clarté et le contrôle de votre personnage. Une fois par repos pendant un moment de calme, vous pouvez vider votre esprit et recentrer vos instincts martiaux. Effacez votre compteur Focus, puis lancez un certain nombre de d6 égal à votre Instinct et gagnez Focus égal au résultat le plus élevé obtenu. Vous pouvez détenir un maximum de 6 Focus.",
+        "Les postures sont des positions du corps qui permettent à l’Artiste martial d’attaquer, de réagir ou de se défendre en combat. Tant qu’elle est active, chaque posture accorde à votre personnage une capacité, un bonus ou une aptitude.\n\nVous choisissez deux postures de Palier 1 lorsque vous prenez votre carte de sous-classe de base. Cochez la case à côté de chacune d’elles pour indiquer que votre personnage les connaît et y a accès. Cochez une nouvelle posture de votre palier ou d’un palier inférieur chaque fois que vous gagnez un niveau.",
     },
     changement: {
-      titre: "Changer de posture",
+      titre: "Adopter une posture",
       texte:
-        "Vous pouvez dépenser un Focus pour passer à une Posture de combat et obtenir ses effets. Vous ne pouvez passer qu'aux postures que vous avez marquées comme connues. Lorsque vous adoptez une posture, elle est considérée comme votre position active jusqu'à ce que vous en abandonniez.\n\nVous ne pouvez pas passer à plus d'une position active à la fois. Tant que vous n'adoptez pas une posture, vous n'êtes pas considéré comme étant dans une posture ou comme ayant une posture active.",
+        "Vous pouvez dépenser une Concentration pour adopter une posture martiale afin de bénéficier de ses effets. Vous ne pouvez choisir que des postures que vous connaissez. Quand vous adoptez une posture, elle est considérée comme étant votre posture active jusqu’à ce que l’abandonniez.\n\nVous ne pouvez pas avoir plus d’une posture active en même temps. Tant que vous n’avez pas adopté une posture, vous n’êtes pas considéré comme étant dans en posture ni comme ayant une posture active.",
     },
     sortie: {
-      titre: "Sortie d'une posture",
+      titre: "Abandonner une posture",
       texte:
-        "Si vous êtes déjà en posture et passez à une autre, vous sortez automatiquement de l'ancienne. Vous sortez aussi de votre posture active si vous subissez des dégâts Grave ou si vous marquez votre dernier PB. Sinon, vous sortez à la fin de la scène et vous perdez les bénéfices en cours.",
+        "Si vous êtes déjà dans une posture lorsque vous passez à une autre posture, vous abandonnez automatiquement celle qui était active auparavant. Vous abandonnez aussi votre posture active lorsque vous subissez des dégâts Graves ou que vous cochez votre dernier point de Blessure. Sinon, vous abandonnez votre posture active à la fin de la scène. Quand vous abandonnez votre posture, vous perdez les avantages qui lui sont associés. ",
     },
   },
 
@@ -38,19 +38,20 @@ const ARTISTE_MARTIALE_DATA = {
         {
           id: "favori",
           nom: "Favori",
-          description: "Donne un bonus de dégâts égal à un trait de votre choix.",
+          description:
+            "Donne un bonus de dégâts égal à un trait de votre choix.",
         },
         {
-          id: "revigorant",
-          nom: "Revigorant",
+          id: "vivifiant",
+          nom: "Vivifiant",
           description:
-            "À chaque attaque réussie, lancez un d4. Résultat 4 = gagnez un Focus.",
+            "Sur une attaque réussie, lancez un d4. Sur un 4, gagnez une Concentration",
         },
         {
           id: "rapide",
           nom: "Rapide",
           description:
-            "Lors de votre attaque, vous pouvez dépenser un Focus ou marquer un Stress pour viser une autre créature dans la portée avec cette attaque.",
+            "Quand vous effectuez une attaque, vo s pouvez dépenser une Concentration ou cocher un Stress pour cibler une autre créature à portée avec cette attaque.",
         },
         {
           id: "fiable",
@@ -66,25 +67,25 @@ const ARTISTE_MARTIALE_DATA = {
           id: "agressif",
           nom: "Agressif",
           description:
-            "-1 à votre Esquive. Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et retirez le plus bas résultat.",
+            "Subissez un malus de −1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le moins bon résultat.",
         },
         {
           id: "ancre",
           nom: "Ancré",
           description:
-            "+2 à vos seuils de dégâts. Tant que vous êtes en Ancré, vous ne pouvez pas être déplacé contre votre volonté.",
+            "Vous bénéficiez d’un bonus de +2 à vos seuils de dégâts. Dans cette posture, vous ne pouvez pas être déplacé contre votre volonté.",
         },
         {
           id: "defensive",
           nom: "Défensive",
           description:
-            "Les jets d'attaque vous visant en mêlée ont Désavantage à moins que l'attaquant dépense un Stress pour annuler ce Désavantage.",
+            "Les jets d’attaque qui vous visent en Mêlée sont effectués avec un désavantage, à moins que l’attaquant ne coche un Stress pour annuler ce désavantage.",
         },
         {
           id: "dun-autre-monde",
           nom: "D'un autre monde",
           description:
-            "À une attaque réussie, vous pouvez infliger des dégâts physiques ou magiques.",
+            " Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques.",
         },
       ],
     },
@@ -92,27 +93,28 @@ const ARTISTE_MARTIALE_DATA = {
       palier: 3,
       postures: [
         {
-          id: "agripper",
-          nom: "Agripper",
+          id: "alerte",
+          nom: "Alerte",
           description:
-            "À une attaque réussie en mêlée, dépensez un Focus ou marquez un Stress pour retenir temporairement la cible ou la projeter jusqu'à Portée Proche.",
+            "Quand vous êtes ciblé par une attaque, vous pouvez cocher un Stress pour gagner un bonus d’un d6 à votre Esquive contre cette attaque.",
         },
         {
           id: "effrayant",
           nom: "Effrayant",
-          description: "À une attaque réussie, la cible doit marquer un Stress.",
+          description:
+            " Sur une attaque réussie, la cible doit cocher un Stress",
         },
         {
           id: "stable",
           nom: "Stable",
           description:
-            "Vous pouvez dépenser un Focus au lieu d'un Emplacement d'Armure pour réduire les dégâts.",
+            " Vous pouvez dépenser une Concentration au lieu d’un Emplacement d’armure pour réduire les dégâts.",
         },
         {
-          id: "vigilant",
-          nom: "Vigilant",
+          id: "empoignade",
+          nom: "Empoignade",
           description:
-            "Quand vous êtes ciblé par une attaque, vous pouvez marquer un Stress pour gagner un bonus de d6 à votre Esquive contre l'attaque.",
+            " En cas d’attaque réussie en Mêlée, vous pouvez dépenser une Concentration ou cocher un Stress pour Bloquer temporairement la cible ou la projeter jusqu’à Courte portée.",
         },
       ],
     },
@@ -120,10 +122,10 @@ const ARTISTE_MARTIALE_DATA = {
       palier: 4,
       postures: [
         {
-          id: "ecrasement",
-          nom: "Écrasement",
+          id: "affinée",
+          nom: "Affinée",
           description:
-            "Quand vous infligez des dégâts Grave, vous pouvez dépenser un Espoir pour forcer la cible à marquer un PB supplémentaire.",
+            "Dépensez une Concentration avant d’effectuer le jet d’attaque pour gagner un bonus de + 1 à votre Compétence pour cette attaque.",
         },
         {
           id: "exigeant",
@@ -132,16 +134,16 @@ const ARTISTE_MARTIALE_DATA = {
             "Quand vous faites un 1 sur un dé de dégâts, vous pouvez le traiter comme la valeur maximale du dé.",
         },
         {
-          id: "aiguise",
-          nom: "Aiguisé",
+          id: "rigoureuse",
+          nom: "Rigoureuse",
           description:
-            "Dépensez un Focus avant votre jet d'attaque pour gagner +1 à votre Compétence pour ce jet.",
+            "Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez le considérer comme la valeur la plus élevée de ce dé.",
         },
         {
           id: "isoler",
           nom: "Isoler",
           description:
-            "Vous avez un Avantage sur les jets d'attaque lorsqu'il n'y a pas d'autres créatures à Très Proche portée de vous ou de votre cible.",
+            "Gagnez un avantage aux jets d ’attaque quand aucune autre créature ne se trouve à Très courte portée de vous ou de votre cible. ",
         },
       ],
     },

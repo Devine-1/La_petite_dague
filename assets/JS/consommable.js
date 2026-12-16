@@ -489,9 +489,9 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 3,
       rarete: "Ordinaire",
-      nom: "Graine verglacienne",
+      nom: "Graine verglaçante",
       description:
-        "Vous pouvez utiliser cet éclat de glace pour geler instantanément une étendue d'eau jusqu'à portée Proche.",
+        "Vous pouvez utiliser cet éclat de glace pour geler instantanément une zone d'eau jusqu'à Courte portée.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -529,17 +529,17 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 8,
       rarete: "Ordinaire",
-      nom: "Salive chimérique",
+      nom: "Salive de chimère",
       description:
-        "Vous pouvez appliquer cette salive sur une arme qui inflige des dégâts physiques pour changer son type de dégâts en magique jusqu'à votre prochain repos.",
+        "Vous pouvez appliquer cette salive sur une arme infligeant des dégâts physiques afin de changer le type de dégâts en dégâts magiques jusqu'à votre prochain repos.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 9,
       rarete: "Ordinaire",
-      nom: "Sachet de poussière spatiale",
+      nom: "Paquet de poussière spatiale",
       description:
-        "Cette poussière rend tout ce qu'elle recouvre plus léger que l'air. Un sachet contient assez de poussière pour recouvrir le contenu d'un panier de pique-nique, et les effets durent une heure.",
+        "Tout ce qui est recouvert de cette poussière est plus léger que l'air. Un sachet contient suffisamment de poudre pour recouvrir le contenu d'un panier de pique-nique, et les effets durent une heure.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -553,25 +553,25 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 11,
       rarete: "Ordinaire",
-      nom: "Poudre du voyant de la mort",
+      nom: "Poudre d'oracle des morts",
       description:
-        "Vous pouvez saupoudrer cette poudre sur un cadavre récent pour faire apparaître une reprise spectrale de la dernière minute de sa vie.",
+        "Vous pouvez saupoudrer cette poudre sur le corps d'une personne récemment décédée afin de manifester une reproduction spectrale de ses derniers instants de vie.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 12,
       rarete: "Ordinaire",
-      nom: "Sel du pourfendeur",
+      nom: "Sel du tueur",
       description:
-        "Vous pouvez répandre ce sel en ligne le long des rebords de fenêtre ou des seuils pour créer une barrière magique que les créatures mortes-vivantes ne peuvent pas franchir tant que la ligne n'est pas rompue.",
+        "Vous pouvez répandre ce sel en formant une ligne le long des rebords de fenêtre ou des seuils de porte afin de créer une barrière magique que les créatures mort-vivantes ne pourront franchir tant que cette ligne ne sera pas brisée.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 13,
       rarete: "Ordinaire",
-      nom: "Lait de yakamel",
+      nom: "Lait de yackamelle",
       description:
-        "Après avoir bu ce lait, la prochaine fois que vous effacez 1 point de blessure ou plus, vous effacez un point de blessure supplémentaire.",
+        "Après avoir consommé ce lait, la prochaine fois que vous effacez un point de Blessure, vous en effacez un de plus.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -585,7 +585,7 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 15,
       rarete: "Ordinaire",
-      nom: "Huile de vase rouge",
+      nom: "Huile de viscosité rouge",
       description:
         "Vous pouvez enduire votre arme de cette huile. La prochaine attaque réussie que vous faites avec cette arme inflige 1d8 dégâts magiques supplémentaires et Enflamme temporairement la cible. Tant qu'elle est Enflammée, la cible subit 1d4 dégâts magiques quand elle est mise en avant.",
     },
@@ -595,13 +595,13 @@ const CONSOMMABLE_DATA = {
       rarete: "Ordinaire",
       nom: "Camp instantané",
       description:
-        "Vous pouvez déplier cette petite boîte mécanique en une tente de camping assez grande pour abriter six personnes en toute sécurité. La tente s'effondre à la fin de votre prochain repos long.",
+        "Vous pouvez enduire votre arme de cette huile. La prochaine attaque réussie que vous effectuez avec cette arme inflige 1d8 dégâts magiques supplémentaires et Enflamme temporairement la cible. Tant qu'elle est Enflammée, la cible subit 1d4 dégâts magiques quand elle est mise en avant.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 17,
       rarete: "Ordinaire",
-      nom: "Fagot de pattes d'araignée",
+      nom: "Ballot de pattes d'araignées",
       description:
         "Vous pouvez manger ces pattes d'araignée pour marcher sur les murs jusqu'à votre prochain repos.",
     },
@@ -609,25 +609,25 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 18,
       rarete: "Ordinaire",
-      nom: "Bouteille de brume de Ciscane",
+      nom: "Flacon de brouillard ciscan",
       description:
-        "Vous pouvez briser ce bocal pour remplir la zone à portée Proche d'une brume magique. Une créature qui entre dans la brume efface un Stress et devient Cachée.",
+        "Vous pouvez briser ce flacon pour remplir l'espace jusqu'à Courte portée d'une brume magique. Une créature qui entre dans cette brume efface un Stress et devient Cachée.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 19,
       rarete: "Ordinaire",
-      nom: "Graine d'épine-claquante",
+      nom: "Graine d'épineux entravant",
       description:
-        "Vous pouvez lancer cette graine vers un point que vous voyez. Elle explose en un enchevêtrement de lianes qui Bloque temporairement toutes les créatures à portée Proche de ce point.",
+        "Vous pouvez lancer cette graine à un endroit que vous pouvez voir. Elle se transforme en un enchevêtrement de vignes qui Bloquent temporairement toutes les créatures à Courte portée de cet endroit..",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 20,
       rarete: "Ordinaire",
-      nom: "Bouteille de lutin",
+      nom: "Bouteille farfadet",
       description:
-        "Quand vous cochez votre dernier point de blessure, cette bouteille se brise pour libérer le Lutin qu'elle contient. Le Lutin efface tous vos points de blessure avant de s'effacer du Royaume mortel.",
+        "Quand vous cochez votre dernier point de Blessure, cette bouteille se brise pour libérer le farfadet à l'intérieur. Le farfadet efface tous vos points de Blessure avant de disparaître du Royaume mortel.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -641,41 +641,41 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 22,
       rarete: "Ordinaire",
-      nom: "Fleur commère",
+      nom: "Fleur-potins",
       description:
-        "Vous pouvez planter cette graine dans la terre. Elle pousse instantanément en une petite fleur qui enregistre tout ce qu'elle entend pendant une semaine maximum. Quand on la cueille, la fleur récite ce qu'elle a enregistré en temps réel, puis se fane.",
+        "Vous pouvez planter cette graine dans de la terre. Elle se transforme aussitôt en une petite fleur qui enregistre tout ce qu’elle entend pendant un maximum d'une semaine. Lorsqu'on la cueille, la fleur récite ce qu'elle a enregistré en temps réel, puis elle se fane.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 23,
       rarete: "Ordinaire",
-      nom: "Jeton de déplacement",
+      nom: "Jeton d'illusion",
       description:
-        "Vous pouvez avaler ce jeton pour conjurer deux illusions de vous-même que vous pouvez contrôler. Chaque illusion dure jusqu'à ce qu'elle subisse des dégâts ou jusqu'à votre prochain repos.",
+        "Vous pouvez avaler ce jeton pour invoquer deux illusions de vous-même que vous contrôlez. Chaque illusion dure jusqu'à ce qu'elle subisse des dégâts ou jusqu'à votre prochain repos.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 24,
       rarete: "Ordinaire",
-      nom: "Poussière de la guenaude nocturne",
+      nom: "Poussière de mégère nocturne",
       description:
-        "Vous pouvez souffler cette poussière au visage d'un adversaire pour l'empêcher d'effacer du Stress jusqu'à votre prochain repos long.",
+        "Vous pouvez souffler cette poussière au visage d'un adversaire pour l'empêcher d'effacer du Stress jusqu'à votre prochain long repos.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 25,
       rarete: "Inhabituel",
-      nom: "Fil auto-cousant",
+      nom: "Fil autonome",
       description:
-        "Vous pouvez utiliser ce fil pour effacer soit un point de blessure, soit 2 emplacements d'armure.",
+        "Vous pouvez utiliser ce fil pour effacer soit un point de Blessure, soit 2 Emplacements d'armure.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 26,
       rarete: "Inhabituel",
-      nom: "Fortune du tailleur de pierre",
+      nom: "Aubaine du maçon",
       description:
-        "Quand vous jetez cette brique grise au sol, elle devient immédiatement un mur de pierre solide de 2m de haut, 3m de large et 50cm d'épaisseur.",
+        "Lorsque vous jetez cette brique grise par terre, elle se transforme immédiatement en un mur de pierre solide de 1,8 m de haut, 3 m de large et 60 cm d'épaisseur.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -689,17 +689,17 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 28,
       rarete: "Inhabituel",
-      nom: "Onguent de salamandre",
+      nom: "Baume de salamandre",
       description:
-        "Vous pouvez appliquer cet onguent sur votre peau pour vous rendre immunisé à la chaleur jusqu'à votre prochain repos.",
+        "Vous pouvez appliquer ce baume sur votre peau pour être immunisé contre la chaleur jusqu'à votre prochain repos.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 29,
       rarete: "Inhabituel",
-      nom: "Huile de vase verte",
+      nom: "Huile de viscosité verte",
       description:
-        "Vous pouvez enduire votre arme de cette huile. La prochaine attaque réussie que vous faites avec cette arme inflige 1d8 dégâts magiques supplémentaires et Corrode temporairement la cible. Tant qu'elle est Corrodée, la cible subit un malus de −2 à ses seuils de dégâts.",
+        "Vous pouvez enduire votre arme de cette huile. La prochaine attaque réussie que vous effectuez avec cette arme inflige 1d8 dégâts magiques supplémentaires et Corrode temporairement la cible. Tant qu'elle est Corrodée, la cible subit un malus de −2 à ses seuils de dégâts",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -713,25 +713,25 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 31,
       rarete: "Inhabituel",
-      nom: "Orbe de lumière lunaire",
+      nom: "Orbe de clair de lune",
       description:
-        "Vous pouvez briser cet orbe pour que la zone à portée Très éloignée paraisse en pleine nuit éclairée par la lune pendant les 24 heures suivantes.",
+        "Vous pouvez briser cet orbe pour que la zone jusqu'à Très longue portée soit baignée de la lumière de la lune pour les prochaines 24 h.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 32,
       rarete: "Inhabituel",
-      nom: "Flasque de Midas",
+      nom: "Flasque de transmutation",
       description:
-        "Vous pouvez verser cette petite flasque de liquide alchimique sur un objet ordinaire pour le transmuter instantanément en une poignée d'or.",
+        "Vous pouvez verser le contenu de cette petite fiole de liquide alchimique sur un objet ordinaire pour le transformer instantanément en une poignée d’or.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 33,
       rarete: "Inhabituel",
-      nom: "Bâton d'inversion",
+      nom: "Bâton de réversion",
       description:
-        "Vous pouvez briser ce bâton contre le sol pour inverser une transformation ou un effet magique à portée Éloignée.",
+        "Vous pouvez briser ce bâton contre le sol pour annuler une transformation ou un effet magique jusqu’à Longue portée.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -745,9 +745,9 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 35,
       rarete: "Inhabituel",
-      nom: "Éclat d'Embérite",
+      nom: "Fragment d’ambérite",
       description:
-        "Choisissez un point à portée Éloignée. Toutes les cibles à portée Proche de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et devenir temporairement En flammes. Tant qu'elle est En flammes, une créature doit lancer un d4 chaque fois qu'elle effectue un jet d'action. Sur un résultat de 1, elle coche un point de blessure. Sur un résultat de 4, elle efface la condition En flammes.",
+        "Choisissez un point jusqu’à Longue portée. Toutes les cibles à Courte portée de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et être temporairement Embrasées. Tant qu’elle est Embrasée, une cible doit lancer 1d4 chaque fois qu’elle effectue un jet d’action. Sur un résultat de 1, elle coche un point de Blessure. Sur un résultat de 4, elle se débarasse de son état Embrasé.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -755,7 +755,7 @@ const CONSOMMABLE_DATA = {
       rarete: "Inhabituel",
       nom: "Éclat d'Arcticite",
       description:
-        "Choisissez un point à portée Éloignée. Toutes les cibles à portée Proche de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et devenir temporairement Bloquées par la glace.",
+        "Choisissez un point jusqu’à Longue portée. Toutes les cibles à Courte portée de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et devenir temporairement Bloquées par la glace.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -763,15 +763,15 @@ const CONSOMMABLE_DATA = {
       rarete: "Rare",
       nom: "Éclat de Fulgurite",
       description:
-        "Choisissez un point à portée Éloignée. Toutes les cibles à portée Proche de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et cocher 1d4 Stress tandis que la foudre crépite dans la zone.",
+        "Choisissez un point jusqu’à Longue portée. Toutes les cibles à Courte portée de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et cocher 1d4 Stress tandis que la foudre crépite dans la zone.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 38,
       rarete: "Rare",
-      nom: "Philtre du démiurge",
+      nom: "Breuvage de démiurge",
       description:
-        "Vous pouvez boire ce philtre pour obtenir un bonus de +1 à votre Compétence pour votre prochain jet d'attaque réussi.",
+        "Vous pouvez boire ce breuvage pour bénéficier d’un bonus de +1 à votre Compétence lors de votre prochain jet d’attaque réussi.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -793,25 +793,25 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 41,
       rarete: "Rare",
-      nom: "Mixture cacophonique",
+      nom: "Concoction cacophonique",
       description:
-        "Quand vous buvez cette potion, tout ce que vous dites ou faites durant l'heure suivante devient impossible à relater pour un témoin. Toute tentative de sa part de communiquer ce qu'il a vu, entendu ou perçu d'une autre façon sort confuse ou dénuée de sens.",
+        "Lorsque vous buvez cette potion, tout ce que vous dites ou faites au cours de l’heure qui suit est impossible à raconter pour un témoin. Toutes les tentatives pour raconter ce qu’il a vu, entendu ou perçu d’une manière ou d’une autre se traduisent par des propos incohérents ou absurdes.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 42,
       rarete: "Rare",
-      nom: "Hydromel cauchemardesque",
+      nom: "Hydromel du cauchemar",
       description:
-        "Vous pouvez boire cette potion pour découvrir la plus profonde peur de la prochaine personne dont vous croisez le regard. Quand vous le faites, le MJ gagne une Peur.",
+        "Vous pouvez boire cette potion pour découvrir les plus grandes peurs de la prochaine personne dont vous croisez le regard. Lorsque vous le faites, le MJ gagne une Peur.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 43,
       rarete: "Rare",
-      nom: "Pieu d'abjuration",
+      nom: "Piquet d’abjuration",
       description:
-        "Vous pouvez planter ce pieu dans le sol et faire une proclamation. Jusqu'à votre prochain repos, une créature à portée Éloignée du pieu qui transgresse cette proclamation doit cocher un Stress. Le pieu dure jusqu'à votre prochain repos, puis se brise.",
+        "Vous pouvez enfoncer ce piquet dans le sol et faire une proclamation. Jusqu’à votre prochain repos, toute créature jusqu’à Longue portée du piquet qui enfreint cette proclamation doit cocher un Stress. Cet effet perdure jusqu’à votre prochain repos, puis le piquet se désagrège.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -819,23 +819,23 @@ const CONSOMMABLE_DATA = {
       rarete: "Rare",
       nom: "Linceul du psychopompe",
       description:
-        "Vous pouvez poser ce linceul sur le cadavre d'une créature récemment décédée. L'esprit de la créature entre dans le linceul et devient votre assistant spectral jusqu'au prochain lever du soleil, moment où il franchit le voile de la mort et emporte le linceul avec lui.",
+        "Vous pouvez placer ce linceul sur le corps d’une créature récemment décédée. L’esprit de la créature pénètre dans le linceul et devient votre assistant spectral jusqu’au prochain lever du soleil, moment où il franchit le voile de la mort et emporte le linceul avec lui.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 45,
       rarete: "Rare",
-      nom: "Fiole d'encre profonde",
+      nom: "Fiole d’encre noire",
       description:
-        "Vous pouvez boire cette bouteille d'encre pour vous transformer en un céphalopode à peu près de votre taille pendant l'heure suivante. Vous obtenez une peau caoutchouteuse, des os souples, la capacité de respirer sous l'eau et de nouveaux membres jusqu'à en avoir huit au total.",
+        "En buvant cette bouteille d’encre, vous vous transformerez en céphalopode de taille à peu près équivalente à la vôtre pendant une heure. Votre peau devient caoutchouteuse, vos os sont souples, vous gagnez la capacité de respirer sous l’eau ainsi que de nouveaux membres jusqu’à ce que vous en ayez huit.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 46,
       rarete: "Rare",
-      nom: "Tonique de Mesmer",
+      nom: "Tonique envoûteur",
       description:
-        "Quand vous buvez ce tonique, la seule chose que vous pouvez entendre jusqu'à votre prochain repos, ce sont les pensées de surface des créatures à portée Très proche.",
+        "Quand vous buvez ce tonique, la seule chose que vous pouvez entendre jusqu’à votre prochain repos, ce sont les pensées superficielles des créatures situées à Très courte portée.",
     },
     {
       source: "Espoir et Peur (2027)",
@@ -849,7 +849,7 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 48,
       rarete: "Rare",
-      nom: "Sérum formoïde",
+      nom: "Sérum de formoïde",
       description:
         "Vous pouvez boire cette potion pour devenir un essaim de 16 millions de fourmis jusqu'à la fin de la scène. Vous conservez et avez accès à tout votre équipement, votre butin et vos aptitudes.",
     },
@@ -857,73 +857,73 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 49,
       rarete: "Légendaire",
-      nom: "Onguent de peau d'acier",
+      nom: "Baume de peau d’acier",
       description:
-        "Vous pouvez appliquer cet onguent sur votre peau pour obtenir un bonus à vos seuils de dégâts égal à votre palier jusqu'à la fin de la scène.",
+        "Vous pouvez appliquer ce baume sur votre peau pour bénéficier d’un bonus à vos seuils de dégâts égal à votre palier jusqu’à la fin de la scène.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 50,
       rarete: "Légendaire",
-      nom: "Pomélo du demi-dieu",
+      nom: "Pamplemousse divin",
       description:
-        "Vous pouvez manger cet agrume pour effacer tous vos points de blessure et votre Stress.",
+        "Vous pouvez manger cet agrume pour effacer tous vos points de Blessure et tous vos points de Stress.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 51,
       rarete: "Légendaire",
-      nom: "Esprit de peau de serpent",
+      nom: "Essence de peau de serpent",
       description:
-        "Vous pouvez boire cette potion pour muer de votre couche de peau extérieure et guérir une cicatrice.",
+        "Vous pouvez boire cette potion pour faire tomber la couche externe de votre peau et soigner une cicatrice.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 52,
       rarete: "Légendaire",
-      nom: "Malédiction du magicien",
+      nom: "Imprécation du magicien",
       description:
-        "Quand vous libérez l'âme piégée de ce lanceur de sorts, vous pouvez lancer un sort d'une carte de votre réserve comme si elle était dans votre sélection. Cela ne fonctionne pas pour les cartes placées définitivement en réserve.",
+        "Lorsque vous libérez l’âme emprisonnée de ce lanceur de sorts, vous pouvez lancer un sort d’une carte de votre caveau comme si elle se trouvait dans votre main. Cela ne fonctionne pas pour des cartes qui sont dans votre caveau de manière permanente.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 53,
       rarete: "Légendaire",
-      nom: "La rupture par excellence",
+      nom: "Sectionneur quintessentiel",
       description:
-        "Vous pouvez utiliser cette lame magique pour trancher un lien magique ou métaphysique, comme un enchantement, un contrat, un lien magique ou un serment divin. Quand vous le faites, la lame se brise.",
+        "Vous pouvez utiliser cette lame magique pour rompre un lien magique ou métaphysique, tel qu’un enchantement, un contrat, un lien magique ou un serment divin. Quand vous le faites, la lame se brise.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 54,
       rarete: "Légendaire",
-      nom: "Masque du soi d'écho",
+      nom: "Masque d’autre soi",
       description:
-        "Vous pouvez porter ce masque lors de votre prochain passage de niveau pour échanger les valeurs de n'importe lesquels de vos traits. Quand vous le faites, le masque devient votre visage permanent.",
+        "Vous pouvez porter ce masque pendant votre prochaine montée de niveau pour permuter les valeurs de n’importe lesquels de vos traits. Quand vous le faites, le masque devient votre visage permanent.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 55,
       rarete: "Légendaire",
-      nom: "Cloche du nécro-cavalier",
+      nom: "Cloche de nécrodestrier",
       description:
-        "Vous pouvez briser cette cloche rouillée et sans battant contre le sol pour invoquer un destrier squelettique qui sort de terre et vous sert jusqu'au prochain lever du soleil.",
+        "Vous pouvez briser cette cloche rouillée et sans battant contre le sol pour invoquer un destrier squelettique qui surgit de la terre et vous sert jusqu’au prochain lever du soleil.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 56,
       rarete: "Légendaire",
-      nom: "Manteau de drake",
+      nom: "Mantelet de drake",
       description:
-        "Vous pouvez utiliser cette antique peau de dragon enchantée pour acquérir des caractéristiques draconiques jusqu'à la fin de la scène, moment où la peau tombe en lambeaux. D'ici là, vous pouvez voler et obtenez un bonus de +5 à vos seuils de dégâts et un bonus de +1 à votre Compétence.",
+        "Vous pouvez utiliser cette vieille peau de dragon enchantée pour acquérir des caractéristiques draconiques jusqu’à la fin de la scène, moment où la peau se désagrège en lambeaux. Jusqu’à ce que cela se produise, vous pouvez voler et vous gagnez un bonus de +5 à vos seuils de dégâts et un bonus de +1 à votre Compétence.",
     },
     {
       source: "Espoir et Peur (2027)",
       jet: 57,
       rarete: "Légendaire",
-      nom: "Sophisme du joueur",
+      nom: "Tromperie du joueur",
       description:
-        "Vous pouvez dépenser autant de poignées d'or que vous voulez en les plaçant dans ce pot en céramique à fente, en forme de cochon. Quand vous lancez le pot vers un point à portée Éloignée, il explose et inflige 1d20 dégâts magiques par poignée d'or dépensée à toutes les créatures à portée Proche de ce point. Tout l'or contenu dans le pot est détruit.",
+        "Vous pouvez dépenser autant de poignées d’or que vous le souhaitez en les glissant dans ce récipient en céramique muni d’une fente et en forme de cochon. Quand vous lancez le récipient vers un point situé jusqu’à Longue portée, celui-ci explose et inflige 1d20 dégâts magiques pour chaque poignée d’or dépensée à toutes les créatures se trouvant à Courte portée de ce point. L’or du récipient est détruit.",
     },
     {
       source: "Espoir et Peur (2027)",

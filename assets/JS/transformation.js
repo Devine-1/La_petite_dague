@@ -9,14 +9,14 @@ const TRANSFORMATIONS_DATA = {
         "Les demi-dieux sont des créatures mortelles dont les veines coulent avec le sang des dieux.",
       aptitudes: [
         {
-          nom: "Doué",
+          nom: "Don divin",
           description:
-            "Vous gagnez un bonus de +1 à action, réaction, et jet de dégâts.",
+            "Vous bénéficiez d’un bonus de +1 aux jets d’action, de réaction et de dégâts.",
         },
         {
-          nom: "Poids de la divinité",
+          nom: "Fardeau de la divinité",
           description:
-            "Lorsque vous échouez à un lancer, vous devez marquer un stress ou le MJ gagne un Peur.",
+            "Lorsque vous échouez à un jet, vous devez cocher un Stress ou le MJ gagne une Peur.",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -30,12 +30,12 @@ const TRANSFORMATIONS_DATA = {
         {
           nom: "Affaires inachevées",
           description:
-            "Travaillez avec votre MJ pour décider quel but ou quel désir vous maintient lié au Royaume Mortel. Lorsque vous remplissez cette condition, vous traversez le voile de la mort.",
+            "En accord avec votre MJ, déterminez quel objectif ou quel désir vous retient dans le Royaume mortel. Lorsque vous l’accomplissez, vous franchissez le voile de la mort.",
         },
         {
           nom: "Éphémère",
           description:
-            "Votre corps oscille entre l’être corporel et l’être non corporel. vous êtes résistant à dommages physiques, cependant vous le double dégâts magiques, et vous pouvez dépenser 2 Stress pour traverser momentanément un objet solide.",
+            "Votre corps oscille entre la corporalité et l’immatérialité. Vous êtes résistant aux dégâts physiques, subissez le double de dégâts magiques et pouvez cocher 2 Stress pour traverser momentanément un objet solide.",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -43,17 +43,18 @@ const TRANSFORMATIONS_DATA = {
     {
       id: "reanime",
       nom: "Réanimé",
-      description: "Les réanimés sont des créatures qui ont été ramenées à la vie par la magie ou la science.",
+      description:
+        "Les réanimés sont des créatures qui ont été ramenées à la vie par la magie ou la science.",
       aptitudes: [
         {
           nom: "Cadavre",
           description:
-            "Pendant un repos, vous pouvez dégager Points de blessure seulement si vous avez accès aux restes d'une créature récemment décédée. Décrivez comment vous utilisez ces matériaux pour entretenir votre cadavre.",
+            "Lors d’un repos, vous ne pouvez effacer des points de Blessure que si vous disposez des restes d’une créature récemment décédée. Expliquez comment vous utilisez ces restes pour entretenir votre cadavre.",
         },
         {
-          nom: "Ne restera pas mort",
+          nom: "Refus de mourir",
           description:
-            "Quand vous choisissez acte de mort «tout risquer» et échouez, vous pouvez effacer définitivement un PB pour réussir à la place. Lorsque c’est le cas, vous continuez d’utiliser la valeur du Dé d’Espoir pour retirer des PB et du Stress. Lorsque vous marquez définitivement votre dernier PB, vous traversez le voile de la mort.",
+            "Quand vous choisissez l’acte de mort Le tout pour le tout et que vous échouez, vous pouvez cocher un point de Blessure de manière permanente pour à la place réussir. Quand vous le faites, vous utilisez toujours la valeur du dé d’Espoir pour effacer des points de Blessure et de Stress. Lorsque vous cochez votre dernier point de Blessure définitivement, vous franchissez le voile de la mort.",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -67,12 +68,12 @@ const TRANSFORMATIONS_DATA = {
         {
           nom: "Changer de forme",
           description:
-            "Pendant un repos, vous pouvez échanger votre ascendance actuelle avec une autre ascendance. Lorsque vous le faites, décrivez comment votre apparence change pour refléter cette nouvelle ascendance.",
+            "Lors d’un repos, vous pouvez utiliser un acte de pause pour remplacer votre ascendance actuelle par une autre. Lorsque vous le faites, décrivez en quoi votre apparence change.",
         },
         {
-          nom: "Superficielle",
+          nom: "Transformation superficielle",
           description:
-            "Vous ne bénéficiez que d’une seule des caractéristiques de l’ascendance choisie, et vous sélectionnez laquelle au moment de choisir l’ascendance. Vous pouvez utiliser un repos pour choisir une autre caractéristique de cette même ascendance.",
+            "Vous ne bénéficiez des avantages que d’une seule aptitude de l’ascendance que vous avez choisie, que vous déterminez au moment de choisir cette ascendance. Vous pouvez utiliser un acte de pause pour choisir une aptitude différente pour cette ascendance.",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -86,12 +87,12 @@ const TRANSFORMATIONS_DATA = {
         {
           nom: "Crocs",
           description:
-            "Lance une attaque en utilisant la caractéristique de ton choix pour mordre une cible à portée Corps-à-Corps. En cas de réussite, infligez d6 dégâts physiques en utilisant votre Compétence.",
+            "Effectuez une attaque en utilisant un trait de votre choix pour mordre une cible en Mêlée. Si vous réussissez, vous infligez d6 dégâts physiques, basés sur votre Compétence.",
         },
         {
-          nom: "Alimentation",
+          nom: "Se nourrir",
           description:
-            "Lors d’une attaque «Crocs» réussie contre une créature qui peut saigner, vous pouvez marquer un Stress pour vous alimenter. Placez un nombre de jetons sur cette carte égal au nombre de PB que la cible marque. Vous pouvez en stocker jusqu’à 6 à la fois. Avant de faire un jet d’action, vous pouvez dépenser un jeton pour changer votre Dé de Peur à d20. Lorsque vous prenez un repos long, retirez un jeton. Tant qu’il n’y a pas de jeton sur cette carte, vous effectuez les jets d’action et de réaction avec un désavantage.",
+            "Si vous réussissez votre attaque de « Crocs » contre une créature qui peut saigner, vous pouvez cocher un Stress pour vous nourrir. Placez sur cette carte un nombre de jetons égal au nombre de points de Blessure cochés par la cible. Vous pouvez avoir jusqu’à 6 jetons en même temps. Avant d’effectuer un jet d’action, vous pouvez dépenser un jeton pour utiliser un d20 pour votre dé de Peur. Quand vous prenez un long repos, retirez un jeton. Tant qu’il n’y a pas de jetons sur cette carte, vous effectuez vos jets d’action et de réaction avec un désavantage.",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -105,12 +106,12 @@ const TRANSFORMATIONS_DATA = {
         {
           nom: "Forme de Loup",
           description:
-            "Lorsque vous marquez 1 PB ou plus, vous pouvez marquer un Stress pour entrer en Forme de Loup. Tant que vous êtes dans cette forme, vous gagnez un bonus de 1d10 aux jets d’attaque et de dégâts. Lorsque vous lancez un jet avec Espoir alors que vous êtes en Forme de Loup, vous devez marquer un Stress. Votre Forme de Loup dure tant que vous ne passez pas dans votre « Carnage hurlant » ou tant que vous ne vous reposez pas.",
+            "Quand vous cochez au moins 1 point de Blessure, vous pouvez cocher un Stress pour prendre votre Forme de loup. Sous cette forme, vous gagnez un bonus de 1d10 aux jets d’attaque et de dégâts. Lorsque vous effectuez un jet avec Espoir alors que vous êtes sous Forme de loup, vous devez cocher un Stress. Votre Forme de loup dure jusqu’à ce que vous entriez dans votre « Frénésie hurlante » ou que vous vous reposiez.",
         },
         {
-          nom: "Carnage hurlant",
+          nom: "Frénésie hurlante",
           description:
-            "Lorsque vous marquez votre dernier Stress en Forme de Loup, vous entrez dans une folie meurtrière. Lancez un nombre de D20 égal à votre palier et infligez autant de dégâts physiques à toutes les créatures dans une portée Très Proche, puis sortez de la Forme de Loup.",
+            "Quand vous cochez votre dernier Stress alors que vous êtes sous Forme de loup, vous devenez frénétique. Lancez un nombre de dés d20 égal à votre palier et infligez ce nombre de points de dégâts physiques à toutes les créatures situées à Très courte portée, puis quittez votre Forme de loup.",
         },
       ],
       source: "Espoir et Peur (2027)",

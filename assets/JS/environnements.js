@@ -849,8 +849,8 @@ var ENVIRONNEMENTS_DATA = {
       source: "Livre de règle (2026)",
     },
     {
-      id: "atelier-abandonne-de-l-alchimiste",
-      nom: "Atelier abandonné de l'alchimiste",
+      id: "atelier-d-alchimiste-abandonne",
+      nom: "Atelier d'alchimiste abandonné ",
       palier: 1,
       type: "Exploration",
       description:
@@ -859,31 +859,31 @@ var ENVIRONNEMENTS_DATA = {
         "Abattre la barrière entre la vie et la mort, attirer la foudre du ciel, pousser les machines au-delà de leurs limites",
       difficulte: 11,
       adversaires:
-        "Restes de laboratoire (Créature artificielle, Élémentaire de feu mineur, Colosse zombie rapiécé, Nuée de rats)",
+        "Vestiges d’expériences (Créature artificielle, Élémentaire de feu mineur, Zombi mastodonte rapiécé, Nuée de rats)",
       aptitudes: [
         {
           nom: "Cabinet de curiosités",
           tag: "Passive",
           texte:
-            "Les étagères, placards et tables de l'atelier sont encombrés de bibelots macabres, dont des parties de corps dans des bocaux de formol et des instruments chirurgicaux ensanglantés. Une fois par scène, un PJ peut faire un jet d'Instinct pour chercher quelque chose d'utile dans le chaos.",
+            "Les étagères, les placards et les tables de l’atelier sont encombrés d’objets macabres, notamment des parties de corps conservées dans des bocaux remplis de formol et des instruments chirurgicaux ensanglantés. Une fois par scène, un PJ peut effectuer un jet d’Instinct pour tenter de repérer quelque chose d’utile au milieu du chaos.",
           questions:
-            "Qu'étudiait l'alchimiste ? Quelle odeur vous submerge tandis que vous fouillez dans ses affaires ?",
+            "Qu’est-ce que l’alchimiste étudiait ? Quelle odeur vous assaille lorsque vous fouillez ses affaires ?",
         },
         {
-          nom: "Machinerie étrange",
+          nom: "Étrange machine",
           tag: "Passive",
           texte:
-            "L'atelier renferme de nombreux appareils technologiques bizarres et instruments scientifiques. Un PJ peut faire un jet de Savoir pour tenter de comprendre leur fonctionnement. En cas de succès, il peut le faire marcher. En cas d'échec, il casse quelque chose et subit 1d8+4 dégâts magiques directs, électrocuté et aspergé de produits chimiques corrosifs.",
+            "L’atelier abrite de nombreux instruments scientifiques insolites et les divers éléments d’une étrange machine. Un PJ peut effectuer un jet de Savoir pour comprendre comment elle fonctionne. Sur un succès, il parvient à la faire fonctionner. En cas d’échec, il casse quelque chose et subit 1d8+4 dégâts magiques directs à cause du choc électrique et des produits chimiques dont il est aspergé.",
           questions:
-            "À quoi servent ces machines ? Que mesurent ces instruments ?",
+            "Quelle est la fonction de cette machine ? Que mesurent ces instruments ?",
         },
         {
-          nom: "Il est vivant !",
+          nom: "C’est vivant !",
           tag: "Action",
           texte:
-            "Compte à rebours de conséquence (6).\nUn orage s'amasse au-dessus, menaçant de frapper l'assemblage de paratonnerres installé au sommet de l'atelier. Activez le compte à rebours et décrivez comment la puissance de l'orage augmente chaque fois qu'il diminue quand un PJ fait un jet d'action. Quand il se déclenche, la foudre frappe l'assemblage et surcharge les machines de l'atelier, qui explosent après avoir ressuscité l'un des projets abandonnés de l'alchimiste. Chaque cible à portée Proche de la machinerie doit réussir un jet de réaction d'Agilité ou subir 1d10 dégâts magiques. Invoquez une Expérience ratée à un endroit de l'atelier et gagnez une Peur pour chaque PJ à portée Très proche d'elle.",
+            "Compte à rebours de conséquence (6). Un orage se prépare, menaçant de faire s’abattre la foudre sur le paratonnerre installé au sommet de l’atelier. Activez le compte à rebours et décrivez comment la puissance de l’orage croît en intensité chaque fois que le compte à rebours diminue lorsqu’un PJ effectue un jet d’action. Quand il arrive à terme, la foudre s’abat sur le paratonnerre et provoque une surcharge des machines de l’atelier, qui explosent après avoir redonné vie à l’un des projets abandonnés de l’alchimiste. Chaque cible à Courte portée de la machine doit réussir un jet de réaction d’Agilité ou subir 1d10 dégâts magiques. Invoquez une Expérience ratée dans l’atelier et gagnez une Peur pour chaque PJ à Très courte portée de la chose.",
           questions:
-            "Qu'est-ce que l'alchimiste cherchait à accomplir avec cette expérience ? Où s'est-il procuré les matériaux ?",
+            "Que tentait d’accomplir l’alchimiste avec cette expérience ? Où a-t-il trouvé les matériaux nécessaires ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -894,42 +894,42 @@ var ENVIRONNEMENTS_DATA = {
       palier: 1,
       type: "Exploration",
       description:
-        "Un vaste cimetière rempli de pierres tombales en ruine, d'arbres tordus possédés par les morts et de cryptes envahies de mousse et de lierre.",
+        "Un cimetière tentaculaire, parsemé de pierres tombales délabrées, d’arbres tordus hantés par les morts et de cryptes envahies par la mousse et le lierre.",
       impulsions:
-        "L'enterrer six pieds sous terre, l'étouffer de brouillard, l'attirer avec des promesses de trésors ensevelis, déchaîner les morts agités",
+        "les attirer avec la promesse d’un trésor enfoui dans un tombeau, les enterrer six pieds sous terre, les étouffer dans le brouillard, libérer les morts qui ne trouvent pas le repos",
       difficulte: 11,
       adversaires:
-        "Esprits corrompus (Défenseur racine-profonde, Fantôme), Morts-vivants (Guerrier squelette, Meute de zombies, Colosse zombie rapiécé)",
+        "Esprits corrompus (Défenseur enraciné, Apparition), Mort-vivant (Guerrier squelette, Meute de zombis, Zombi mastodonte rapiécé) ",
       aptitudes: [
         {
-          nom: "Une place de plus",
+          nom: "De la place pour un de plus",
           tag: "Passive",
           texte:
-            "Si un PJ marque son dernier PB dans le cimetière, il devient un Spectre au lieu d'effectuer un mouvement de mort. Tant qu'il est un Spectre, un PJ peut communiquer avec les vivants mais ne peut pas interagir avec le monde physique, et il doit rester à portée Proche de son cadavre ou traverser le voile de la mort. Cette condition est effacée quand le PJ efface un PB.",
+            "Si un PJ coche son dernier PB au cimetière, il se transforme en Ectoplasme au lieu d’effectuer un acte de mort. Tant qu’il est un Ectoplasme, un PJ peut communiquer avec les vivants, mais ne peut pas interagir avec le monde physique ; il doit rester à Courte portée de son cadavre ou traverser le voile de la mort. Le PJ se débarrasse de cet état quand il efface un PB.",
           questions:
-            "Quelles nouvelles informations ou expériences un PJ gagne-t-il en devenant un spectre ? Comment le groupe peut-il réunir l'esprit du PJ avec sa chair ? Que se passe-t-il si leur rituel tourne mal ?",
+            "Quelles nouvelles informations ou expériences un PJ acquiert-il en devenant un ectoplasme ? Comment le groupe peut-il réunir l’esprit et le corps du PJ ? Que se passe-t-il si le rituel ne se déroule pas comme prévu ?",
         },
         {
           nom: "Terre consacrée",
           tag: "Passive",
           texte:
-            "Au centre du cimetière se trouve une chapelle apparemment intacte. Sur un jet d'Instinct réussi, un PJ peut découvrir que ce bâtiment est sanctifié contre les habitants du cimetière. À l'intérieur de la chapelle, les PJ ont l'avantage aux jets d'action pour combattre ou chasser les esprits et les morts-vivants.",
+            "Au centre du cimetière se trouve une chapelle qui semble intacte. En réussissant un jet d’Instinct, un PJ peut découvrir que ce bâtiment est protégé contre les habitants du cimetière. À l’intérieur, les PJ ont l’avantage aux jets d’action visant à combattre ou à repousser les esprits et les morts-vivants.",
           questions:
-            "Qui a sanctifié ce lieu, et que lui est-il arrivé ? Quelles reliques saintes peut-on trouver ici ?",
+            "Qui a consacré ce lieu, et qu’est-il advenu de ces personnes ? Quelles reliques sacrées peut-on y trouver ?",
         },
         {
           nom: "Miasme brumeux",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour remplir une zone à portée Loin d'un brouillard ectoplasmique rampant qui suinte à travers la terre détrempée. Quand un PJ fait un jet avec Peur dans le miasme, il doit marquer un Stress.",
+            "Dépensez une Peur pour recouvrir une zone située à Longue portée d’un brouillard ectoplasmique qui suinte de la terre détrempée. Quand un PJ effectue un jet avec Peur quand il est dans le miasme, il coche un Stress.",
           questions:
-            "Quelles horreurs les PJ voient-ils dans le brouillard ? Quelle odeur désorientante le miasme dégage-t-il ?",
+            "Quelles horreurs les PJ aperçoivent-ils dans le brouillard ? Quelle odeur perturbante le miasme dégage-t-il ?",
         },
         {
-          nom: "Les morts se lèvent",
+          nom: "Les morts se relèvent",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour faire jaillir des mains de morts-vivants du sol sous un PJ. La cible doit réussir un jet de réaction d'Agilité ou de Présence ou marquer un Stress et devenir temporairement Entravée, les mains l'agrippant.",
+            "Dépensez une Peur pour que des mains de morts-vivants jaillissent de la terre sous les pieds d’un PJ. La cible doit réussir un jet de réaction d’Agilité ou de Présence ou cocher un Stress et se retrouver temporairement Bloquée lorsque des mains l’agrippent.",
           questions:
             "Qui étaient ces gens de leur vivant ? Pourquoi ont-ils été enterrés ici ? Pourquoi ne restent-ils pas morts ?",
         },
@@ -937,9 +937,9 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Les morts ne meurent pas facilement",
           tag: "Réaction",
           texte:
-            "Quand un adversaire devrait marquer son dernier PB, lancez un d6. Sur un résultat de 5 ou 6, l'adversaire ne le marque pas.",
+            "Lorsqu’un adversaire coche son dernier PB, lancez un d6. Sur un résultat de 5 ou 6, l’adversaire ne coche pas son dernier PB.",
           questions:
-            "Qui a ordonné à cette terre de rejeter la mort ? En quoi les morts reviennent-ils différents ici ?",
+            "Qui a ordonné à cette terre de rejeter la mort ? En quoi les morts réanimés ici sont-ils différents ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -950,44 +950,44 @@ var ENVIRONNEMENTS_DATA = {
       palier: 1,
       type: "Social",
       description:
-        "Roturiers et nobles se rassemblent des environs pour une célébration d'une semaine.",
+        "Les roturiers comme les nobles affluent des environs pour une semaine de festivités.",
       impulsions:
-        "Exprimer la culture et l'histoire locales, nouer de nouvelles relations, renforcer la communauté",
+        "Mettre en valeur la culture et l’histoire locales, nouer de nouvelles relations, renforcer la communauté",
       difficulte: 11,
       adversaires:
-        "Sécurité du festival (Garde à lame, Chef de la garde), Notables locaux (Roturier, Marchand, Petit noble), Vauriens divers (Bandit Couteau dentelé, Laquais)",
+        "Sécurité du festival (Garde épéiste, Chef de la garde), Personnalités locales (Roturier, Marchand, Noble mesquin), Vauriens en tout genre (Bandit et Laquais du Couteau sinueux)",
       aptitudes: [
         {
-          nom: "Souvenez-vous, souvenez-vous",
+          nom: "Commémoration",
           tag: "Passive",
           texte:
-            "Cette période de l'année marque un anniversaire important ou un événement astronomique, comme la fondation de la ville ou le solstice d'été. Sur un jet de Savoir réussi, un PJ peut répondre à l'une des questions ci-dessous (ou à deux, s'il réussit de façon critique). En cas d'échec, il répond à une question, mais vous décidez quelle partie de sa réponse est inexacte et vous gagnez une Peur.- Le festival célèbre une culture ou une exportation essentielle à l'économie d'ici. De quoi s'agit-il ?- Pourquoi le festival n'a-t-il pas eu lieu l'an dernier ?- Ce festival ressemble à un autre organisé dans une région voisine.",
+            "Cette période de l’année marque un anniversaire important ou un événement astronomique, comme la fondation de la ville ou le solstice d’été. En réussissant un jet de Savoir, un PJ peut répondre à l’une des questions suivantes (ou à deux, s’il obtient un succès critique). En cas d’échec, il ne répond qu’à une seule question, mais vous décidez quelle partie de sa réponse est inexacte et vous gagnez une Peur.\n• Cette fête célèbre une récolte ou un produit d’exportation essentiel à l’économie locale. Qu’est-ce que c’est ?\n• Pourquoi la fête n’a-t-elle pas eu lieu l’année dernière ?\n• Cette fête est similaire à une autre qui se tient dans une région voisine. En quoi diffèrent-elles ?",
           questions:
-            "Qu'est-ce qui les rend différents ?Que célèbrent les habitants ? Pour quoi le festival est-il réputé ? Comment les PJ en ont-ils entendu parler pour la première fois ?",
+            "Que célèbrent les habitants ? Pourquoi cette fête est-elle réputée ? Comment les PJ en ont-ils entendu parler ?",
         },
         {
           nom: "Machinations politiques",
           tag: "Passive",
           texte:
-            "Tant que tout le monde est rassemblé au même endroit, les habitants en profitent pour étouffer des querelles, attirer de nouvelles affaires et naviguer dans la politique locale. Un PJ peut fourrer son nez dans ces tractations en faisant un jet de Présence. En cas de succès, il établit un contact avec une personnalité locale qui peut lui donner un travail, partager des informations importantes ou faire des présentations utiles. En cas d'échec, il doit marquer un Stress.",
+            "Alors que tout le monde est réuni au même endroit, les habitants en profitent pour apaiser les querelles, trouver de nouvelles opportunités commerciales et influencer la politique locale. Un PJ peut s’en mêler en effectuant un jet de Présence. Sur un succès, il noue des liens avec une personnalité locale susceptible de lui proposer un emploi, de lui communiquer des informations importantes ou de lui présenter des individus utiles. En cas d’échec, il coche un Stress.",
           questions:
-            "Quelle nouvelle crise est sur toutes les lèvres ? Pourquoi cette communauté ne peut-elle pas résoudre le problème seule ? Quelle récompense peut-elle offrir aux PJ en échange de leur aide ?",
+            "Quelle nouvelle crise est au cœur de toutes les discussions ? Pourquoi cette communauté ne peut-elle pas résoudre ce problème toute seule ? Quelle récompense peut-elle offrir aux PJ en échange de leur aide ?",
         },
         {
           nom: "Que les jeux commencent !",
           tag: "Action",
           texte:
-            "L'un des événements phares du festival est une compétition sportive ou une série de jeux. Si un ou plusieurs PJ se lancent dans la compétition, présentez des rivaux à affronter. Pour l'emporter, les PJ doivent accomplir un compte à rebours de progression (5) pour gagner des épreuves ou marquer des points avant que leurs rivaux n'accomplissent un compte à rebours de conséquence (5).",
+            "L’un des événements phares de la fête est une compétition sportive ou une série de jeux. Si un ou plusieurs PJ y participent, faites-leur affronter des rivaux. Pour l’emporter, les PJ doivent achever un compte à rebours de progression (5) afin de gagner des épreuves ou de marquer des points avant que leurs rivaux ne terminent un compte à rebours de conséquences (5).",
           questions:
-            "Quelles compétences ou capacités cette compétition met-elle à l'épreuve ? Que gagne le vainqueur ? Pourquoi l'échec n'est-il pas envisageable pour les PJ ou leurs rivaux ?",
+            "Quelles compétences ou quels dons ce concours permet-il de mettre en valeur ? Que remporte le vainqueur ? Pourquoi ni les PJ ni leurs rivaux, ne peuvent se permettre de perdre ?",
         },
         {
-          nom: "Figure locale légendaire",
+          nom: "Légende locale",
           tag: "Action",
           texte:
-            "Le festival culmine avec l'arrivée d'une figure du folklore local qui remplit des fonctions particulières pour la communauté, comme distribuer des friandises aux enfants, chahuter la noblesse ou bénir les récoltes de l'année suivante. Si les PJ témoignent à cette figure la déférence et le respect appropriés, ils obtiennent une bénédiction adaptée, comme une prophétie énigmatique ou une babiole magique, et gagnent 1d4 Espoir à répartir entre les membres du groupe. S'ils insultent la figure, ils subissent 1d6+2 dégâts magiques sous sa malédiction, et vous gagnez une Peur.",
+            "Le festival culmine avec l’arrivée d’un personnage issu du folklore local qui accomplit des tâches particulières pour la communauté, comme distribuer des friandises aux enfants, taquiner la noblesse ou bénir les récoltes de l’année suivante. Si les PJ font preuve de la déférence et du respect qui lui sont dus, ils reçoivent une bénédiction appropriée, telle qu’une prophétie énigmatique ou une babiole magique, et gagnent 1d4 Espoir qu’ils se répartissent entre eux. S’ils insultent la personnalité, ils subissent 1d6+2 dégâts magiques, car celle-ci les maudit, et vous gagnez une Peur.",
           questions:
-            "S'agit-il d'une entité unique ou d'un rôle transmis de personne en personne ? Quelle forme distinctive possède-t-elle ? Quelle est la source de son pouvoir d'accorder bienfaits et fléaux ?",
+            "S’agit-il d’un être unique ou d’un rôle transmis de génération en génération ? A-t-il un aspect particulier ? D’où lui vient le pouvoir d’accorder des faveurs et d’infliger des malédictions ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -998,43 +998,44 @@ var ENVIRONNEMENTS_DATA = {
       palier: 1,
       type: "Social",
       description:
-        "Une célébration à l'échelle de toute la communauté, avec beaucoup trop de boisson, de nourriture et de plaisir.",
+        "Une fête pour toute la communauté avec beaucoup trop d’alcool, de nourriture et de divertissements.",
       impulsions:
-        "Rassembler tout le monde, célébrer une occasion mémorable, encourager l'abandon festif",
+        "rassembler tout le monde, célébrer un événement mémorable, encourager l’exubérance festive",
       difficulte: 11,
       adversaires:
-        "Apprenti assassin, Garde, Marchand, Petit noble, Mercenaire, Espion",
+        " Apprenti assassin, Garde, Marchand, Noble mesquin, Mercenaire, Espion",
       aptitudes: [
         {
-          nom: "Langues déliées et amitiés rapides",
+          nom: "Bavardages et amitiés rapides",
           tag: "Passive",
           texte:
-            "Tout le monde est ici pour passer un bon moment. Les PJ ont l'avantage aux jets de Présence pour socialiser avec les autres fêtards.",
-          questions: "Que célèbre-t-on ? Où est la fête ? Qui paie la note ?",
+            "Tout le monde est là pour passer un bon moment. Les PJ ont l’avantage lors des jets de Présence pour nouer des contacts avec les autres festoyeurs",
+          questions:
+            "Quelle est la raison de cette fête ? Où se déroule-t-elle ? Qui paie pour cette fête ?",
         },
         {
-          nom: "Le divertissement de la soirée",
+          nom: "Divertissements de la soirée",
           tag: "Action",
           texte:
-            "L'hôte du festin lance la partie divertissement de la soirée. Chaque PJ peut faire un jet d'action pour initier une prestation, une compétition ou un autre divertissement léger. Un PJ qui réussit devient un Invité d'honneur. Jusqu'à la fin du festin, un Invité d'honneur peut réclamer un cadeau à l'hôte, puis effacer la condition.",
+            " L’hôte du banquet donne le coup d’envoi des divertissements de la soirée. Chaque PJ peut effectuer un jet d’action pour initier un spectacle, une compétition ou toute autre distraction ludique. Un PJ qui réussit devient un Invité d’honneur. Jusqu’à la fin du festin, un Invité d’honneur peut réclamer un présent à l’hôte, puis effacer cet état.",
           questions:
-            "Que veut voir ou entendre l'hôte plus que tout ? Que peut-il offrir aux PJ en retour ?",
+            "Qu’est-ce que l’hôte souhaite voir ou entendre par-dessus tout ? Que peut-il offrir aux PJ en échange ?",
         },
         {
           nom: "Il y en a toujours un...",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour Piéger un PJ dans une conversation avec la personne la plus désagréable de la fête jusqu'à ce que le PJ réussisse un jet d'action pour s'extirper de ce trou noir social. Tant qu'il est Piégé, un PJ ne peut pas faire de jets d'action sauf pour tenter d'effacer cette condition. Quand un PJ Piégé rate un jet d'action, il doit marquer un Stress.",
+            "Dépensez une Peur pour Piéger un PJ dans une conversation avec la personne la plus désagréable de la fête jusqu’à ce qu’il réussisse un jet d’action pour échapper à ce trou noir social. Tant qu’il est Piégé, un PJ ne peut effectuer de jets d’action sauf pour tenter de se débarrasser de cet état. Quand un PJ Piégé rate un jet d’action, il coche un Stress.",
           questions:
-            "Qu'est-ce qui rend ce raseur si désagréable ? Qu'est-ce qui tient à coeur au PJ et que le raseur rabaisse ou méprise sans cesse ? De quoi ennuyeux ou affreux le raseur ne peut-il s'empêcher de parler ?",
+            "Qu’est-ce qui rend cet individu si déplaisant ? Qu’est-ce qui tient à cœur au PJ et que cet individu minimise ou rejette sans cesse ? De quelle chose ennuyeuse ou pénible cet individu n’arrête-t-il pas de parler ?",
         },
         {
-          nom: "Dernier verre",
+          nom: "Dernière tournée",
           tag: "Réaction",
           texte:
-            "Après une longue nuit, les fêtards commencent à partir. Quand le festin se termine, tous les PJ ayant participé aux festivités effacent tout leur Stress et gagnent un Espoir. De plus, chaque Invité d'honneur efface tous ses PB et gagne un Espoir supplémentaire, puis efface la condition. Chaque PJ qui a abusé doit réussir un jet de réaction de Force ou avoir la Gueule de bois jusqu'à son prochain repos. Tant qu'il a la Gueule de bois, un PJ subit un malus de -1 aux jets d'action.",
+            "Après une longue nuit, les festoyeurs commencent à se disperser. À la fin du festin, tous les PJ ayant pris part aux festivités effacent tout leur Stress et gagnent un Espoir. De plus, chaque Invité d’honneur efface tous ses PB et gagne un Espoir supplémentaire, puis efface cet état. Chaque PJ qui a trop bu doit réussir un jet de réaction de Force, sous peine d’avoir la Gueule de bois jusqu’à son prochain repos. Un PJ qui a la Gueule de bois subit un malus de −1 à ses jets d’action.",
           questions:
-            "Quelles histoires folles les PJ se racontent-ils en quittant la fête ? Qui les PJ voient-ils s'enlacer de façon inattendue ensuite ?",
+            "Quelles histoires farfelues les PJ se racontent-ils les uns aux autres en quittant la fête ? Qui les PJ voient-ils en train de flirter de manière inattendue juste après ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1045,12 +1046,12 @@ var ENVIRONNEMENTS_DATA = {
       palier: 1,
       type: "Traversée",
       description:
-        "Une étendue misérable d'eau visqueuse, de créatures toxiques et de pourriture.",
+        "Une étendue insalubre d’eau vaseuse, de créatures toxiques et de pourriture.",
       impulsions:
-        "Corrompre, mettre l'accent sur la putréfaction, révéler le tordu et l'anormal, rendre malade",
+        "corrompre, accentuer la putréfaction, révéler ce qui est perverti et contre nature, écœurer",
       difficulte: 11,
       adversaires:
-        "N'importe quel mort-vivant (Squelette, Zombie, Gardien spectral), Rat géant, Vase verte, Ronce enchevêtrée",
+        " n’importe quel mort-vivant (Squelette, Zombi, Gardien spectral), Rat géant, Viscosité verte, Ronces enchevêtrées",
       aptitudes: [
         {
           nom: "Maladie du marais",
@@ -1061,28 +1062,28 @@ var ENVIRONNEMENTS_DATA = {
             "Le marais grouille-t-il de vie, est-il rempli de décomposition, ou les deux ? Quelle force a flétri ce marais, et quels signes de ses origines subsistent ?",
         },
         {
-          nom: "Pataugeant dans la boue",
-          tag: "Passive",
-          texte:
-            "Quand un PJ se déplace dans le cadre d'une action, il ne peut se déplacer que jusqu'à portée Très proche. Les jets d'action pour se déplacer plus loin que la portée Très proche ont le désavantage. Avant de lancer, un PJ peut marquer un Stress pour supprimer ce désavantage.",
-          questions:
-            "Quelles créatures, vivantes ou non, rôdent sous la surface trouble de l'eau ? Où ou comment les PJ trouvent-ils un répit loin de l'eau nauséabonde ?",
-        },
-        {
-          nom: "Fleur-pourriture",
+          nom: "Lumières dansantes",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour saupoudrer de pollen nocif une zone à portée Loin. Chaque cible dans cette zone doit réussir un jet de réaction de Force ou d'Instinct ou subir 1d6+3 dégâts magiques et devenir Vulnérable jusqu'à la fin de la scène.",
+            "Dépensez une Peur pour recouvrir de pollen toxique une zone située à Longue portée. Chaque cible dans cette zone doit réussir un jet de réaction de Force ou d’Instinct ou subir 1d6+3 dégâts magiques et être Vulnérable jusqu’à la fin de la scène.",
           questions:
-            "Comment pouvez-vous deviner que les plantes qui émettent ce pollen sont carnivores ? Quels cauchemars ou paysages oniriques l'odeur du pollen évoque-t-elle ?",
+            "Comment pouvez-vous savoir que les plantes qui émettent ce pollen sont carnivores ? Quels cauchemars ou paysages oniriques l’odeur du pollen suscite-t-elle ?",
+        },
+        {
+          nom: "Fange marécageuse",
+          tag: "passive",
+          texte:
+            "Lorsqu’un PJ se déplace dans le cadre d’une action, il ne peut le faire que jusqu’à Très courte portée. Les jets d’action pour se déplacer plus loin qu’à Très courte portée ont un désavantage. Avant de faire son jet, un PJ peut cocher un Stress pour ne pas subir ce désavantage.",
+          questions:
+            "Quelles créatures, vivantes ou non, se cachent sous la surface trouble de l’eau ? Où et comment les PJ peuvent-ils échapper un moment à cette eau nauséabonde ?",
         },
         {
           nom: "Lumières dansantes",
           tag: "Action",
           texte:
-            "Au début d'un repos, vous pouvez dépenser une Peur pour que des orbes flottants fascinent les personnes épuisées et attirent un PJ plus profondément dans le marais. Un autre PJ peut utiliser un mouvement de temps mort pour faire un jet d'action afin de partir à sa recherche. En cas de succès, les deux PJ retournent au camp et peuvent choisir leurs mouvements de temps mort normalement. En cas d'échec, ou si personne ne part à sa recherche, le PJ perdu revient des heures plus tard, couvert de boue et pire, et ne peut pas choisir de mouvements de temps mort avant son prochain repos.",
+            "Au début d’un repos, vous pouvezdépenser une Peur pour que des orbes flottants ensorcellent un PJ épuisé et l’entraînent plus profondément dans le marais. Un autre PJ peut utiliser un acte de pause afin d’effectuer un jet d’action pour le retrouver. En cas de succès, les deux PJ reviennent au campement et peuvent choisir leurs actes de pause normalement. En cas d’échec, ou si personne ne part à sa recherche, le PJ perdu revient quelques heures plus tard, couvert de boue et pire encore, et ne peut pas choisir d’actes de pause avant son prochain repos.",
           questions:
-            "Que voit le PJ perdu dans les lumières qui l'attire dans les ténèbres ? Quels autres aperçus de beauté surprenante les PJ rencontrent-ils ici ?",
+            "Qu’est-ce que le PJ égaré a vu dans ces lumières qui l’ont attiré vers les ténèbres ? Quels autres aperçus d’une beauté surprenante les PJ vont-ils découvrir ici ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1093,68 +1094,68 @@ var ENVIRONNEMENTS_DATA = {
       palier: 1,
       type: "Traversée",
       description:
-        "Un dédale tortueux de tunnels désaffectés creusés dans la roche par une exploitation minière vouée à l'échec.",
+        "Un dédale sinueux de tunnels abandonnés, creusés dans la roche par une société minière vouée à disparaître.",
       impulsions:
-        "Empoisonner le groupe avec des gaz mortels, gronder et s'effondrer, séparer le groupe, le faire rebrousser chemin",
+        " empoisonner le groupe avec des gaz mortels, provoquer des secousses et des effondrements, diviser le groupe, le faire s’égarer",
       difficulte: 11,
       adversaires:
-        "Araignées Sombretoile (Tisseuse de Sombretoile, Nuée de Sombretoile (8/PB), Chasseuse Sombretoile, Reine Sombretoile), Fantômes de mineurs (Poltergeist, Feux follets)",
+        "Araignées tramesombres (Rampant tramesombre, Fileur tramesombre, Nuée de tramesombres), Fantômes de mineurs (Poltergeist, Feux follets)",
       aptitudes: [
         {
-          nom: "Noir complet",
+          nom: "Obscurité totale",
           tag: "Passive",
           texte:
-            "Il n'y a aucune lumière, naturelle ou autre, dans ces tunnels miniers souterrains. Demandez aux PJ ce qu'ils utilisent pour s'éclairer ou comment ils trouvent autrement leur chemin dans le noir. Les PJ sans source de lumière fiable font leurs jets d'action et de réaction avec désavantage.",
+            "Il n’y a aucune lumière, naturelle ou autre, dans ces galeries minières souterraines. Demandez aux PJ ce qu’ils utilisent pour s’éclairer ou comment ils s’orientent dans l’obscurité. Ceux qui ne disposent pas d’une source de lumière fiable effectuent leurs jets d’action et de réaction avec un désavantage.",
           questions:
-            "Quel combustible alimente la source de lumière du groupe, et combien de temps tiendra-t-elle ? Quelle attention indésirable la lumière attire-t-elle ?",
+            "Quel type de combustible alimente la source de lumière du groupe, et quelle est son autonomie ? Quelle attention indésirable cette lumière attire-t-elle ?",
         },
         {
           nom: "Labyrinthe",
           tag: "Passive",
           texte:
-            "Le groupe doit accomplir un compte à rebours de progression (4) pour trouver son chemin à travers les mines. Chaque fois qu'un PJ fait un jet avec Espoir en cherchant son chemin, il découvre l'une des curiosités ci-dessous.\n- Une veine inexploitée de métaux précieux ou de pierres précieuses\n- Divers outils de mineur, dont un wagonnet de mine cassé (mais réparable) en adamantine\n- Des échos psychiques de la fin tragique des mineurs\n- Les cadavres desséchés de mineurs qui se sont perdus dans les tunnels\n- Des lambeaux de soie d'araignée tisse-ténèbres",
+            "Le groupe doit terminer un compte à rebours de progression (4) pour trouver la sortie des mines. Chaque fois qu’un PJ effectue un jet avec Espoir pour trouver son chemin, il découvre l’une des curiosités suivantes.\n• Un filon non exploité de métaux précieux ou de pierres précieuses\n• Divers outils miniers, dont un wagonnet cassé (mais réparable) en adamantine\n• Les échos psychiques de la fin tragique des mineurs\n• Les cadavres desséchés des mineurs qui se sont égarés dans les galeries\n• Les vestiges de toiles d’araignées tramesombres",
           questions:
-            "Qu'extrayaient autrefois les mineurs ici ? Qui, dans le groupe, sait s'orienter sous terre ? Qu'est-ce que les PJ craignent le plus qu'il leur arrive ici ?",
+            "Qu’est-ce que les mineurs extrayaient autrefois ici ? Qui, dans le groupe, sait s’orienter sous terre ? Qu’est-ce que les PJ redoutent le plus dans ces sombres souterrains ?",
         },
         {
           nom: "Dans la toile de l'araignée",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour invoquer une Reine tisse-ténèbres dans son antre tapissé de fils de soie. Elle tombe du plafond à portée Proche d'un PJ et prend immédiatement le devant de la scène.",
+            "Dépensez une Peur pour invoquer une Reine tramesombre dans son repaire parsemé de toiles d’araignée. Elle descend du plafond à Courte portée d’un PJ et elle est immédiatement mise en avant.",
           questions:
-            "Comment la Reine tisse-ténèbres utilise-t-elle son antre à son avantage ? Quels restes de ses repas passés le groupe peut-il trouver ici ?",
+            "Comment la reine tramesombre utilise sa tanière à son avantage ? Quels vestiges de ses repas passés le groupe peut-il trouver ici ?",
         },
         {
           nom: "Effondrement imminent",
           tag: "Réaction",
           texte:
-            "Compte à rebours (2).\nLa première fois que les PJ font un jet avec Peur, décrivez comment le sol vibre subtilement tandis que des rochers bougent au-dessus d'eux, et activez le compte à rebours. Il diminue quand un PJ fait un jet avec Peur. Quand il se déclenche, chaque PJ doit réussir un jet de réaction d'Agilité ou subir 1d8+3 dégâts physiques et être temporairement Entravé par les gravats.",
+            "Compte à rebours (2). \nLa première fois que les PJ effectuent un jet avec Peur, décrivez le sol qui vibre légèrement tandis que des rochers bougent au-dessus de leurs têtes et activez le compte à rebours. Il diminue quand un PJ effectue un jet avec Peur. Quand il arrive à terme, chaque PJ doit réussir un jet de réaction d’Agilité ou subir 1d8+3 dégâts physiques et être temporairement Bloqué par les décombres.",
           questions:
-            "Quels autres signes d'instabilité la mine offre-t-elle au groupe ? À quels nouveaux dangers la nouvelle configuration du réseau de tunnels expose-t-elle le groupe ?",
+            "Quels autres signes d’instabilité le groupe remarque-t-il dans les mines ? À quels nouveaux dangers la configuration du réseau de tunnels expose-t-elle le groupe ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "raid-pirate",
-      nom: "Raid pirate",
+      id: "raid-de-pillards",
+      nom: "Raid de pillards",
       palier: 1,
       type: "Événement",
       description:
-        "Un navire pirate déverse son équipage dans une ville portuaire ou un village côtier pour piller et saccager.",
+        "Un bateau pirate débarque son équipage dans un port ou un village côtier pour se livrer au pillage et au saccage.",
       impulsions:
-        "Y mettre le feu, submerger par la vitesse et le nombre, prendre tout ce qui n'est pas cloué",
+        "provoquer des incendies, les submerger par la vitesse et le nombre, prendre tout ce qui n’est pas cloué au sol",
       difficulte: 11,
       adversaires:
-        "Équipage du navire (Capitaine pirate, Pillards pirates, Brute pirate)",
+        "Équipage du navire (Capitaine pirate, Pirates pillards, Pirate dur à cuire)",
       aptitudes: [
         {
-          nom: "Rallier les habitants",
+          nom: "Mobiliser les habitants",
           tag: "Passive",
           texte:
-            "Compte à rebours de progression (5).\nQuand les pirates apparaissent pour la première fois, activez le compte à rebours. Il diminue quand un PJ réussit un jet d'action pour endiguer le chaos et la destruction du raid pirate. Quand il se déclenche, les habitants, inspirés par les actions du groupe, se joignent au combat contre les pirates. Chaque PJ gagne un dé de Moral d6, qu'il peut dépenser pour l'ajouter à un jet d'action, de réaction ou de dégâts.",
+            "Compte à rebours de progression (5).\nQuand les pirates arrivent, activez le compte à rebours. Il diminue quand un PJ réussit un jet d’action visant à endiguer le chaos et la destruction causés par l’attaque des pirates. Quand il arrive à terme, les habitants, inspirés par les actions du groupe, se joignent à la lutte contre les pirates. Chaque PJ gagne un dé de Moral (d6), qu’il peut dépenser pour améliorer un jet d’action, de réaction ou de dégâts.",
           questions:
-            "Comment les pirates menacent-ils ou mettent-ils en danger la ville, au-delà d'attaquer ses habitants ? De quelles défenses les PJ peuvent-ils tirer parti ?",
+            "En quoi les pirates menacent-ils ou mettent-ils en danger la ville, outre le fait d’attaquer ses habitants ? De quelles défenses les PJ peuvent-ils tirer profit ?",
         },
         {
           nom: "Pourparlers",
@@ -1165,67 +1166,67 @@ var ENVIRONNEMENTS_DATA = {
             "Pourquoi ces pirates respectent-ils assez ce capitaine pour le suivre ? Qu'est-ce qui leur importe plus que le butin mal acquis ?",
         },
         {
-          nom: "Feu les canons !",
+          nom: "Tirez aux canons !",
           tag: "Action",
           texte:
-            "Dépensez jusqu'à 3 Peur pour que le navire pirate tire ses canons sur le combat. Pour chaque Peur dépensée, choisissez un point n'importe où sur le champ de bataille. Chaque PJ à portée Proche d'un ou plusieurs de ces points doit faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 1d8+3 dégâts physiques. Les cibles qui réussissent doivent marquer un Stress ou subir la moitié des dégâts.",
+            "Dépensez jusqu’à 3 Peurs pour que le bateau pirate tire avec ses canons pendant le combat. Pour chaque Peur dépensée, choisissez un endroit du champ de bataille. Chaque PJ à Courte portée d’un ou plusieurs de ces endroits doit effectuer un jet de réaction d’Agilité. Ceux qui ratent subissent 1d8+3 dégâts physiques. Les cibles qui réussissent doivent cocher un Stress ou subir la moitié des dégâts.",
           questions:
-            "Quels dégâts collatéraux ces boulets de canon causent-ils ? Quelles vies mettent-ils en danger sans scrupule ?",
+            "Quels dommages collatéraux ces boulets de canon provoquent-ils ? Qui mettent-ils en danger ?",
         },
         {
-          nom: "Prendre des otages",
+          nom: "Faire des prisonniers",
           tag: "Réaction",
           texte:
-            "Quand un nombre de pirates égal au nombre de PJ dans la scène sont vaincus, lancez un d6. Sur un résultat de 5 ou 6, les pirates changent de tactique, capturant des habitants et se repliant vers le navire pour les rançonner plus tard. Activez un compte à rebours de conséquence (4). Il diminue quand un PJ fait un jet d'action. Quand il se déclenche, les pirates prennent la mer avec leurs victimes.",
+            "Lorsqu’un nombre de pirates égal au nombre de PJ dans la scène a été vaincu, lancez un d6. Sur un résultat de 5 ou 6, les pirates changent de tactique, ils capturent des habitants et se replient sur leur navire afin de pouvoir demander une rançon ultérieurement. Activez un compte à rebours de conséquence (4). Il diminue quand un PJ effectue un jet d’action. Quand il arrive à terme, les pirates partent avec leurs captifs.",
           questions:
-            "Qui les pirates jugent-ils être les meilleurs otages, et pourquoi ? Que veulent-ils en échange du retour des otages ?",
+            "Qui sont les meilleurs prisonniers pour les pirates, et pourquoi ? Que demandent-ils en échange de la libération des captifs ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "tenir-le-front",
-      nom: "Tenir le front",
+      id: "tenez-bon-!",
+      nom: "Tenez bon !",
       palier: 1,
       type: "Événement",
       description:
-        "Le groupe doit repousser plusieurs vagues d'ennemis assez longtemps pour qu'un allié accomplisse un objectif important.",
+        "Palier 1 ÉvénementLe groupe doit repousser plusieurs vagues d’ennemis suffisamment longtemps pour permettre à un allié d’accomplir un objectif important.",
       impulsions:
-        "Faire déferler des vagues d'ennemis sur les rivages du groupe, ne jamais les laisser respirer, viser leur protégé",
+        "faire déferler des vagues d’ennemis sur les PJ, ne leur laisser aucun répit, cibler ce qu’ils protègent",
       difficulte: 11,
-      adversaires: "Gardes, Couteaux dentelés, Pirates, Squelettes, Zombies",
+      adversaires: "Gardes, Couteaux sinueux, Pirates, Squelettes, Zombis",
       aptitudes: [
         {
           nom: "Gardes du corps",
           tag: "Passive",
           texte:
-            "Les PJ doivent protéger un PNJ (leur « Protégé ») assez longtemps pour que le Protégé accomplisse une tâche, comme terminer un rituel magique ou réparer un dispositif mécanique. Au début de la scène, activez un compte à rebours de tâche d'une valeur égale au nombre de PJ dans la scène. Il diminue quand les PJ vainquent une vague d'adversaires. Quand il se déclenche, le Protégé accomplit sa tâche.",
+            "Les PJ doivent protéger un PNJ (leur « Protégé ») suffisamment longtemps pour que celui-ci puisse mener à bien une tâche, comme achever un rituel magique ou réparer un dispositif mécanique. Au début de la scène, activez un compte à rebours de tâche avec une valeur égale au nombre de PJ dans la scène. Ce compte à rebours diminue quand les PJ triomphent d’une vague d’adversaires. Quand il arrive à son terme, le Protégé termine sa tâche.",
           questions:
-            "Qui les PJ protègent-ils, et que cherche à faire le Protégé ? Qui veut les arrêter ? Que se passera-t-il si le Protégé ne parvient pas à accomplir sa tâche ?",
+            "Qui les PJ protègent-ils, et qu’est-ce que leur Protégé essaie d’accomplir ? Qui tente de les arrêter ? Que se passera-t-il si le Protégé ne parvient pas à mener à bien sa tâche ?",
         },
         {
-          nom: "« Je ne dois pas échouer ! »",
+          nom: "« Je n’échouerai pas ! »",
           tag: "Passive",
           texte:
-            "Quand la première vague d'adversaires apparaît, placez un compte à rebours de détermination à côté du Protégé, d'une valeur égale au nombre de PJ dans la scène. Quand un adversaire fait une attaque contre le Protégé, l'attaque réussit automatiquement et fait diminuer le compte à rebours de détermination. Quand il se déclenche, le Protégé s'enfuit, meurt ou est mis hors d'état de nuire.",
+            " Lorsque la première vague d’adversaires apparaît, placez un compte à rebours de résolution à côté du Protégé, dont la valeur est égale au nombre de PJ présents dans la scène. Quand un adversaire effectue une attaque contre le Protégé, elle réussit automatiquement et diminue de 1 le compte à rebours de résolution. Quand il arrive à son terme, le Protégé fuit, meurt ou est neutralisé.",
           questions:
-            "Pourquoi cette tâche est-elle si importante pour le Protégé ? Qu'est-ce qui a le pouvoir de briser sa détermination ?",
+            "Pourquoi cette tâche est-elle tellement importante pour le Protégé ? Qu’est-ce qui peut briser sa résolution ?",
         },
         {
           nom: "Multitudes grouillantes",
           tag: "Passive",
           texte:
-            "Tous les adversaires gagnent l'aptitude « Implacable (2) » : ils peuvent passer sous les projecteurs jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour les mettre sous les projecteurs.",
+            "Tous les adversaires acquièrent l’aptitude Impitoyable (2) : ils peuvent être mis en avant jusqu’à deux fois par tour du MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
           questions:
-            "D'où vient la nouvelle puissance de ces ennemis ? Existe-t-il un moyen de les en couper ?",
+            "D’où provient le nouveau pouvoir de ces adversaires ? Existe-t-il un moyen de les en priver ?",
         },
         {
-          nom: "Vagues sur vagues",
+          nom: "Vagues après vagues",
           tag: "Réaction",
           texte:
-            "Quand il n'y a plus d'adversaires dans la scène, invoquez une vague d'adversaires à portée Loin du Protégé. Chaque vague se compose de deux Sbires de palier 1 par PJ dans la scène.",
+            "Lorsqu’il n’y a aucun adversaire dans la scène, invoquez une vague d’adversaires à Longue portée du Protégé. Chaque vague est constituée de deux Sbires de palier 1 pour chaque PJ de la scène.",
           questions:
-            "D'où viennent ces adversaires ? Qui les dirige depuis l'ombre ?",
+            "D’où viennent ces adversaires ? Qui les dirige dans l’ombre ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1236,148 +1237,148 @@ var ENVIRONNEMENTS_DATA = {
       palier: 2,
       type: "Social",
       description:
-        "Un gala de la haute société où des fêtards masqués échangent secrets et faveurs.",
+        "Un gala mondain où des festoyeurs masqués échangent secrets et faveurs.",
       impulsions:
-        "Danser toute la nuit, manger et se réjouir, conclure des accords secrets, échanger des informations précieuses",
+        "danser toute la nuit, manger et faire la fête, conclure des accords secrets, échanger des informations précieuses",
       difficulte: 14,
       adversaires:
-        "Agents (Voleur masqué, Maître assassin, Espion), Fêtards (Courtisane, Baron marchand, Conseiller royal)",
+        "Agents (Voleur masqué, Maître assassin, Espion), Festoyeurs (Courtisane, Baron marchand, Conseiller royal)",
       aptitudes: [
         {
           nom: "Costumes obligatoires",
           tag: "Passive",
           texte:
-            "Tout le monde au bal est censé arriver déguisé. Les PJ ont l'avantage aux jets de Présence pour convaincre les autres qu'ils sont quelqu'un, ou quelque chose, qu'ils ne sont pas.",
+            "Tous les participants au bal doivent se présenter en costume. Les PJ ont l’avantage lors des jets de Présence pour convaincre leurs interlocuteurs qu’ils sont quelqu’un, ou quelque chose, qu’ils ne sont pas.",
           questions:
-            "Comment les PJ sont-ils déguisés ? Que révèlent leurs costumes de leur véritable nature ?",
+            "En quoi les PJ sont-ils déguisés ? Que révèlent leurs costumes sur leur véritable personnalité ?",
         },
         {
-          nom: "« Une danse ? »",
+          nom: "« Voulez-vous danser ? »",
           tag: "Passive",
           texte:
-            "En dansant, un PJ peut faire un jet d'Agilité au lieu d'un jet de Présence pour influencer les autres.",
+            " En dansant, un PJ peut effectuer un jet d’Agilité à la place d’un jet de Présence pour influencer les autres.",
           questions:
-            "Qu'ont de remarquable ou d'unique les danses à la mode ici ? Où les PJ ont-ils appris à les exécuter ?",
+            "Qu’est-ce qui caractérise ou rend uniques les danses qui sont à la mode ici ? Où les PJ les ont-ils apprises ?",
         },
         {
           nom: "Erreur sur la personne",
           tag: "Action",
           texte:
-            "Une personne très importante confond un PJ avec une personne encore plus importante. La cible peut jouer le jeu du malentendu avec un jet de réaction de Présence. En cas de succès, le PJ peut demander au VIP de rendre un service, de transmettre une information clé ou de faire une présentation. En cas d'échec, le PJ marque un Stress car sa véritable identité est découverte, et il est menacé d'être expulsé de la fête.",
+            "Une personnalité très importante confond un PJ avec une personnalité encore plus importante. La cible peut tirer parti de ce malentendu en effectuant un jet de réaction de Présence. Sur un succès, le PJ peut demander à son interlocuteur de lui rendre un service, de lui transmettre une information cruciale ou de lui présenter quelqu’un. En cas d’échec, le PJ coche un Stress alors que sa véritable identité est dévoilée et qu’il est menacé d’être mis à la porte.",
           questions:
-            "Pour qui le VIP les prend-il ? Quelles portes cette erreur ouvre-t-elle ? Quels dangers apporte-t-elle ?",
+            "Avec qui la personnalité l’a-t-elle confondu ? Quelles possibilités cette erreur lui accorde-t-il ? Quels dangers entraîne-t-elle ?",
         },
         {
-          nom: "Cape et poignard",
+          nom: "Cape et dague",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour qu'un agent tente de voler quelque chose de précieux ou d'assassiner une personne importante. Un PJ peut faire un jet d'Instinct pour tenter de le remarquer avant qu'il n'atteigne son objectif. En cas de succès, le PJ a l'occasion d'intervenir. En cas d'échec avec Peur, le PJ est à tort impliqué dans le crime.",
+            "Dépensez une Peur pour qu’un agent tente de voler un objet de valeur ou d’assassiner une personnalité importante. Un PJ peut effectuer un jet d’Instinct pour tenter de le repérer avant qu’il n’atteigne son objectif. Sur un succès, le PJ a la possibilité d’intervenir. Sur un échec avec Peur, le PJ est impliqué à tort dans le crime.",
           questions:
-            "Pour qui travaille l'agent ? Pourquoi l'a-t-on envoyé à ce bal masqué ?",
+            "Pour qui travaille cet agent ? Pourquoi a-t-il été envoyé au bal masqué ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "cabane-de-la-sorciere",
-      nom: "Cabane de la sorcière",
+      id: "cabane-de-sorciere",
+      nom: "Cabane de sorcière",
       palier: 2,
       type: "Exploration",
       description:
-        "Une cabane rustique sans fenêtre perchée sur deux énormes pattes de poulet.",
+        "Une cabane rustique et sans fenêtres soutenue par deux énormes pattes de poulet.",
       impulsions:
-        "Les effrayer, les retarder jusqu'au retour de la sorcière, les enfermer à l'intérieur, se déplacer ailleurs, les tenter avec des curiosités magiques",
+        "leur faire peur, les retenir jusqu’au retour de la sorcière, les enfermer à l’intérieur, les emmener ailleurs, les attirer avec des curiosités magiques",
       difficulte: 14,
       adversaires:
-        "Cabane sur pattes de poulet, Défenses enchantées (Grotesque, Moquerie vorace, Épouvantail), Valdenhax, Victimes de la sorcière (Citrouilles-lanternes, Mordeurs bonnet-rouge)",
+        " Cabane aux pattes de poulet, Défenses enchantées (Gargouille, Simulacre vorace, Épouvantail), Valdenhax, les victimes de la sorcière (Citrouilles-lanternes, Bonnets-rouges mordeurs)",
       aptitudes: [
         {
           nom: "Plus grande à l'intérieur",
           tag: "Passive",
           texte:
-            "Bien que l'extérieur de la cabane soit un cottage rustique d'une seule pièce, l'intérieur est un domaine en perpétuel remaniement d'une splendeur hantée, regorgeant de nombreuses chambres, bibliothèques et jardins d'intérieur, entre autres installations mystérieuses.",
+            " Bien que de l’extérieur la cabane ressemble à une simple chaumière rustique d’une seule pièce, l’intérieur est un domaine en constante évolution, d’une splendeur envoûtante, regorgeant de nombreuses chambres, bibliothèques et jardins intérieurs, entre autres installations mystérieuses.",
           questions:
-            "Y a-t-il une logique dans la manière dont la cabane se réarrange ? Quel est le lieu le plus surprenant que les PJ pourraient y trouver ?",
+            "Y a-t-il une certaine logique dans la façon dont la cabane se réorganise ? Quel est l’endroit le plus surprenant que les PJ pourraient découvrir ici ?",
         },
         {
           nom: "Collection de poupées effrayantes",
           tag: "Passive",
           texte:
-            "Compte à rebours (5).\nDans toute la cabane, les PJ peuvent voir de très nombreuses poupées de porcelaine ou de bois aux yeux étrangement vivants. Quand le groupe entre pour la première fois dans le champ de vision d'une poupée, activez le compte à rebours. Il diminue quand un PJ rate un jet ou fait un jet avec Peur. Quand il se déclenche, les poupées prennent vie et attaquent. Invoquez un nombre de poupées vivantes (Mordeurs bonnet-rouge) égal à deux fois le nombre de PJ.",
+            "Compte à rebours (5).\n Partout dans la cabane, les personnages peuvent apercevoir une multitude de poupées en porcelaine ou en bois aux yeux étrangement réalistes. Dès que le groupe entre dans le champ de vision d’une poupée, activez le compte à rebours. Il diminue quand un PJ rate un jet ou effectue un jet avec Peur. Quand il arrive à terme, les poupées s’animent et attaquent. Invoquez un nombre de poupées vivantes (Bonnets-rouges mordeurs) égal au double du nombre de PJ.",
           questions:
-            "Qui étaient ces poupées avant ? Existe-t-il un moyen de les libérer de leur emprisonnement ?",
+            "Qui étaient ces poupées auparavant ? Y a-t-il un moyen de les libérer de leur captivité ?",
         },
         {
-          nom: "Chaudron de sorcière",
+          nom: "Breuvage des sorcières",
           tag: "Passive",
           texte:
-            "La cabane contient un atelier avec tous les outils ou composants dont une sorcière pourrait avoir besoin, dont un grand chaudron de fer posé sur un feu qui couve. Un PJ qui veut utiliser l'atelier peut faire un jet d'incantation pour fabriquer une potion magique ou un poison de la table des Consommables.\n- Tout échec : l'expérience lui explose à la figure, littéralement. Le PJ subit 2d10+2 dégâts magiques.\n- Tout succès : le PJ lance un nombre de d12 égal à 1 + son palier, additionne les résultats et obtient le consommable correspondant à cette valeur dans la table des Consommables. S'il a réussi de façon critique, il peut relancer tous les d12 affichant un 1.",
+            "La cabane abrite un atelier contenant tous les outils et ingrédients dont une sorcière pourrait avoir besoin, y compris un grand chaudron en fer posé sur un feu qui couve. Un PJ qui souhaite utiliser l’atelier peut effectuer un jet d’Incantation pour fabriquer une potion magique ou un poison figurant dans le tableau des Consommables.\n• N’importe quel échec. L’expérience lui explose au visage… littéralement. Le PJ subit 2d10+2 dégâts magiques.\n• N’importe quel succès. Le personnage lance un nombre de d12 égal à 1 + son palier. Il additionne les résultats et obtient le consommable correspondant à cette valeur dans le tableau des Consommables. S’il obtient un succès critique, il peut relancer tous les d12 dont le résultat est de 1.",
           questions:
-            "Dans quelles sortes de concoctions la sorcière propriétaire de la cabane se spécialise-t-elle ? Que ferait-elle si elle trouvait les PJ en train d'utiliser ses affaires ?",
+            "Dans quels types de concoctions la sorcière de cette cabane est-elle spécialisée ? Que ferait la sorcière si elle découvrait que les PJ utilisent ses affaires ?",
         },
         {
-          nom: "Déplacée",
+          nom: "Délocalisation",
           tag: "Réaction",
           texte:
-            "Le temps s'écoule différemment à l'intérieur de la Cabane de la sorcière. Quand la porte de la cabane est fermée, lancez un d6. Sur un résultat de 4 ou plus, la cabane se déplace vers un lieu différent, souvent d'une distance impossible, qui n'est révélé aux PJ que lorsqu'ils rouvrent la porte de la cabane.",
+            "Le temps s’écoule différemment à l’intérieur de la cabane de la sorcière. Quand la porte de la cabane se referme, lancez un d6. Sur un résultat supérieur ou égal à 4, la cabane se déplace vers un autre emplacement, souvent incroyablement lointain, que les PJ découvrent lorsqu’ils ouvrent à nouveau la porte.",
           questions:
-            "Pourquoi la cabane se déplace-t-elle si souvent ? Où veut-elle emmener les PJ ? Existe-t-il un moyen de la diriger vers un lieu précis ?",
+            "Pourquoi la cabane se déplace-t-elle si souvent ? Où souhaite-t-elle emmener les PJ ? Y a-t-il un moyen de la diriger vers un endroit précis ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "cambriolage",
-      nom: "Cambriolage",
+      id: "braquage",
+      nom: "Braquage",
       palier: 2,
       type: "Événement",
       description:
-        "Le groupe doit accéder à un lieu caché ou bien protégé pour obtenir les informations ou objets qui y sont gardés.",
+        "Le groupe doit accéder à un lieu caché ou bien protégé pour mettre la main sur les informations ou les objets qui s’y trouvent.",
       impulsions:
-        "Faire préparer le groupe, le diviser, dresser des obstacles, l'enfermer, épuiser ses ressources",
+        " pousser les PJ à se préparer et à se séparer, les confronter à des obstacles, les piéger à l’intérieur, épuiser leurs ressources",
       difficulte: 14,
       adversaires:
-        "Chef de la garde, Briseur minotaure, Gardien du secret, Gardien spectral",
+        "Chef de la garde, Minotaure démolisseur, Gardien des secrets, Gardien spectral",
       aptitudes: [
         {
           nom: "Préparatifs",
           tag: "Passive",
           texte:
-            "Avant le Casse, chaque PJ a la possibilité de rassembler une information clé, de surveiller les lieux ou d'acquérir un outil ou une ressource utile. Donnez à chaque joueur l'occasion de décrire un obstacle qu'il s'attend à rencontrer et comment il s'est préparé pour le surmonter, puis demandez-lui de faire un jet d'action. En cas de succès, il obtient l'information ou l'atout recherché. En cas de succès avec Peur, c'est moins utile que prévu (par exemple, il découvre l'emplacement d'un point d'accès caché mais apprend que le forcer sera probablement difficile et bruyant).",
+            "Avant le braquage, chaque PJ a la possibilité de recueillir une information cruciale, de surveiller les lieux ou de se procurer un outil ou une ressource utile. Donnez à chaque joueur l’occasion de décrire un obstacle qu’il s’attend à rencontrer et la manière dont il s’est préparé à le surmonter, puis demandez-lui de faire un jet d’action. Sur un succès, il obtient l’information ou la ressource qu’il recherchait. Sur un succès avec Peur, cela s’avère moins utile qu’il ne l’escomptait (par exemple, il découvre l’emplacement d’un point d’accès caché, mais apprend que s’y introduire sera probablement difficile et bruyant).",
           questions:
-            "Comment le PJ obtient-il cet avantage ? Agit-il seul ou demande-t-il de l'aide ? Quelles complications imprévues surviennent pendant le casse lui-même ?",
+            "Comment le PJ gagne-t-il cet avantage ? Agit-il seul ou demande-t-il de l’aide ? Quelles complications imprévues surviennent pendant le braquage ?",
         },
         {
           nom: "Infiltration",
           tag: "Passive",
           texte:
-            "Établissez l'objectif du Casse et lancez deux comptes à rebours dynamiques : un compte à rebours de progression (12) pour représenter le travail du groupe vers son objectif et un compte à rebours de conséquence (10) pour représenter le risque croissant d'être découvert et capturé. Faites-les avancer selon le tableau d'avancement des comptes à rebours dynamiques quand les PJ font des jets d'action pour mener le Casse à bien. Si le compte à rebours de progression se déclenche en premier, donnez le devant de la scène à cet environnement pour utiliser l'aptitude « Exfiltration ». Si le compte à rebours de conséquence se déclenche en premier, gagnez 1d4 Peur, donnez le devant de la scène à cet environnement et utilisez l'aptitude « Sonner l'alarme ».",
+            "Définissez l’objectif du braquage et lancez deux comptes à rebours dynamiques : un compte à rebours de progression (12) qui représente les efforts du groupe pour atteindre son objectif, et un compte à rebours de conséquence (10) qui représente le risque croissant d’être découvert et capturé. Faites progresser les deux selon le tableau Progression des comptes à rebours dynamiques au fur et à mesure que les PJ effectuent des jets d’action pour mener à bien le braquage. Si le compte à rebours de progression arrive à son terme en premier, mettez en avant cet environnement afin d’utiliser l’aptitude Exfiltration. Si le compte à rebours de conséquence arrive à son terme en premier, gagnez 1d4 Peurs, mettez en avant cet environnement et utilisez l’aptitude « Donner l’alerte ».",
           questions:
-            "Que cherche le groupe, et où cela se trouve-t-il ? Quels obstacles inattendus rencontrera-t-il ? Que se passe-t-il si le groupe se fait prendre ?",
+            "Que recherche le groupe et où cela se trouve-t-il ? À quels obstacles inattendus seront-ils confrontés ? Que se passera-t-il si le groupe est pris sur le fait ?",
         },
         {
-          nom: "Je le sentais venir",
+          nom: "Il fallait s’y attendre",
           tag: "Passive",
           texte:
-            "Une fois par session, un PJ peut dépenser un Espoir pour expliquer comment il s'est préparé à la situation actuelle et révéler une information clé (comme l'emplacement d'un passage caché ou le mot de passe d'une zone interdite) ou produire un objet utile (comme un uniforme de cultiste laissé sans surveillance ou un consommable courant caché dans sa botte).",
+            "Une fois par session, un PJ peut dépenser un Espoir pour expliquer comment il s’est préparé à la situation actuelle et révéler une information vitale (comme l’emplacement d’un passage secret ou le mot de passe d’une zone interdite) ou produire un objet utile (comme l’uniforme d’un cultiste ou un consommable ordinaire caché dans sa botte).",
           questions:
-            "Qu'est-ce que le PJ a préparé à l'avance ? Comment savait-il qu'il en aurait besoin ? Que lui a coûté cette préparation, ou à qui doit-il une faveur ?",
+            "Qu’est-ce que les PJ avaient préparé à l’avance ? Comment savaient-ils qu’ils en auraient besoin ? Combien cela leur a-t-il coûté ou à qui doivent-ils une faveur ?",
         },
         {
           nom: "Exfiltration",
           tag: "Réaction",
           texte:
-            "Quand le compte à rebours de progression se déclenche, le groupe obtient l'objet du Casse et doit réussir un jet d'action de groupe pour s'échapper sans être capturé. En cas d'échec, chaque PJ subit 2d12 dégâts physiques directs et doit marquer un Stress.",
+            "Lorsque le compte à rebours de progression arrive à son terme, le groupe s’empare de l’objet du braquage et doit réussir un jet d’action de groupe pour s’échapper sans se faire capturer. En cas d’échec, chaque PJ subit 2d12 dégâts physiques directs et doit cocher un Stress.",
           questions:
-            "Qu'est-ce qui rend la sortie encore plus dangereuse que l'entrée ? Quels événements imprévus contrarient le plan d'évasion initial du groupe ?",
+            "Pourquoi est-il plus dangereux de sortir que d’entrer ? Quels événements imprévus viennent contrecarrer le plan d’évasion initial du groupe ?",
         },
         {
-          nom: "Sonner l'alarme",
+          nom: "Donner l’alerte",
           tag: "Réaction",
           texte:
-            "Quand le compte à rebours de conséquence se déclenche, le groupe est découvert et le lieu passe en Alerte maximale. Invoquez un nombre d'adversaires de palier 2 égal au nombre de PJ dans la scène et donnez immédiatement le devant de la scène à l'un d'eux. Tant que cet environnement est en Alerte maximale, tous les adversaires gagnent un bonus de +1 à leur Difficulté.",
+            " Lorsque le compte à rebours de conséquence arrive à son terme, le groupe est découvert et ce lieu est désormais en Alerte maximale. Invoquez dans la scène un nombre d’adversaires de palier 2 égal au nombre de PJ et mettez-en un en avant immédiatement. Tant que cet environnement est en Alerte maximale, tous les adversaires gagnent un bonus de +1 à leur Difficulté.",
           questions:
-            "Qu'est-ce qui rend ces adversaires particulièrement aptes à garder ce lieu ? Que savent-ils de cet endroit qui leur donne un avantage ?",
+            "En quoi ces adversaires sont-ils particulièrement efficaces pour défendre cet endroit ? Que savent-ils sur cet endroit qui leur donne un avantage ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1388,44 +1389,44 @@ var ENVIRONNEMENTS_DATA = {
       palier: 2,
       type: "Exploration",
       description:
-        "Un réseau souterrain faiblement éclairé de tunnels et de salles rempli de monstres, de pièges et de trésors.",
+        "Un réseau souterrain faiblement éclairé, composé de tunnels et de salles regorgeant de monstres, de pièges et de trésors.",
       impulsions:
-        "Dévorer les ressources du groupe, déclencher le piège, le tenter avec des trésors, lui jeter des monstres dessus, le faire rebrousser chemin",
+        "déclencher des pièges, épuiser les ressources du groupe, les attirer avec des trésors, les confronter à des monstres, les égarer",
       difficulte: 14,
       adversaires:
-        "Habitants du donjon (Gobstalker, Vase verte, Moquerie vorace, Mangeur de rouille), Aventuriers rivaux (Brute géante, Voleur masqué, Mage de guerre)",
+        "Habitants des donjons (Traquegueule, Viscosité verte, Simulacre vorace, Mange-rouille), Aventuriers rivaux (Géant bagarreur, Voleur masqué, Magicien de guerre)",
       aptitudes: [
         {
-          nom: "Détours et tournants",
+          nom: "Méandres",
           tag: "Passive",
           texte:
-            "Compte à rebours (6). Quand le groupe entre dans le donjon, activez le compte à rebours. Il diminue quand un PJ réussit un jet d'action pour naviguer dans les passages. Quand il se déclenche, les PJ atteignent la partie la plus profonde, la plus sombre et la mieux défendue du donjon.",
+            "Compte à rebours (6). \nQuand le groupe entre dans le donjon, activez le compte à rebours. Il diminue quand un PJ réussit un jet d’action pour s’orienter dans le dédale. Quand il arrive à terme, les PJ atteignent la partie la plus profonde, la plus sombre et la mieux défendue du donjon.",
           questions:
-            "Quelle récompense se trouve au coeur du dédale ? Qui a construit ce labyrinthe pour la protéger ?",
+            "Quelle récompense abrite le cœur du labyrinthe ? Qui a construit ce dédale pour la protéger ?",
         },
         {
-          nom: "Poches profondes",
+          nom: "Plein les poches",
           tag: "Passive",
           texte:
-            "Une fois par repos, les PJ peuvent trouver une cache de trésor dans le donjon, sur les cadavres d'anciens explorateurs ou derrière des portes dérobées. Sur un jet réussi pour naviguer dans le donjon, un PJ peut dépenser jusqu'à 5 Espoir pour lancer ce nombre de d6. Chaque résultat obtenu rapporte au groupe le butin ou l'équipement suivant :\n1. Des gemmes, bijoux, babioles ou pièces en vrac équivalant à une poignée d'or\n2. Un objet ou consommable courant\n3. Un objet ou consommable peu courant\n4. Un objet ou consommable rare\n5. Un objet ou consommable légendaire\n6. Une arme ou une armure du palier du groupe",
+            "Une fois par repos, les PJ peuvent découvrir un trésor caché dans le donjon, soit sur les cadavres d’anciens explorateurs, soit derrière des portes secrètes. En réussissant un jet pour s’orienter dans le donjon, un PJ peut dépenser jusqu’à 5 Espoirs pour lancer le même nombre de d6. Chaque résultat obtenu permet au groupe d’obtenir le butin ou l’équipement suivant :\n1. Pierres précieuses, bijoux, bibelots ou pièces de monnaie représentant l’équivalent d’une poignée d’or\n2. Un objet ou un consommable ordinaire\n3. Un objet ou un consommable inhabituel\n4. Un objet ou un consommable rare\n5. Un objet ou un consommable légendaire\n6. Une arme ou une armure du palier du groupe",
           questions:
-            "Comment étaient les anciens propriétaires ? Comment les PJ comptent-ils sortir du donjon leurs objets dérobés ?",
+            "Qui étaient leurs anciens propriétaires ? Comment les PJ comptent-ils faire sortir du donjon les objets qu’ils ont dérobés ?",
         },
         {
           nom: "Monstre errant",
           tag: "Réaction",
           texte:
-            "Quand le groupe entre dans une nouvelle zone du donjon, vous pouvez dépenser une Peur pour invoquer 1d4 adversaires de palier égal ou inférieur à celui du groupe à portée Loin et lancer un d6. Sur 1 ou 2, les PJ remarquent des signes avant-coureurs et peuvent se préparer à la rencontre ; le premier PJ à faire un jet d'action a l'avantage. Sur 3 ou 4, le combat se déroule comme d'habitude. Sur 5 ou 6, les adversaires surprennent les PJ et prennent immédiatement le devant de la scène, et vous gagnez une Peur.",
+            " Lorsque le groupe pénètre dans une nouvelle zone du donjon, vous pouvez dépenser une Peur pour invoquer jusqu’à Longue portée 1d4 adversaires d’un palier inférieur ou égal à celui du groupe, puis lancer un d6. Sur un résultat de 1 ou 2, les PJ remarquent des signes avant-coureurs et peuvent se préparer à la rencontre ; le premier PJ à effectuer un jet d’action bénéficie d’un avantage pour ce jet. Sur un résultat de 3 ou 4, le combat se déroule comme d’habitude. Sur un résultat de 5 ou 6, les adversaires prennent l’avantage sur les PJ et sont immédiatement mis en avant, et vous gagnez une Peur.",
           questions:
-            "Comment ces créatures se sont-elles retrouvées ici ? Que faisaient-elles quand les PJ les ont rencontrées ?",
+            "Comment ces créatures se sont-elles retrouvées ici ? Que faisaient elles lorsque les PJ les ont rencontrées ?",
         },
         {
-          nom: "Pièges",
+          nom: "Pièges mortels",
           tag: "Réaction",
           texte:
-            "Quand un PJ rate un jet d'action pour naviguer dans le donjon, activez un piège ou un danger, comme une fosse à pointes, un couloir de lames oscillantes ou une salle verrouillée qui se remplit lentement d'eau. Le groupe doit réussir un jet d'action de groupe pour le désamorcer, le désactiver ou s'en échapper. En cas d'échec, chaque PJ impliqué dans le jet d'action de groupe subit 2d6+3 dégâts physiques ou magiques (au choix du MJ).",
+            "Lorsqu’un PJ rate un jet d’action pour s’orienter dans le donjon, activez un piège ou un danger tel qu’une fosse à pointes, un couloir de lames oscillantes ou une pièce verrouillée qui se remplit lentement d’eau. Les héros doivent réussir un jet d’action de groupe pour désactiver le piège, le désarmer ou lui échapper. En cas d’échec, chaque PJ participant au jet d’action de groupe subit 2d6+3 dégâts physiques ou magiques (au choix du MJ).",
           questions:
-            "Quels types de pièges et de dangers remplissent ce donjon ? Que révèle leur construction sur celui qui les a conçus ? L'un d'eux a-t-il été déclenché avant l'arrivée du groupe ?",
+            "Quels types de pièges et de dangers se cachent dans ce donjon ? Que vous révèle leur conception sur celui ou celle qui les a imaginés ? Certains d’entre eux ont-ils été déclenchés avant l’arrivée du groupe ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1436,9 +1437,9 @@ var ENVIRONNEMENTS_DATA = {
       palier: 2,
       type: "Événement",
       description:
-        "Un adversaire défie l'un des PJ en combat singulier tandis que le reste du groupe l'aide depuis les lignes de côté.",
+        "Un adversaire défie l’un des PJ en combat singulier, tandis que le reste du groupe l’aide en restant à l’écart.",
       impulsions:
-        "Se concentrer sur un PJ, le pousser à trop s'engager, infliger une défaite humiliante, mettre à l'écart le reste du groupe",
+        "se focaliser sur un seul PJ, le pousser à prendre trop de risques, lui infliger une défaite humiliante, laisser le reste du groupe en retrait",
       difficulte: "Spéciale (voir « Force relative »)",
       adversaires: "Tous",
       aptitudes: [
@@ -1446,32 +1447,32 @@ var ENVIRONNEMENTS_DATA = {
           nom: "J'exige réparation.",
           tag: "Passive",
           texte:
-            "Quand un adversaire défie un PJ en combat singulier, le PJ choisit d'accepter ou non. S'il refuse le défi, il doit marquer un Stress et vous gagnez une Peur. Si un PJ accepte le défi d'un adversaire, activez un compte à rebours de progression (6) et un compte à rebours de conséquence (4). Si le compte à rebours de progression se déclenche en premier, le PJ remporte le Duel et obtient une faveur ou une concession de son adversaire. Si le compte à rebours de conséquence se déclenche en premier, l'adversaire remporte le Duel et réclame une faveur ou une concession au PJ.",
+            "Lorsqu’un adversaire défie un PJ en combat singulier, ce dernier choisit s’il accepte ou non. S’il refuse, il doit cocher un Stress et vous gagnez une Peur. Si un PJ accepte le défi lancé par un adversaire, activez un compte à rebours de progression (6) et un compte à rebours de conséquence (4). Si le compte à rebours de progression arrive à terme en premier, le PJ remporte le duel et obtient une faveur ou une concession de la part de son adversaire. Si le compte à rebours de conséquence arrive à terme en premier, l’adversaire remporte le duel et réclame une faveur ou une concession au PJ.",
           questions:
-            "Pourquoi ce PJ a-t-il été choisi ? Que s'attend-il à gagner s'il l'emporte ?",
+            "Pourquoi ce PJ a-t-il été choisi ? Que compte-t-il gagner s’il l’emporte ?",
         },
         {
           nom: "Force relative",
           tag: "Passive",
           texte:
-            "La Difficulté de cet environnement est égale à celle de l'adversaire qui a lancé le défi.",
-          questions: "Qui lance le défi ? Pour quoi se bat-il ?",
+            " La Difficulté de cet environnement est égale à celle de l’adversaire qui a lancé le défi.",
+          questions: "QQui a lancé le défi ? Pour quoi se bat-il ?",
         },
         {
-          nom: "Règles d'engagement",
+          nom: "Règles du combat",
           tag: "Passive",
           texte:
-            "Pendant le Duel, le PJ défié est le seul à pouvoir faire des jets d'action. Les autres PJ ne peuvent aider le PJ défié qu'indirectement : ils peuvent Aider un allié, lancer des jets d'action de groupe ou des jets d'équipe, et utiliser toutes leurs aptitudes qui n'affectent pas directement l'adversaire qui défie.",
+            "Pendant le duel, le PJ défié est le seul à pouvoir effectuer des jets d’action. Les autres PJ ne peuvent l’aider qu’indirectement : ils peuvent Aider un allié, lancer des jets d’action de groupe ou des jets d’Équipe, et utiliser n’importe laquelle de leurs aptitudes qui n’affecte pas directement l’adversaire qui lance le défi.",
           questions:
-            "Où ce conflit a-t-il lieu ? Comment l'environnement offre-t-il au reste du groupe l'occasion d'aider son allié sans interférer ?",
+            "Où se déroule ce conflit ? Comment l’environnement permet-il au reste du groupe d’aider son allié sans interférer ?",
         },
         {
           nom: "Coups bas",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour que l'adversaire qui défie ou l'un de ses alliés triche. Un PJ peut remarquer son action déloyale avec un jet de réaction d'Instinct réussi et riposter de la même façon.",
+            "Dépensez une Peur pour que l’adversaire qui lance le défi ou l’un de ses alliés triche. Un PJ peut remarquer cette manœuvre sournoise en réussissant un jet de réaction d’Instinct et réagir en conséquence.",
           questions:
-            "Qu'est-ce qui est interdit dans ce conflit ? Comment l'allié de l'adversaire contourne-t-il les règles sans les enfreindre, ou les enfreint-il sans se faire prendre ? Comment les PJ peuvent-ils rétablir l'équilibre ?",
+            "Qu’est-ce qui est interdit dans ce combat ? Comment les alliés de l’adversaire parviennent-ils à contourner les règles sans les enfreindre, ou à les enfreindre sans se faire prendre ? Comment les PJ peuvent-ils rétablir l’équilibre ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1482,43 +1483,43 @@ var ENVIRONNEMENTS_DATA = {
       palier: 2,
       type: "Social",
       description:
-        "Le groupe fait une pause dans son aventure pour se reposer et se détendre dans une localité balnéaire.",
+        "Le groupe fait une pause dans son aventure pour se reposer et se détendre dans un village balnéaire.",
       impulsions:
-        "Évoquer des images de sable et de vagues, leur laisser souffler, les préparer au conflit à venir",
+        "évoquer des images de sable et de vagues, leur laisser le temps de souffler, les préparer au conflit qui les attend",
       difficulte: 14,
       adversaires: "Aucun",
       aptitudes: [
         {
-          nom: "Repos et détente",
+          nom: "Repos & relaxation",
           tag: "Passive",
           texte:
-            "Le groupe se trouve dans un lieu où les soucis et les conflits du monde extérieur s'évanouissent. Quand les PJ se reposent ici, ils gagnent un mouvement de temps mort supplémentaire, le MJ ne gagne pas de Peur et aucun compte à rebours à long terme n'avance.",
+            " Le groupe se retrouve dans un lieu où les soucis et les conflits du monde extérieur s’évanouissent. Lorsque les PJ se reposent ici, ils gagnent un acte de pause supplémentaire, le MJ ne gagne pas de Peur et aucun compte à rebours à long terme ne progresse.",
           questions:
-            "Qu'est-ce qui est si relaxant ici ? Cela vous rappelle-t-il un endroit où vous êtes déjà allé ?",
+            "Qu’est-ce qui rend cet endroit si relaxant ? Est-ce qu’il vous rappelle un endroit où vous êtes déjà allé ?",
         },
         {
-          nom: "Notre histoire jusqu'ici...",
+          nom: "« Notre histoire jusqu’à présent… »",
           tag: "Passive",
           texte:
-            "Une fois par scène, quand un PJ raconte un moment mémorable de la campagne lors d'une conversation avec un autre PJ, ils gagnent tous les deux un Espoir.",
+            "Une fois par scène, lorsqu’un PJ évoque un moment mémorable de la campagne en discutant avec un autre PJ, ils gagnent tous les deux un Espoir.",
           questions:
-            "Quels sons, odeurs ou sensations ce souvenir évoque-t-il dans votre esprit ? Comment ce moment vous a-t-il changé de façon permanente, ou a-t-il changé votre opinion sur votre compagnon ?",
+            "Quels sons, quelles odeurs ou quelles sensations ce souvenir évoquet-il ? En quoi ce moment vous a-t-il changé à jamais ou en quoi a-t-il modifié l’opinion que vous aviez de votre compagnon ?",
         },
         {
-          nom: "Ennuis locaux",
+          nom: "Problème local",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour interrompre le répit d'un PJ avec une complication mineure, comme une bande de vauriens grincheux sur la plage, un admirateur trop exubérant ou un très mauvais coup de soleil. Le PJ doit résoudre la situation avec élégance ou marquer un Stress à cause de l'embarras ou de la frustration qui en résulte.",
+            "Dépensez une Peur pour interrompre le répit d’un PJ avec une complication mineure, comme une bande de vagabonds grincheux sur la plage, un fan trop exubérant ou un très gros coup de soleil. Le PJ doit gérer la situation avec élégance ou cocher un Stress dû à l’embarras ou à la frustration qui en résulte.",
           questions:
-            "Pourquoi ce PJ attire-t-il leur attention ? De quoi les habitants se soucient-ils plus que de ces aventuriers fraîchement arrivés ?",
+            "Pourquoi ce PJ attire-t-il leur attention ? Qu’est-ce qui intéresse davantage les gens du coin que ces aventuriers récemment arrivés ?",
         },
         {
           nom: "Défilé de mode",
           tag: "Réaction",
           texte:
-            "Quand le groupe se prépare pour sa première journée à la plage, demandez à chaque joueur de décrire comment son PJ change de tenue pour mieux s'adapter à l'environnement. Le MJ donne au PJ à l'allure la plus fraîche un dé de Fraîcheur d6 qui peut être dépensé pour l'ajouter à n'importe quel jet d'action ou de réaction.",
+            " Alors que le groupe se prépare pour sa première journée à la plage, demandez à chaque joueur de décrire comment son PJ modifie sa tenue pour qu’elle soit plus adaptée à cet environnement. Le MJ donne au PJ qui a la tenue la plus appropriée un dé de Fraîcheur (d6), qui peut s’ajouter à n’importe quel jet d’action ou de réaction.",
           questions:
-            "Quelle est la mode dans cette région ? Où les PJ se procurent-ils leurs nouveaux articles et accessoires de plage ?",
+            "Quelle est la mode locale ? Où les PJ se procurent-ils leurs nouveaux articles et accessoires sur le thème de la plage ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1529,39 +1530,39 @@ var ENVIRONNEMENTS_DATA = {
       palier: 2,
       type: "Traversée",
       description:
-        "Une étendue aride de dunes de sable, de salines désolées et de formations rocheuses balayées par le vent.",
+        "Une étendue aride de dunes de sable, de salines désolées et de formations rocheuses sculptées par le vent.",
       impulsions:
-        "Déshydrater, montrer une beauté désolée, menacer d'un danger à l'horizon",
+        " déshydrater, révéler une beauté désolée, présager d’un danger à l’horizon",
       difficulte: 14,
       adversaires:
-        "Fouisseur acide, Pillards du désert (Bandits Couteau dentelé), Requin terrestre, Ver des sables",
+        " Tunnelier acide, Pillards du désert (Bandits du Couteau sinueux), Requin terrestre, Wyrm des sables",
       aptitudes: [
         {
           nom: "Sables sans fin",
           tag: "Passive",
           texte:
-            "Compte à rebours (8).\nPour traverser le désert, le groupe doit accomplir le compte à rebours. Il diminue chaque fois qu'un PJ réussit un jet d'action pour naviguer dans cette étendue apparemment infinie.",
+            "Compte à rebours (8).\n Pour traverser le désert, le groupe doit achever le compte à rebours. Il diminue quand un PJ réussit un jet d’action pour s’orienter dans cet étendue apparemment infinie.",
           questions:
-            "Comment les PJ voyagent-ils dans le désert ? Qu'est-ce qui, au-delà de l'extrême distance et du manque d'eau, rend cette zone difficile à traverser ?",
+            "Comment les PJ se déplacent-ils dans le désert ? Outre la distance considérable et le manque d’eau, qu’est-ce qui rend cette région difficile à traverser ?",
         },
         {
           nom: "Réserve d'eau",
           tag: "Passive",
           texte:
-            "Quand le groupe commence son voyage, placez sur ce bloc de statistiques un nombre de jetons égal à 1 + le nombre de PJ dans la scène. Retirez un jeton à la fin de chaque repos long ou quand un PJ rate un jet d'action pour naviguer dans le désert. Quand un jeton devrait être retiré mais qu'il n'en reste aucun, chaque PJ doit marquer un PB et un Stress. Un PJ peut ajouter un jeton à ce bloc de statistiques en utilisant un mouvement de temps mort et en réussissant un jet de Savoir pour chercher de l'eau.",
+            "Lorsque le groupe entame sa traversée, placez sur ce bloc de stats un nombre de jetons égal à 1 + le nombre de PJ présents dans la scène. Retirez un jeton à la fin de chaque long repos ou lorsqu’un PJ rate un jet d’action pour s’orienter dans le désert. Lorsqu’un jeton devrait être retiré mais qu’il n’en reste plus, chaque PJ coche un PB et un Stress. Un PJ peut ajouter un jeton à ce bloc de stats en utilisant un acte de pause et en réussissant un jet de Savoir pour trouver de l’eau.",
           questions:
-            "Quelles sortes de flore ou de caractéristiques du terrain qui conservent l'eau les PJ ont-ils entendu dire qu'on pouvait trouver dans ce désert ? Comment les PJ collectent-ils et transportent-ils l'eau qu'ils trouvent ?",
+            "De quels types de plantes ou de reliefs conservant l’eau dans le désert les PJ ont-ils entendu parler ? Comment les PJ collectent-ils et transportent-ils l’eau qu’ils trouvent ?",
         },
         {
           nom: "Sables changeants",
           tag: "Passive",
           texte:
-            "Les dunes en perpétuel mouvement et le vent cinglant rendent difficile de suivre la piste de créatures dans cet environnement. Les jets d'action pour pister des créatures dans le désert sont faits avec désavantage.",
+            "En raison des dunes en perpétuel mouvement et des vents violents, il est difficile de pister une créature dans cet environnement. Les jets d’action pour traquer des créatures à travers le désert sont faits avec un désavantage.",
           questions:
-            "Comment les dunes et le paysage changent-ils chaque fois que les héros se reposent ? Qu'est-ce que le vent recouvre ou découvre ?",
+            "Comment les dunes et le paysage changent-ils chaque fois que les héros se reposent ? Qu’est-ce qui est enseveli ou révélé par le vent ?",
         },
         {
-          nom: "Orage",
+          nom: "Averse orageuse",
           tag: "Action",
           texte:
             "Dépensez une Peur pour qu'une pluie torrentielle trempe la terre. Chaque PJ doit soit chercher un abri contre l'orage, soit recueillir l'eau de pluie. Chaque PJ qui cherche un abri marque un Stress. Les PJ qui recueillent l'eau de pluie font un jet d'action de groupe.\n- Succès avec Espoir : ajoutez 1d4 jetons à la Réserve d'eau.\n- Succès avec Peur : ajoutez 1 jeton à la Réserve d'eau.\n- Échec avec Espoir : chaque PJ ayant participé au jet d'action de groupe marque un Stress.\n- Échec avec Peur : chaque PJ ayant participé au jet d'action de groupe marque un Stress, et le PJ ayant obtenu le résultat le plus bas subit 2d8+4 dégâts physiques de l'orage.",
@@ -1572,121 +1573,121 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Tempête de sable",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour invoquer une tempête de sable qui désoriente et harcèle les voyageurs. Chaque PJ subit 2d6+3 dégâts physiques. Tant que la tempête de sable ne se dissipe pas, un PJ qui fait un jet d'action doit réussir un jet de réaction d'Agilité pour éviter le tourbillon de roches et de débris ou subir 2d6+3 dégâts physiques.",
+            "Dépensez une Peur pour qu’une pluie torrentielle s’abatte sur la région. Chaque PJ doit soit se mettre à l’abri de la tempête, soit récupérer l’eau de pluie. Chaque PJ qui cherche un abri coche un Stress. Les PJ qui collectent de l’eau effectuent un jet d’action de groupe.\n• Sur un succès avec Espoir, ajoutez 1d4 jetons à la Réserve d’eau.\n• Sur un succès avec Peur, ajoutez 1 jeton à la Réserve d’eau.\n• Sur un échec avec Espoir, chaque PJ ayant participé au jet d’action de groupe coche un Stress.\n• Sur un échec avec Peur, chaque PJ ayant participé au jet d’action de groupe coche un Stress et le PJ qui a obtenu le moins bon résultat subit 2d8+4 dégâts physiques à cause de la tempête.",
           questions:
-            "Que portent les habitants de ce désert pour résister aux tempêtes de sable ? Comment les habitations que le groupe y trouve sont-elles conçues pour résister aux vents ?",
+            "Comment la tempête apparaît-elle aux yeux des héros alors qu’elle s’approche à des kilomètres de là ? Cette tempête est-elle naturelle ou non ? Comment peut-on le savoir ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "voyage-en-mer",
-      nom: "Voyage en mer",
+      id: "voyage-océanique",
+      nom: "Voyage océanique",
       palier: 2,
       type: "Traversée",
       description:
-        "Les PJ obtiennent un passage vers une destination lointaine en offrant leur travail en échange.",
+        "Pour atteindre une destination lointaine, les PJ acceptent de travailler à bord d’un navire.",
       impulsions:
-        "Révéler ce qui rôde sous les vagues, les envoyer dans la mauvaise direction, couler le navire, épuiser leurs ressources",
+        " dévoiler ce qui se cache sous les vagues, les détourner de leur route, faire couler le navire, épuiser leurs ressources",
       difficulte: 14,
       adversaires:
-        "Habitants des abysses (Anguilles électriques, Kraken, Requin, Sirène), Pirates (Capitaine pirate, Pillards pirates)",
+        "Habitants des abysses (Anguilles électriques, Kraken, Requin, Sirène), Pirates (Capitaine pirate, Pirates pillards)",
       aptitudes: [
         {
-          nom: "Haute mer",
+          nom: "Pleine mer",
           tag: "Passive",
           texte:
-            "Compte à rebours (8).\nAtteindre la destination exige que le groupe accomplisse le compte à rebours de la Haute mer. Il diminue quand un PJ réussit un jet d'action pour aider le voyage du navire.",
+            "Compte à rebours (8).\nPour atteindre leur destination, les PJ doivent achever un compte à rebours de Pleine mer. Il diminue quand un PJ réussit un jet d’action pour aider à la navigation du navire.",
           questions:
-            "Où va le navire ? Quels dangers sur la route l'équipage évoque-t-il à voix basse ?",
+            "Quelle est la destination du navire ? De quels dangers sur cette route l’équipage parle-t-il à voix basse ?",
         },
         {
-          nom: "Les vivres s'épuisent",
+          nom: "Pénurie de rationst",
           tag: "Passive",
           texte:
-            "La première fois qu'un PJ rate un jet avec Peur pendant ce voyage, l'équipage découvre que la nourriture et l'eau douce de la cale ont été souillées par des parasites et de la moisissure. Jusqu'à ce que le groupe atteigne sa destination, un PJ qui fait un jet d'action pour faire avancer le compte à rebours de la Haute mer doit d'abord réussir un jet de réaction de Force ou marquer un Stress.",
+            "La première fois qu’un PJ obtient un échec avec Peur au cours de ce voyage, l’équipage découvre que la nourriture et l’eau potable stockées dans la cale du vaisseau ont été contaminées par des nuisibles et de la moisissure. Jusqu’à ce que le groupe atteigne sa destination, un PJ qui effectue un jet d’action pour faire reculer le compte à rebours de Pleine mer doit réussir un jet de réaction de Force ou cocher un Stress au préalable.",
           questions:
-            "Qu'est-il arrivé aux vivres ? Quelles mesures drastiques l'équipage prend-il pour éviter de mourir de faim et de soif ?",
+            "Que s’est-il passé avec les rations ? Quelles mesures radicales les membres d’équipage prennent-ils pour éviter de mourir de faim et de soif ?",
         },
         {
           nom: "Pirates !",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour qu'un membre d'équipage dans le nid-de-pie repère des voiles noires à l'horizon ! Lancez un compte à rebours de conséquence (4). S'il se déclenche avant que le groupe n'atteigne sa destination, les pirates rattrapent le navire et l'abordent. Gagnez une Peur, puis invoquez un Capitaine pirate et trois Hordes de Pillards pirates à portée Proche du groupe.",
+            "Dépensez une Peur pour qu’un membre d’équipage, posté dans le nid-de-pie, repère des voiles noires à l’horizon ! Activez un compte à rebours de conséquence (4). S’il arrive à terme avant que le groupe n’atteigne sa destination, les pirates rattrapent le navire et l’abordent. Gagnez une Peur, puis invoquez un Capitaine pirate et trois Hordes de Pirates pillards à Courte portée du groupe.",
           questions:
-            "Le capitaine reconnaît-il le navire qui les poursuit ? Quelles pratiques peu courtoises les pirates de cette région sont-ils réputés pratiquer ?",
+            "Le capitaine reconnaît-il le navire qui les poursuit ? Pour quelles pratiques peu courtoises les pirates de cette région sont-ils réputés ?",
         },
         {
           nom: "Mauvais temps",
           tag: "Réaction",
           texte:
-            "Quand le compte à rebours de la Haute mer diminue jusqu'à un nombre impair, lancez un d6. Sur un résultat de 4 ou plus, le navire rencontre une zone de mauvais temps, comme un banc de brouillard qui complique la navigation ou un grain qui menace de faire chavirer le navire. Chaque PJ doit réussir un jet de réaction avec un trait pertinent choisi par le MJ ou marquer 1d4 Stress.",
+            "Lorsque le compte à rebours de Pleine mer atteint un nombre impair, lancez un d6. Si le résultat est supérieur ou égal à 4, le navire se retrouve confronté à des conditions météorologiques défavorables, telles qu’un banc de brouillard rendant la navigation difficile ou une tempête menaçant de le faire chavirer. Chaque PJ doit réussir un jet de réaction en utilisant un trait approprié choisi par le MJ, ou cocher 1d4 Stress.",
           questions:
-            "Qu'est-ce qui rend ce temps différent de tout ce que les PJ ont connu ? Comment se coordonnent-ils avec l'équipage pour traverser ce danger ?",
+            "En quoi ces conditions météorologiques sont-elles différentes de tout ce que les PJ ont connu jusqu’à présent ? Comment s’organisent-ils avec l’équipage pour surmonter ce danger ?",
         },
         {
-          nom: "Ici gisent des monstres",
+          nom: "Ici règnent les monstres",
           tag: "Réaction",
           texte:
-            "Quand le compte à rebours de la Haute mer diminue jusqu'à un nombre pair, lancez un d6. Sur un résultat de 4 ou plus, invoquez 1d4 Habitants des abysses.",
+            "Lorsque le compte à rebours de Pleine mer atteint un nombre pair, lancez un d6. Sur un résultat supérieur ou égal à 4, invoquez 1d4 Habitants des abysses.",
           questions:
-            "Qu'est-ce qui attire ces créatures vers le navire ? Existe-t-il un moyen de les chasser sans combat ?",
+            "Qu’est-ce qui attire ces créatures vers le navire ? Existe-t-il un moyen de les repousser sans combattre ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "casino-de-luxe",
-      nom: "Casino de luxe",
+      id: "casino-haut-de-gamme",
+      nom: "Casino haut de gamme",
       palier: 3,
       type: "Social",
       description:
-        "Une salle de jeu étincelante où marchands et nobles bien nantis viennent dilapider leur fortune.",
+        "Une salle de jeux fastueuse où des marchands et des nobles fortunés viennent dilapider leur fortune.",
       impulsions:
-        "Faire miroiter le jackpot juste hors de portée, les éblouir de spectacle, s'attaquer à leurs vices",
+        "leur laisser entrevoir le gros lot juste hors de leur portée, les éblouir par le spectacle, exploiter leurs vices",
       difficulte: 16,
       adversaires:
-        "Sécurité automatisée (Gardiens de caveau), Joueurs (Courtisane, Baron marchand, Petit noble, Espion)",
+        "Sécurité automatisée (Gardes caveau), Joueurs (Courtisane, Baron marchand, Noble mesquin, Espion)",
       aptitudes: [
         {
-          nom: "Faste et glamour",
+          nom: "Paillettes et glamour",
           tag: "Passive",
           texte:
-            "Le spectacle écrasant de ce lieu peut fasciner même le client le plus blasé. Tant qu'ils sont ici, tous les PJ ont le désavantage aux jets de réaction provoqués par un membre du personnel ou un habitué du casino.",
+            "Le spectacle grandiose de cet endroit peut envoûter même le client le plus blasé. Tant qu’ils sont ici, les PJ ont un désavantage aux jets de réaction provoqués par un membre du personnel ou un habitué du casino.",
           questions:
-            "Qu'y a-t-il de si merveilleux dans les ornements du casino ? Sont-ils vraiment magiques ou simplement des merveilles ordinaires poussées à un extrême impossible ?",
+            "Qu’y a-t-il de si merveilleux dans les aménagements du casino ? Sont-ils vraiment magiques ou simplement des merveilles banales poussées à un extrême impossible ?",
         },
         {
-          nom: "La fortune sourit aux audacieux",
+          nom: "La chance sourit aux audacieux",
           tag: "Passive",
           texte:
-            "Une fois par repos long, un PJ peut miser n'importe quelle quantité d'or en indiquant combien il veut parier et en lançant son dé d'Espoir. Sur un résultat de 7 ou plus, le PJ gagne un montant égal, doublant son argent. Sur un résultat de 6 ou moins, il perd tout.",
+            "Une fois par long repos, un PJ peut miser n’importe quelle somme d’or en indiquant le montant qu’il souhaite parier et en lançant son dé d’Espoir. Si le résultat est supérieur ou égal à 7, le PJ remporte une somme équivalente et double ainsi sa mise. Sur un résultat inférieur ou égal à 6, il perd tout.",
           questions:
-            "À quel jeu le PJ choisit-il de jouer ? Quelles règles maison ce casino applique-t-il ? Les PJ sont-ils prêts à risquer autre chose que de l'or ?",
+            "À quel jeu le PJ choisit-il de jouer ? Quelles sont les règles de ce casino ? Y a-t-il autre chose que l’or pour lequel les PJ sont prêts à prendre des risques ?",
         },
         {
-          nom: "La maison gagne toujours",
+          nom: "La Maison gagne toujours",
           tag: "Réaction",
           texte:
-            "Quand un adversaire rate un jet, vous pouvez dépenser une Peur pour en faire une réussite.",
+            "Lorsqu’un adversaire rate un jet, vous pouvez dépenser une Peur pour le transformer en réussite.",
           questions:
-            "Ce lieu est-il béni d'une chance impossible, ou quelque chose maudit-il quiconque franchit ses portes ?",
+            "Cet endroit bénéficie-t-il d’une chance incroyable, ou bien une malédiction s’abat-elle sur quiconque franchit ses portes ?",
         },
         {
           nom: "Sécurité automatisée",
           tag: "Réaction",
           texte:
-            "Quand un PJ tente de tricher à un jeu du casino et échoue, il doit marquer un Stress en déclenchant le dispositif de sécurité mécanique du casino. Gagnez une Peur et invoquez un Geôlier gardien de caveau et une Tourelle par PJ, plus une Sentinelle gardienne de caveau. Tous les adversaires apparaissent à portée Loin des PJ, et la Sentinelle gardienne de caveau prend immédiatement le devant de la scène.",
+            "Lorsqu’un PJ tente de tricher à un jeu du casino et échoue, il doit cocher un Stress en activant le système de sécurité mécanique du casino. Gagnez une Peur et invoquez un Geôlier garde caveau et une Tourelle pour chaque PJ ainsi qu’une Sentinelle garde caveau. Tous les adversaires apparaissent jusqu’à Longue portée des PJ, et la Sentinelle garde caveau est immédiatement mise en avant.",
           questions:
-            "Qui a construit ces machines ? Pourquoi sont-elles préférables à des êtres vivants ?",
+            "Qui a construit ces machines ? Pourquoi sont-elles préférables aux êtres vivants ?",
         },
         {
           nom: "Le terrain de jeu du diable",
           tag: "Réaction",
           texte:
-            "Si les PJ battent la sécurité automatisée du casino ou tentent de partir avec des gains volés, vous pouvez dépenser une quantité de Peur égale au nombre de PJ pour invoquer le véritable propriétaire du casino, un Démon de l'avarice, à portée Proche d'un PJ. Le Démon prend immédiatement le devant de la scène et barre la sortie du groupe à tout prix.",
+            "Si les PJ parviennent à déjouer le système de sécurité automatisé du casino ou tentent de partir avec des gains volés, vous pouvez dépenser un nombre de Peurs égal au nombre de PJ pour invoquer le véritable propriétaire du casino, un Démon de l’Avarice, à Courte portée d’un PJ. Le Démon est immédiatement mis en avant et empêche à tout prix le groupe de s’échapper..",
           questions:
-            "Comment le démon a-t-il masqué son influence jusqu'ici ? Comment le casino lui-même change-t-il pour révéler sa vraie nature ?",
+            "Comment le démon a-t-il réussi à dissimuler son influence jusqu’à présent ? Comment le casino lui-même change-t-il pour révéler sa véritable nature ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1697,43 +1698,43 @@ var ENVIRONNEMENTS_DATA = {
       palier: 3,
       type: "Exploration",
       description:
-        "Les ruines englouties d'une civilisation disparue depuis longtemps, remplies de technologie ancienne et de magie noire.",
+        "Palier 3 ExplorationLes ruines englouties d’une civilisation disparue depuis longtemps, regorgeant de technologies anciennes et de magie noire.",
       impulsions:
-        "Les attirer en profondeur, les noyer, révéler des merveilles antiques",
+        "les attirer vers les profondeurs, les noyer, dévoiler des merveilles anciennes",
       difficulte: 16,
-      adversaires: "Ondine maudite, Habitant des profondeurs, Plésiosaure",
+      adversaires: " Ondin maudit, Guetteur des profondeurs, Plésiosaure",
       aptitudes: [
         {
           nom: "Environnement sous-marin",
           tag: "Passive",
           texte:
-            "Cet environnement est sous l'eau (voir les règles « Se déplacer et combattre sous l'eau » en page 168 du livre de base). En plus de ces règles, une créature qui respire de l'air suit sa réserve avec un compte à rebours de Réserve d'air. Sa valeur de départ est égale à 3 + son palier, et il diminue quand elle effectue une action. Si un PJ rate un jet d'action ou fait un jet avec Peur, vous pouvez utiliser un acte de MJ pour faire diminuer son compte à rebours une fois de plus. Si le jet est un échec avec Peur, vous pouvez le faire diminuer deux fois à la place. Une fois son compte à rebours déclenché, un PJ doit marquer un Stress chaque fois qu'il effectue une action sous l'eau jusqu'à ce qu'il remonte à la surface.",
+            " Cet environnement est sous-marin (voir les règles « Se déplacer et se battre sous l’eau » page 168 du livre de règles). \nEn plus de ces règles, une créature qui respire de l’air doit utiliser un compte à rebours de réserve d’air. Sa valeur initiale est égale à 3 + son palier, et il diminue chaque fois qu’elle effectue une action. Si un PJ rate un jet d’action ou effectue un jet avec Peur, vous pouvez utiliser un acte de MJ pour diminuer de 1 de plus son compte à rebours. Si le jet est un échec avec Peur, vous pouvez le diminuer de 2 de plus. Une fois que le compte à rebours arrive à son terme, un PJ doit cocher un Stress chaque fois qu’il effectue une action sous l’eau tant qu’il n’est pas remonté à l’air libre.",
           questions:
-            "Avez-vous déjà connu quelqu'un qui s'est noyé ? À quoi pensez-vous pour rester calme et faire durer votre réserve d'air ?",
+            "Avez-vous déjà connu quelqu’un qui s’est noyé ? Que pensez-vous qu’il faille faire pour garder son calme et économiser son air ?",
         },
         {
           nom: "Poches d'air",
           tag: "Passive",
           texte:
-            "Un PJ peut remettre son compte à rebours de Réserve d'air à sa valeur de départ en trouvant une poche d'air avec un jet de Savoir ou d'Instinct réussi.",
+            " Un PJ peut réinitialiser son compte à rebours de réserve d’air à sa valeur initiale en localisant une poche d’air en réussissant un jet de Savoir ou d’Instinct.",
           questions:
-            "Quels signes ou structures cherchez-vous ? Que ressent-on en sachant que ce pourrait être sa dernière bouffée d'air ?",
+            "Quels signes ou structures recherchez-vous ? Qu’est-ce que cela vous fait de savoir que cela pourrait être votre dernière goulée d’air ?",
         },
         {
           nom: "Technologie perdue",
           tag: "Passive",
           texte:
-            "Les ruines sont gravées d'étranges runes magiques et jonchées de technologie perdue. Un PJ peut faire un jet de Savoir pour obtenir des informations utiles sur cette civilisation disparue à partir de runes ou d'appareils qu'il croise.",
+            " Les ruines sont gravées d’étranges runes magiques et jonchées de vestiges d’une technologie perdue. Un PJ peut effectuer un jet de Savoir pour obtenir des informations utiles sur cette civilisation disparue à partir des runes ou des objets qu’il trouve.",
           questions:
-            "Qui habitait autrefois ces lieux ? Comment fonctionnait leur technologie ? Pourquoi ont-ils fini par être détruits et précipités dans les profondeurs ?",
+            "Qui a autrefois vécu ici ? Comment fonctionnait leur technologie ? Pourquoi ont-ils fini par être anéantis et précipités dans les profondeurs ?",
         },
         {
-          nom: "Habitants des eaux profondes",
+          nom: "Habitants des profondeurs",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour invoquer jusqu'à deux Habitants des profondeurs et 1d6 Ondins maudits qui tentent d'asservir les PJ à leur volonté. Ces adversaires apparaissent à portée Proche d'un PJ, puis l'un d'eux prend immédiatement le devant de la scène.",
+            " Dépensez une Peur pour invoquer jusqu’à deux Guetteurs des profondeurs et 1d6 Ondins maudits qui tenteront de soumettre les PJ à leur volonté. Ces adversaires apparaissent à Courte portée d’un PJ, puis l’un d’entre eux est immédiatement mis en avant.",
           questions:
-            "Pourquoi ces créatures restent-elles ici parmi les ruines ? Refusent-elles ou sont-elles incapables de ressusciter cette civilisation jadis prospère ?",
+            "Pourquoi ces créatures restent-elles ici, au milieu des ruines ? Ne veulent-elles pas ou ne peuvent-elles pas faire renaître cette civilisation autrefois prospère ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1744,104 +1745,104 @@ var ENVIRONNEMENTS_DATA = {
       palier: 3,
       type: "Événement",
       description:
-        "Une explosion de chaleur et de roche en fusion qui ne laisse derrière elle qu'une désolation calcinée.",
+        "Une éruption de chaleur et de roche en fusion qui ne laisse derrière elle qu’un paysage calciné et désolé.",
       impulsions:
-        "Créer la panique tout autour, couper les sorties, isoler, les faire se démener pour se mettre à l'abri, diviser le groupe",
+        "semer la panique, bloquer les issues, isoler, les pousser à trouver rapidement un abri, diviser le groupe",
       difficulte: 16,
       adversaires:
         "Étincelle élémentaire, Élémentaire de lave (Élémentaire de terre supérieur), Dragon volcanique",
       aptitudes: [
         {
-          nom: "Sol instable",
+          nom: "Terrain instable",
           tag: "Passive",
           texte:
-            "Le sol ici est inégal, sujet à l'effondrement et en perpétuel mouvement. Les PJ qui ratent un jet d'Agilité pour se déplacer doivent marquer un PB et sont temporairement Entravés.",
+            " Le terrain ici est accidenté. Il bouge constamment et est susceptible de s’effondrer à tout moment. Les PJ qui ratent un jet d’Agilité pour se déplacer doivent coche un PB et sont temporairement Bloqués.",
           questions:
-            "Quelles formes et couleurs étranges les PJ voient-ils dans la lave refroidie ? Comment les habitants des environs gardent-ils pied sur la surface lisse et brillante ?",
+            "Quelles formes et couleurs étranges les personnages discernent-ils dans la lave refroidie ? Comment les gens de la région parviennent-ils à garder l’équilibre sur cette surface lisse et brillante ?",
         },
         {
-          nom: "Éruption violente",
+          nom: "Violente éruption",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour que le sol entre en éruption en un point de votre choix, projetant de la lave dans les airs et l'étalant sur le sol. Toutes les cibles à portée Très proche de ce point perdent un Espoir et subissent 3d8+3 dégâts physiques. La zone à portée Très proche du point d'éruption devient de la lave jusqu'à la fin de la scène. Une créature qui se déplace dans la lave ou la traverse subit 3d8+3 dégâts physiques. Jusqu'à la fin de la scène, vous pouvez dépenser une Peur pour étendre la zone de lave d'un cran (par exemple de Très proche à Proche ou de Proche à Loin).",
+            "Dépensez une Peur pour provoquer une éruption à l’endroit de votre choix, projetant de la lave dans les airs et la répandant au sol. Toutes les cibles jusqu’à Très courte portée de ce point perdent un Espoir et subissent 3d8+3 dégâts physiques. La zone jusqu’à Très courte portée du point d’éruption se transforme en lave jusqu’à la fin de la scène. Une créature qui pénètre dans la lave ou la traverse subit 3d8+3 dégâts physiques. Jusqu’à la fin de la scène, vous pouvez dépenser une Peur pour étendre la zone de lave d’un cran (par exemple, de Très courte à Courte ou de Courte à Longue).",
           questions:
-            "Qu'est-ce qui donne à la lave l'air vivant ? Comment les PJ peuvent-ils prévoir son comportement ?",
+            "Qu’est-ce qui donne l’impression que la lave est vivante ? Comment les PJ peuvent-ils anticiper son comportement ?",
         },
         {
-          nom: "Libérer des gaz toxiques",
+          nom: "Émanation de gaz toxique",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour ouvrir une fissure qui crache des gaz toxiques en un point de votre choix, créant un nuage qui recouvre tout à portée Loin. Dans le nuage, un PJ doit suivre sa réserve d'air avec un compte à rebours de Réserve d'air. Sa valeur de départ est égale à 3 + son palier, et il diminue quand il effectue une action. Si un PJ rate un jet d'action ou fait un jet avec Peur, vous pouvez utiliser un acte de MJ pour faire diminuer son compte à rebours une fois de plus. Si le jet est un échec avec Peur, vous pouvez le faire diminuer deux fois à la place. Une fois le compte à rebours terminé, un PJ doit marquer un Stress chaque fois qu'il effectue une action dans le gaz jusqu'à ce qu'il échappe au nuage.",
+            "Dépensez une Peur pour ouvrir une faille d’où jaillit du gaz toxique à l’endroit de votre choix, créant un nuage qui recouvre tout jusqu’à Longue portée. Tant qu’il se trouve à l’intérieur du nuage, un PJ doit surveiller sa réserve d’air à l’aide d’un compte à rebours de réserve d’air. Sa valeur initiale est égale à 3 + son palier, et il diminue chaque fois qu’elle effectue une action. Si un PJ rate un jet d’action ou effectue un jet avec Peur, vous pouvez utiliser un acte de MJ pour diminuer de 1 de plus son compte à rebours. Si le jet est un échec avec Peur, vous pouvez le diminuer de 2 de plus. À la fin du compte à rebours, un PJ doit cocher un Stress chaque fois qu’il effectue une action jusqu’à ce qu’il quitte la zone du nuage.",
           questions:
-            "Quels signes indiquent la présence de gaz toxiques ? Quel goût persiste dans la bouche des PJ qui inhalent le gaz ?",
+            "Quels sont les signes qui permettent de détecter la présence de gaz toxiques ? Quel goût perdure dans la bouche des PJ après avoir inhalé le gaz ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "megatempete",
-      nom: "Mégatempête",
+      id: "mega-tempete",
+      nom: "Méga-tempête",
       palier: 3,
       type: "Événement",
       description:
-        "Un événement météorologique extrême se manifeste soudainement, forçant le groupe à équilibrer sa propre survie et la sécurité des autres.",
+        "Un phénomène météorologique extrême survient soudainement, obligeant le groupe à trouver un équilibre entre sa propre survie et la sécurité des autres.",
       impulsions:
-        "Souffler des vents d'ouragan, étouffer sous des coulées de boue, faire s'effondrer les structures, inonder, projeter des débris, illuminer le ciel",
+        " faire souffler des vents violents, provoquer des coulées de boue, faire s’effondrer des bâtiments, inonder, projeter des débris, illuminer le ciel",
       difficulte: 16,
-      adversaires: "Élémentaire d'eau supérieur, Titan de la tempête",
+      adversaires: " Élémentaire d’eau supérieur, Titan des tempêtes",
       aptitudes: [
         {
-          nom: "Front de tempête",
+          nom: "Front orageux",
           tag: "Passive",
           texte:
-            "Compte à rebours (8). Quand la tempête arrive, activez le compte à rebours. Il diminue quand un PJ fait un jet avec Espoir. Quand il se déclenche, la tempête se disperse ou se déplace vers une autre zone.",
+            "Compte à rebours (8). \nQuand la tempête arrive, activez le compte à rebours. Il diminue chaque fois qu’un PJ fait un jet avec Espoir. Quand il arrive à terme, la tempête se disperse ou se dirige vers une autre région.",
           questions:
-            "Où est l'endroit le plus sûr pour affronter la tempête ? Pour quoi les habitants sont-ils prêts à risquer leur vie ?",
+            "Quel est l’endroit le plus sûr pour se mettre à l’abri de la tempête ? Pour quoi les gens d’ici sont-ils prêts à risquer leur vie ?",
         },
         {
           nom: "Conditions dangereuses",
           tag: "Passive",
           texte:
-            "Le vent extrême, le brouillard et la couverture nuageuse de la Mégatempête rendent la navigation difficile dans toute la zone. Les PJ ne peuvent pas se déplacer dans le cadre d'un jet d'action sans réussir un jet de réaction d'Agilité.",
+            " En raison des vents violents, du brouillard et de la couverture nuageuse de la méga-tempête, il est extrêmement difficile de s’orienter et de se déplacer dans cette région. Les PJ ne peuvent pas se déplacer dans le cadre d’un jet d’action sans réussir un jet de réaction d’Agilité.",
           questions:
-            "Qui d'autre est perdu dans le tourbillon ? Comment pouvez-vous les en sortir ?",
+            "Qui d’autre s’est perdu dans la tourmente ? Comment pouvez-vous les évacuer de la zone ?",
         },
         {
-          nom: "Cyclone-bombe",
+          nom: "Dépression explosive",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour invoquer un événement météorologique extrême, comme un orage ou une tornade, en un point de votre choix. Chaque cible à portée Proche de ce point doit réussir un jet de réaction avec un trait que vous choisissez pour éviter d'être criblée de grêle, projetée dans les airs, frappée par la foudre ou victime d'un effet similaire. Les cibles qui échouent subissent 2d10+2 dégâts d'un type de votre choix.",
+            "Dépensez une Peur pour provoquer un phénomène météorologique extrême, tel qu’un violent orage électrique ou une tornade, à l’endroit de votre choix. Chaque cible se trouvant à Courte portée de ce point doit réussir un jet de réaction en utilisant un trait de votre choix pour éviter d’être blessée par une averse de grêle, projetée en l’air, foudroyée par la foudre ou affectée par un effet similaire. Les cibles qui ratent subissent 2d10+2 dégâts du type de votre choix.",
           questions:
-            "Est-ce le pire temps que l'un des PJ ait connu ? Que peuvent utiliser les PJ dans les environs immédiats pour se protéger ?",
+            "Les PJ ont-ils connu de pires conditions météorologiques ? Quels éléments présents dans les environs immédiats les PJ peuvent-ils utiliser pour se protéger ?",
         },
         {
           nom: "Coeur de tempête",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour révéler la batterie vivante de la Mégatempête. Invoquez un Géant de la tempête ou un Élémentaire d'eau supérieur à portée Loin d'un PJ, puis donnez-lui immédiatement le devant de la scène. Tant que cet adversaire n'est pas vaincu, le compte à rebours « Front de tempête » ne diminue pas. Quand cet adversaire est vaincu, la Mégatempête prend fin.",
+            "Dépensez une Peur pour révéler la batterie vivante de la Méga-tempête. Invoquez un géant des tempêtes ou un élémentaire d’eau supérieur à Longue portée d’un PJ, puis mettez-le immédiatement en avant. Tant que cet adversaire n’aura pas été vaincu, le compte à rebours du front orageux ne diminue pas. Quand cet adversaire est vaincu, la méga-tempête se termine.",
           questions:
-            "Cette créature a-t-elle fait surgir la tempête pour ses propres desseins, ou sert-elle une entité encore plus grande ? Pourquoi a-t-elle désigné ce lieu pour la destruction ?",
+            "Cette créature a-t-elle provoqué la tempête pour servir ses propres intérêts, ou est-elle au service d’une entité encore plus puissante ? Pourquoi a-t-elle choisi cet endroit pour le détruire ?",
         },
         {
           nom: "Panique dans les rues",
           tag: "Action",
           texte:
-            "La Mégatempête sème la peur et le chaos parmi les habitants. Décrivez comment la tempête met un PNJ en danger. Si le PJ qui prend ensuite le devant de la scène n'utilise pas son action pour secourir le PNJ en danger, vous gagnez une Peur.",
+            " La méga-tempête sème la terreur et le chaos parmi les habitants. Décrivez comment elle met un PNJ en danger. Si le prochain PJ à être mis en avant n’utilise pas son action pour sauver le PNJ en danger, vous gagnez une Peur.",
           questions:
-            "Qui profite de la situation ? Qui est censé être responsable ici, et que lui est-il arrivé ?",
+            "Qui profite de cette situation ? Qui sont censés être les dirigeants, et qu’est-ce qui leur est arrivé ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "repaire-du-dragon",
-      nom: "Repaire du dragon",
+      id: "taniere-du-dragon",
+      nom: "Tanière du dragon",
       palier: 3,
       type: "Exploration",
       description:
-        "Une collection d'or, de joyaux et d'artefacts au coeur d'un volcan actif.",
+        "Des amas d’or de bijoux et d’objets anciens au cœur d’un volcan en activité.",
       impulsions:
-        "Attirer vers les niveaux inférieurs, rendre toute fuite impossible, tenter avec des trésors, réveiller le dragon",
+        " les attirer dans les niveaux inférieurs, les empêcher de fuir, les attirer avec des trésors, réveiller le dragon",
       difficulte: 16,
       adversaires: "Sbires du dragon (Drake, Vouivre), Jeune dragon de feu",
       aptitudes: [
@@ -1849,32 +1850,32 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Le dragon s'éveille",
           tag: "Passive",
           texte:
-            "Compte à rebours de conséquence (8).\nLe dragon qui a amassé ce trésor dort quelque part sur, sous ou près du magot. Quand les PJ entrent dans le repaire, activez le compte à rebours. Quand il se déclenche, le dragon s'éveille et chaque PJ doit réussir un jet de réaction de Présence ou marquer un Stress. Vous gagnez une Peur pour chaque Stress marqué de cette façon.",
-          questions: "Où ce dragon sommeille-t-il ? De quoi rêve-t-il ?",
+            "Compte à rebours de conséquence (8).\nLe dragon qui a amassé ce trésor dort quelque part sur, sous ou près de son butin. Activez le compte à rebours quand les PJ entrent dans la tanière. Quand il arrive à terme, le dragon se réveille et chaque PJ doit réussir un jet de réaction de Présence ou cocher un Stress. Pour chaque Stress coché de cette manière, gagnez une Peur.",
+          questions: "Ou sommeille le dragon ? De quoi rêve-t-il ?",
         },
         {
-          nom: "Magot",
+          nom: "Amas de trésors",
           tag: "Passive",
           texte:
-            "Au coeur du repaire se trouve une montagne de trésors. Si le groupe souhaite localiser le trésor, il doit accomplir un compte à rebours de progression (12). Quand il se déclenche, le groupe peut faire diminuer le compte à rebours de conséquence pour fouiller le tas de trésors en lançant un nombre de d12 égal à 1 + son palier sur la table des Objets ou des Consommables (au choix).",
+            "Au cœur de l’antre se trouve une montagne de trésors. Si le groupe souhaite localiser le trésor, il doit achever un compte à rebours de progression (12). Quand il arrive à terme, le groupe peut diminuer de 1 le compte à rebours de conséquence pour fouiller le tas de trésors en lançant un nombre de d12 égal à 1 + son palier sur la table des objets ou des consommables (ils choisissent).",
           questions:
-            "Comment le groupe a-t-il appris l'existence de cette collection ? Qu'espère-t-il y trouver ?",
+            "Comment le groupe a-t-il eu connaissance de ce trésor ? Qu’espère-t-il y trouver ?",
         },
         {
           nom: "Activité volcanique",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour déclencher une éruption volcanique. Chaque personnage doit faire un jet de réaction d'Agilité. Les cibles qui échouent sont brûlées par des gerbes de lave et de flammes tandis que le sol se fend autour d'elles et subissent 3d8+5 dégâts physiques. Les cibles qui réussissent subissent la moitié des dégâts.",
+            "Dépensez une Peur pour déclencher une éruption volcanique. Chaque PJ doit faire un jet de réaction d’Agilité. Les cibles qui échouent sont brûlées par des jets de lave et de flammes alors que le sol s’effondre autour d’elles et subissent 3d8+5 dégâts physiques. Celles qui réussissent subissent seulement la moitié des dégâts.",
           questions:
-            "Quelles voies de sortie la configuration changeante du volcan bloque-t-elle ? Comment les PJ se protègent-ils de la chaleur étouffante ?",
+            "Quelles voies d’évacuation sont bloquées par la configuration changeante du volcan ? Comment les PJ se protègent-ils de la chaleur étouffante ?",
         },
         {
           nom: "Chiens de garde",
           tag: "Réaction",
           texte:
-            "Quand un PJ rate un jet pour naviguer dans le repaire, vous pouvez dépenser une Peur pour invoquer 1d6 Drakes et jusqu'à deux Vouivres, qui apparaissent à portée Proche d'un PJ et prennent immédiatement le devant de la scène.",
+            "Lorsqu’un PJ rate un jet pour s’orienter dans l’antre, vous pouvez dépenser une Peur pour invoquer 1d6 Drakes et jusqu’à deux Vouivres, qui apparaissent à Courte portée d’un PJ et sont immédiatement mis en avant.",
           questions:
-            "Pourquoi ces créatures servent-elles le dragon endormi ? Quels signes le groupe trouve-t-il qui annoncent leur présence ?",
+            "Pourquoi ces créatures servent-elles le dragon endormi ? Quels indices le groupe découvre-t-il qui laissent présager leur présence ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1885,100 +1886,100 @@ var ENVIRONNEMENTS_DATA = {
       palier: 3,
       type: "Traversée",
       description:
-        "Un royaume psychique d'énergie et d'émotion, où les esprits forts peuvent remodeler les règles de la réalité.",
+        "Un univers psychique d’énergie et d’émotions, où ceux qui ont un esprit fort peuvent redéfinir les règles de la réalité.",
       impulsions:
-        "Attaquer leur psyché, invoquer leurs peurs subconscientes, déformer leurs perceptions",
+        " Attaquer leur psychisme, faire resurgir leurs peurs inconscientes, fausser leur perception des choses",
       difficulte: 16,
       adversaires:
-        "Démon du désespoir, Étincelle élémentaire, Prêtre de la douleur, Vampires psychiques (Vampire en chef, Enfants de la nuit)",
+        "Démon du désespoir, Étincelle élémentaire, Prêtre de la douleur, Vampires psychiques (Chef vampire, Enfant de la nuit)",
       aptitudes: [
         {
           nom: "Expérience extracorporelle",
           tag: "Passive",
           texte:
-            "Comme le groupe n'est pas physiquement dans ce royaume, les jets de Force, d'Agilité et de Finesse échouent automatiquement. De plus, quand un personnage devrait marquer un PB, il doit perdre un Espoir ou marquer un Stress à la place. Si un personnage ne peut pas marquer de Stress, il doit effectuer un mouvement de mort.",
+            "Le groupe ne se trouvant pas physiquement dans ce plan, les jets de Force, d’Agilité et de Finesse échouent automatiquement. De plus, lorsqu’un personnage devrait cocher un PB, il doit à la place perdre un Espoir ou cocher un Stress. S’il ne peut pas cocher un Stress, il doit effectuer un acte de mort.",
           questions:
-            "En quoi la projection de votre image mentale diffère-t-elle de votre apparence physique ? Laquelle considérez-vous comme le « vrai » vous ?",
+            "En quoi la projection de votre manifestation mentale diffère-t-elle de votre apparence physique ? Laquelle considérez-vous comme votre véritable identité ?",
         },
         {
           nom: "Manifestations mentales",
           tag: "Passive",
           texte:
-            "Avec un jet de Savoir réussi, les PJ peuvent modifier l'environnement psychique, par exemple en inversant la gravité ou en faisant apparaître un escalier qui s'assemble rapidement de lui-même. Un PJ peut utiliser une manifestation mentale une fois par scène pour obtenir l'avantage à un jet pour naviguer dans le Royaume astral.",
+            " En réussissant un jet de Savoir, les PJ peuvent modifier l’environnement psychique, par exemple en inversant la gravité ou en faisant apparaître un escalier qui s’assemble instantanément. Un PJ peut utiliser une manifestation mentale une fois par scène pour obtenir un avantage lors d’un jet pour s’orienter dans le Royaume Astral.",
           questions:
-            "La construction que vous manifestez est-elle un souvenir de la vie réelle ou le fruit de votre imagination ? Sur quel détail clé vous concentrez-vous pour la rendre plus stable ?",
+            "Ce que vous manifestez est-il un souvenir tiré de la vie réelle ou le fruit de votre imagination ? Sur quel détail essentiel vous concentrezvous pour le rendre plus stable ?",
         },
         {
-          nom: "La matière est illusion",
+          nom: "La matière n’est qu’illusion",
           tag: "Passive",
           texte:
-            "Compte à rebours (10). Le temps et la distance sont relatifs ici, et se déplacer dans l'espace exige un acte de volonté. Pour traverser le Royaume astral, le groupe doit accomplir le compte à rebours en utilisant uniquement des jets de Savoir, d'Instinct ou de Présence. En cas d'échec avec Peur, un PJ subit 3d8 dégâts magiques directs.",
+            "Compte à rebours (10). \nIci, le temps et la distance sont relatifs, et le simple fait de se déplacer dans cet espace exige un effort de volonté. Pour traverser le Royaume Astral, le groupe doit achever le compte à rebours en utilisant uniquement des jets de Savoir, d’Instinct ou de Présence. En cas d’échec avec Peur, un PJ subit 3d8 dégâts magiques directs.",
           questions:
-            "Traversez-vous cet endroit en pensant ou en ressentant ? Quelle différence cela fait-il ici ?",
+            "Est-ce que vous vous orientez ici par la raison ou l’intuition ? En quoi est-ce différent ici ?",
         },
         {
           nom: "Adversaires astraux",
           tag: "Passive",
           texte:
-            "Les adversaires du Royaume astral sont immunisés contre les dégâts physiques, car ce sont des projections psychiques et non de chair et de sang.",
+            "Les adversaires du Royaume Astral sont immunisés contre les dégâts physiques, car ce sont des projections psychiques et non des êtres de chair et de sang.",
           questions:
-            "En quoi la forme astrale d'un adversaire diffère-t-elle de sa forme physique ? Pourquoi ces projections psychiques sont-elles attirées par les PJ ?",
+            "En quoi la forme astrale d’un adversaire diffère-t-elle de sa forme physique ? Pourquoi ces projections psychiques sont-elles attirées par les PJ ?",
         },
       ],
       source: "Espoir et Peur (2027)",
     },
     {
-      id: "terres-de-cristal",
-      nom: "Terres de cristal",
+      id: "desert-de-cristal",
+      nom: "Désert de cristal",
       palier: 3,
       type: "Traversée",
       description:
-        "Un paysage hostile et étranger qui brille de tours de cristal scintillant.",
+        "Un paysage hostile et étrange, où se dressent des tours de cristal étincelantes",
       impulsions:
-        "Les entailler jusqu'au coeur, fracturer leur psyché, leur montrer leur véritable reflet",
+        "leur infliger de profondes coupures, briser leur psychisme, leur montrer leur véritable reflet",
       difficulte: 16,
       adversaires:
-        "Chatoyeur adulte, Créatures artificielles, Étincelle élémentaire, Gardiens de caveau, Spectres chuchotants",
+        "Volcillant adulte, Créatures artificielles, Étincelle élémentaire, Garde caveau, Spectre-murmure",
       aptitudes: [
         {
           nom: "Résonance harmonique",
           tag: "Passive",
           texte:
-            "Les cristaux ici résonnent d'énergie magique. Un PJ peut utiliser un mouvement de temps mort pour tenter de s'Accorder à l'environnement avec un jet d'incantation réussi. Tant qu'il est Accordé, le PJ a l'avantage aux jets d'incantation à l'intérieur des Terres de cristal. La condition est effacée quand le PJ quitte les Terres de cristal.",
+            "Les cristaux de cet endroit vibrent d’énergie magique. Un PJ peut utiliser un acte de pause pour tenter de s’Harmoniser à cet environnement en réussissant un jet d’Incantation. Tant qu’il est Harmonisé, le PJ a l’avantage à ses jets d’Incantation dans le désert de cristal. Le PJ se débarrasse de cet état quand il quitte le désert de cristal.",
           questions:
-            "Comment l'accord avec ce lieu modifie-t-il votre expérience sensorielle ? Quel son ou chant de votre enfance cet endroit évoque-t-il ?",
+            "En quoi vous harmoniser avec ce lieu modifie-t-il votre expérience sensorielle de celui-ci ? Quel son ou quelle chanson de votre enfance cet endroit vous rappelle-t-il ?",
         },
         {
           nom: "Anomalies gravitationnelles",
           tag: "Action",
           texte:
-            "Des phénomènes étranges et localisés parsèment le paysage, déformant distance et direction. Dépensez une Peur pour modifier la gravité en un point choisi. Chaque cible à portée Proche de ce point doit faire un jet de réaction de Savoir pour calculer ses nouvelles trajectoires. Les cibles qui échouent subissent 3d8+4 dégâts physiques, projetées en l'air et au loin. Les cibles qui réussissent doivent marquer un Stress ou subir la moitié des dégâts.",
+            " Le panorama est parsemé de phénomènes étranges et localisés qui déforment les distances et les directions. Dépensez une Peur pour modifier la gravité à un endroit donné. Chaque cible à Courte portée de cet endroit doit effectuer un jet de réaction de Savoir pour définir sa nouvelle trajectoire. Les cibles qui ratent leur jet subissent 3d8+4 dégâts physiques et sont projetées en l’air et au loin. Les cibles qui réussissent doivent cocher un Stress ou subir la moitié des dégâts.",
           questions:
-            "Que ressent-on quand le corps et l'esprit luttent pour rétablir l'équilibre ? Existe-t-il un moyen d'en tirer parti ?",
+            "Que ressent-on lorsque son corps et son esprit luttent pour retrouver leur équilibre ? Y a-t-il un moyen d’en tirer profit ?",
         },
         {
           nom: "Reflet arcanique",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour que n'importe quel nombre de PJ aperçoivent dans le cristal un reflet de ce qu'ils ont été ou pourraient devenir. Chaque cible doit faire un jet de réaction d'Instinct. Les cibles qui réussissent voient une vision de leur meilleur soi et peuvent remplacer une Expérience. Les cibles qui échouent voient une vision de leur sombre passé, ou d'un avenir plus sombre encore, et doivent marquer un Stress. Vous gagnez une Peur pour chaque cible qui a échoué.",
+            "Dépensez une Peur pour permettre à un nombre illimité de PJ d’apercevoir, dans le cristal, le reflet de ce qu’ils étaient autrefois ou de ce qu’ils pourraient devenir. Les cibles doivent faire un jet de réaction d’Instinct. Celles qui réussissent entrevoient une version meilleure d’elles-mêmes et peuvent remplacer une Expérience. Celles qui échouent ont une vision de leur sombre passé, ou d’un avenir encore plus sombre, et doivent cocher un Stress. Vous gagnez une Peur pour chaque cible ayant échoué.",
           questions:
-            "Qui les PJ voient-ils de l'autre côté du cristal ? Qu'est-ce que cela leur fait ressentir ?",
+            "Qui les PJ voient-ils de l’autre côté du cristal ? Quels sentiments cela suscite-t-il chez eux ?",
         },
         {
-          nom: "Terrain tranchant comme un rasoir",
+          nom: "Terrain tranchant",
           tag: "Réaction",
           texte:
-            "Quand un PJ rate un jet pour naviguer dans les Terres, il doit faire un jet de réaction de Finesse. En cas d'échec, il se coupe sur les arêtes tranchantes du terrain. Des éclats de cristal magique s'incrustent dans sa blessure et grandissent lentement, le Cristallisant. Activez un compte à rebours de Cristal (1) pour ce PJ. Tant qu'il n'a pas retiré la condition avec un jet de Savoir réussi, un PJ Cristallisant fait monter son compte à rebours de Cristal au début de chaque repos et subit un malus à son Évasion égal à sa valeur. Le compte à rebours prend fin quand la condition est effacée.",
+            "Lorsqu’un PJ rate un jet pour s’orienter dans le désert, il doit effectuer un jet de réaction de Finesse. En cas d’échec, il se coupe aux arêtes acérées du terrain. Des éclats de cristal magique s’incrustent dans leur blessure et grandissent peu à peu, les Cristallisant progressivement. Activer un compte à rebours de Cristallisation (1) pour ce PJ. Tant qu’il ne s’est pas débarrassé de cet état en réussissant un jet de Savoir, un PJ qui se Cristallise avance son compte à rebours de Cristallisation au début de chaque repos et subit un malus à son Esquive égal à sa valeur. Le compte à rebours se termine quand le PJ s’est débarrassé de cet état.",
           questions:
-            "À quoi ressemble le cristal en grandissant ? Quelle sensation donne-t-il ?",
+            "À quoi ressemble le cristal au fur et à mesure de sa croissance ? Quelle sensation procure-t-il ?",
         },
         {
-          nom: "Mélange psychique",
+          nom: "Brassage psychique",
           tag: "Réaction",
           texte:
-            "Quand les PJ prennent un repos long, vous pouvez dépenser une Peur pour échanger leurs psychés. Rassemblez toutes les feuilles de personnage des joueurs, puis mélangez-les et redistribuez-les au hasard. Chaque feuille de personnage vient avec les cartes de Domaine et les aides de jeu de ce PJ. Un PJ peut retrouver sa psyché avec un jet de Savoir réussi, après quoi il échange sa feuille avec le joueur qui a sa feuille de personnage d'origine.",
+            "Lorsque les PJ prennent un long repos, vous pouvez dépenser une Peur pour échanger leurs psychés. Rassemblez toutes les fiches de personnage des joueurs, puis mélangez-les et redistribuez-les au hasard. Chaque fiche de personnage est accompagnée des cartes de domaines et des aides de jeu correspondant à ce PJ. Un PJ peut regagner sa psyché s’il réussit un jet de Savoir ; il échange alors sa fiche avec le joueur qui détient sa fiche de personnage.",
           questions:
-            "Que ressent-on dans la peau de quelqu'un d'autre ? Si vous pouviez choisir de rester comme eux d'une seule manière, laquelle serait-ce ?",
+            "Qu’est-ce que cela fait de se retrouver dans la peau d’un autre ? Si vous pouviez choisir de lui ressembler sur un point, lequel choisiriez vous ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -1989,9 +1990,9 @@ var ENVIRONNEMENTS_DATA = {
       palier: 3,
       type: "Exploration",
       description:
-        "Une flèche d'une hauteur impossible qui perce les cieux et résonne d'une puissance immense.",
+        "Une tour d’une hauteur vertigineuse qui transperce les cieux et rayonne d’une incroyable puissance.",
       impulsions:
-        "Collecter l'énergie magique, épuiser les intrus, révéler l'inconnu, déchaîner des explosions de puissance magique",
+        "collecter de l’énergie magique, expulser les intrus, dévoiler l’inconnu, libérer des déflagrations d’énergie magique",
       difficulte: 16,
       adversaires:
         "Créations alchimiques (Chimère, Lamie, Manticore), Archimage",
@@ -2000,25 +2001,25 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Défenses mystiques",
           tag: "Passive",
           texte:
-            "Compte à rebours (12). Pour gravir la tour, les PJ doivent accomplir le compte à rebours. En cas d'échec ou de jet avec Peur, ils déclenchent l'un des nombreux pièges et dangers arcaniques de l'archimage et subissent 3d10 dégâts magiques. En cas d'échec avec Peur, les dégâts infligés gagnent un bonus égal au niveau du PJ.",
+            "Compte à rebours (12). \nPour escalader la tour, les PJ doivent achever le compte à rebours. En cas d’échec ou de jet avec Peur, ils déclenchent un des nombreux dangers et pièges magiques de l’archimage et subissent 3d10 dégâts magiques. En cas d’échec avec Peur, les dégâts infligés gagnent un bonus égal au niveau du PJ.",
           questions:
-            "Que vous disent les défenses de l'archimage sur son domaine d'expertise précis ? Quel style ou fioriture caractéristique tous les pièges et dangers partagent-ils ?",
+            "Que vous révèlent les conceptions des défenses de l’archimage sur son domaine d’expertise spécifique ? Quel élément caractéristique ou quelle touche distinctive les pièges et les obstacles ont-ils tous en commun ?",
         },
         {
           nom: "Aire de l'archimage",
           tag: "Passive",
           texte:
-            "L'étage supérieur de la tour est un laboratoire, une bibliothèque et un atelier à multiples salles contenant tout le nécessaire pour étudier la magie sous ses formes les plus élevées. Un PJ ayant un trait d'incantation peut faire un jet de Savoir pour participer aux recherches de l'archimage. En cas de succès, il gagne un bonus de +1 à ses jets d'incantation jusqu'à son prochain repos long. En cas d'échec, son investigation tourne mal et il subit 3d8+4 dégâts magiques.",
+            "Le dernier étage de la tour abrite un laboratoire composé de nombreuses salles, bibliothèques et ateliers contenant tout le nécessaire pour étudier la magie la plus complexe. Un PJ avec un trait d’Incantation peut effectuer un jet de Savoir pour s’intéresser aux recherches de l’archimage. En cas de succès, il bénéficie d’un bonus de +1 à ses jets d’Incantation jusqu’à son prochain long repos. En cas d’échec, les choses tournent mal et il subit 3d8+4 dégâts magiques.",
           questions:
-            "Quelle partie de l'aire vous appelle ? Que vous révèlent les notes de l'archimage ?",
+            "Quelle partie de cette zone vous attire le plus ? Que vous révèlent les notes de l’archimage ?",
         },
         {
           nom: "Adversaires amalgamés",
           tag: "Réaction",
           texte:
-            "Dépensez une Peur pour invoquer deux adversaires à portée Proche d'un PJ. Chaque adversaire peut utiliser les aptitudes de l'autre comme si elles étaient les siennes.",
+            "Dépensez une Peur pour invoquer deux adversaires à Courte portée d’un PJ. Chaque adversaire peut utiliser les capacités de l’autre comme s’il s’agissait des siennes.",
           questions:
-            "Quelles créatures l'archimage a-t-il choisi de combiner ? Qu'espère-t-il apprendre ainsi ?",
+            "Quelles créatures l’archimage a-t-il choisi de combiner ? Qu’espérait-il apprendre en faisant cela ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -2029,52 +2030,52 @@ var ENVIRONNEMENTS_DATA = {
       palier: 4,
       type: "Social",
       description:
-        "Une métropole tentaculaire au nexus de la création, où se rassemblent des figures influentes de tous les royaumes.",
+        "Une métropole tentaculaire, véritable carrefour de la création, où se rassemblent des personnalités influentes venues de tous les royaumes.",
       impulsions:
-        "Les confronter à des coutumes étrangères, les éblouir par une variété infinie, les tenter avec l'impossible",
+        "leur faire découvrir des coutumes étrangères, les confronter à une variété infinie qui donne le vertige, les tenter avec l’impossible",
       difficulte: 20,
       adversaires:
-        "Figures de pouvoir (Archi-nécromancien, Seigneur démon Berzug, Chef de guerre titan de feu, Haut séraphin, Monarque, Oracle de la Fin, Seigneur vampire), Voyageurs et habitants (Tous)",
+        "Êtres influents (Archinécromancien, Seigneur démon Berzug, Titan de feu seigneur de guerre, Grand séraphin, Monarque, Oracle funeste, Seigneur vampire), Voyageurs et Habitants (n’importe quelles créatures)",
       aptitudes: [
         {
-          nom: "Les impossibilités abondent",
+          nom: "Abondance des impossibilités",
           tag: "Passive",
           texte:
-            "Convergence est un nexus de dieux, de monstres, d'extraterrestres et de toutes sortes de voyageurs interdimensionnels. Comme la vie mortelle est généralement indigne de l'intérêt de ces êtres, les PJ ont le désavantage aux jets d'action pour les influencer, sauf s'ils disposent d'un moyen de pression sur eux ou savent ce qui importe au PNJ.",
+            "Convergence est un carrefour où se croisent dieux, monstres, extraterrestres et toutes sortes de voyageurs interdimensionnels. La vie des mortels n’intéressant généralement pas ces êtres, les PJ ont un désavantage pour les jets d’action visant à les influencer, à moins qu’ils ne disposent d’un moyen de pression à leur encontre ou qu’ils sachent ce qui leur tient à cœur.",
           questions:
-            "Quel genre d'être règne actuellement sur la ville ? Quelles étranges coutumes pratique-t-il ? Quel PJ est le plus déconcerté ou offensé par elles, et quel PJ les adopte comme siennes ?",
+            "Quels genres d’êtres règnent actuellement sur la ville ? Quelles étranges coutumes pratiquent-ils ? Quel PJ est le plus déconcerté ou choqué par ces coutumes, et lequel les adopte comme siennes ?",
         },
         {
-          nom: "Dans le multivers",
+          nom: "Au cœur du Multivers",
           tag: "Passive",
           texte:
-            "La cité de Convergence possède un portail ou une porte vers chaque royaume de l'existence.",
+            "La cité de Convergence dispose d’un portail ou d’une porte menant à chaque royaume de l’existence.",
           questions:
-            "Où (ou quand) le groupe veut-il aller ? Où se trouve ce portail, et qui contrôle cette zone ?",
+            "Où (ou quand) le groupe souhaite-t-il se rendre ? Où se trouve ce portail, et qui contrôle cette zone ?",
         },
         {
           nom: "Inventaire infini",
           tag: "Passive",
           texte:
-            "Cette ville a la solution à tout problème, si vous pouvez la trouver. Un PJ à la recherche d'un objet particulier aux propriétés merveilleuses peut faire un jet d'Instinct ou de Présence pour le trouver dans le marché pandimensionnel de la ville.\n- Succès critique : le PJ trouve l'objet parfait, et le marchand qui le possède ne veut en échange que quelque chose que le PJ juge sans importance.\n- Succès avec Espoir : le PJ trouve l'objet parfait et peut l'échanger contre quelque chose de valeur égale.\n- Succès avec Peur : le PJ trouve l'objet parfait, mais le marchand qui le possède ne l'échangera que contre quelque chose que le groupe ne peut pas lui donner... pour l'instant.\n- Tout échec : le PJ doit marquer un Stress en partant dans une poursuite vaine, et revient les mains vides. Le PJ peut marquer un Stress supplémentaire pour transformer ce résultat en succès avec Peur.",
+            "Cette ville a la solution à tous les problèmes, à condition de la trouver. Un PJ cherchant un objet particulier doté de propriétés extraordinaires peut effectuer un jet d’Instinct ou de Présence pour le trouver au marché pan-dimensionnel de la ville. _n• Succès critique. Le PJ trouve l’objet parfait, et le marchand qui le possède ne demande en échange qu’une chose insignifiante.\n• Succès avec Espoir. Le PJ trouve l’objet parfait et peut l’échanger contre un autre objet de valeur équivalente.\n• Succès avec Peur. Le PJ trouve l’objet parfait, mais le marchand qui le détient n’accepte de l’échanger que contre quelque chose que le groupe ne peut pas lui offrir… pour l’instant.\n• Tout échec. Le PJ coche un Stress, car il se lance dans une quête vaine et ne trouve rien. Le PJ peut cocher un autre Stress pour transformer ce résultat en un succès avec Peur.",
           questions:
-            "Qui possède l'objet dont le groupe a besoin ? Que veut-il en retour ?",
+            "Qui a l’objet dont a besoin le groupe ? Que veut-il en échange ?",
         },
         {
-          nom: "Pas de vagues",
+          nom: "Ne pas attirer l’attention",
           tag: "Passive",
           texte:
-            "Compte à rebours (6). Comme tout est possible à Convergence, la ville maintient une bureaucratie labyrinthique qui édicte et fait respecter des ordonnances régissant tous les échanges et interactions entre les royaumes. Quand le groupe arrive à Convergence, activez le compte à rebours. Il diminue quand un PJ fait quelque chose qui perturbe le délicat équilibre politique de la ville. Quand il se déclenche, les PJ deviennent Recherchés jusqu'à ce qu'ils lavent leur nom auprès des autorités. Quand un PJ Recherché fait un jet avec Peur, vous pouvez invoquer 1d4 Exécuteurs temporels qui apparaissent à portée Très proche, prennent immédiatement le devant de la scène et tentent d'appréhender le groupe.",
+            "Compte à rebours (6). \n Puisque tout est possible à Convergence, la ville dispose d’une administration labyrinthique chargée d’édicter et de faire respecter les décrets régissant l’ensemble des échanges et des interactions entre les royaumes. Quand le groupe arrive à Convergence, déclenchez le compte à rebours. Il diminue quand un PJ fait quelque chose qui perturbe le délicat équilibre politique de la cité. Quand il arrive à terme, les PJ sont Recherchés jusqu’à ce qu’ils blanchissent leur nom auprès des autorités. Quand un PJ Recherché effectue un jet avec Peur, vous pouvez invoquer 1d4 Exécuteurs temporels qui apparaissent à Très courte portée, sont immédiatement mis en avant et tentent d’appréhender le groupe.",
           questions:
-            "Qu'a fait le groupe (ou que prévoit-il de faire) qui attire l'attention et le courroux des fonctionnaires de la ville ? Comment peut-il réparer le problème qu'il a causé ?",
+            "Qu’a fait le groupe (ou qu’envisage-t-il de faire) pour attirer l’attention et susciter la colère des responsables de la cité ? Comment peut-il régler ce problème ?",
         },
         {
           nom: "Une offre qu'on ne peut refuser",
           tag: "Action",
           texte:
-            "Convergence abrite un réseau ténu de factions rivales. Dépensez une Peur pour que l'une d'elles propose au groupe une solution facile à un problème difficile en échange de son allégeance. Si le groupe refuse, chaque PJ doit marquer un Stress et ne pourra plus se tourner vers cette faction pour obtenir de l'aide à l'avenir.",
+            ". Convergence abrite un réseau fragile de factions rivales. Dépensez une Peur pour que l’une d’elles présente aux PJ une solution facile à un problème difficile en échange de leur allégeance. Si le groupe refuse, chaque PJ doit cocher un Stress et il ne pourra plus solliciter l’aide de cette faction à l’avenir.",
           questions:
-            "Quelle faction offre son soutien au groupe ? Contre qui veut-elle que le groupe agisse ?",
+            "Quelle faction apporte son soutien au groupe ? Contre qui veut-elle que le groupe agisse ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -2085,44 +2086,44 @@ var ENVIRONNEMENTS_DATA = {
       palier: 4,
       type: "Exploration",
       description:
-        "Les ruines mystérieuses, lumineuses et isolées d'un royaume lunaire disparu depuis longtemps, où résonnent une magie oubliée et une technologie ancienne.",
+        "Les ruines mystérieuses, lumineuses et isolées d’un royaume lunaire disparu depuis longtemps, où résonnent encore la magie oubliée et la technologie antique.",
       impulsions:
-        "Brouiller la frontière entre rêve et réalité, laisser la conscience monter et descendre comme la marée, murmurer les échos d'une opulence ancienne",
+        " brouiller la frontière entre rêve et réalité, laisser la conscience aller et venir comme la marée, murmurer les échos d’une ancienne opulence",
       difficulte: 20,
       adversaires:
-        "Faune locale (Cryptimites, Yufos), Esprit de la Reine de la Lune (Archi-nécromancien), Reliques réveillées (Créatures artificielles, Gardiens de caveau)",
+        " Faune locale (Cryptipyrale, Yufo), Esprit de la Souveraine de la lune (Archinécromancien), Reliques réactivées (Créature artificielle, Garde caveau)",
       aptitudes: [
         {
           nom: "Atmosphère onirique",
           tag: "Passive",
           texte:
-            "Tout dans le Royaume de la Lune semble onirique et flottant. Un saut vous emporte loin, et le son est étouffé. L'air est rempli d'une poussière cristalline irisée qui change en réponse aux pensées ou aux émotions et peut enregistrer des souvenirs du passé ou des visions de l'avenir. Une fois par scène, un PJ peut faire un jet d'Instinct pour lire les impressions psychiques laissées par des événements passés.",
+            "Tout dans le Royaume de la lune semble vaporeux et issu d’un songe. Vos bonds vous propulsent loin et tous les bruits sont étouffés. L’atmosphère est chargée d’une poussière cristalline irisée qui change d’aspect en fonction des pensées ou des émotions et qui pourrait enregistrer des souvenirs du passé ou des visions de l’avenir. Une fois par scène, un PJ peut effectuer un jet d’Instinct pour déchiffrer les traces psychiques laissées par des événements passés.",
           questions:
-            "Quelles odeurs ou sensations éthérées les PJ ressentent-ils ? Comment l'atmosphère influence-t-elle les interactions entre eux ?",
+            "Quelles odeurs ou sensations éthérées les PJ perçoivent-ils ? Comment l’atmosphère influence-t-elle leurs interactions ?",
         },
         {
           nom: "Ruines silencieuses",
           tag: "Passive",
           texte:
-            "L'architecture argentée et bleue de la capitale, qui se dresse haut, est intacte mais envahie de flore bioluminescente qui pulse au rythme des marées lunaires. Un PJ qui réussit un jet de Finesse peut récolter une plante lunaire sans la tuer. Un PJ qui mange une ou plusieurs plantes lunaires vivantes gagne un bonus de +1 aux jets d'incantation jusqu'à son prochain repos long.",
+            "L’architecture imposante, aux teintes argentées et bleues, de la capitale est intacte, mais envahie par une flore bioluminescente qui clignote au rythme des marées lunaires. Un PJ qui réussit un jet de Finesse peut récolter une plante lunaire sans la tuer. Un PJ qui mange une ou plusieurs plantes lunaires vivantes bénéficie d’un bonus de +1 à ses jets d’Incantation jusqu’à son prochain long repos.",
           questions:
-            "À quelles plantes terrestres ces plantes lunaires ressemblent-elles ? Quel goût ont-elles, et comment affectent-elles physiquement celui qui les mange ?",
+            "À quelle flore terrestre ces plantes lunaires ressemblent-elles ? Quel goût ont-elles, et quels effets physiques ont-elles sur celui qui les mange ?",
         },
         {
           nom: "Astrologium lunaire",
           tag: "Passive",
           texte:
-            "Au sommet de la plus haute tour de la capitale se trouve une machine à rêves en cristal capable de rejouer l'histoire. Un PJ qui réussit un jet de Savoir peut réparer la machine. Une fois la machine réparée, un PJ qui réussit un jet de Présence peut l'utiliser pour apprendre l'histoire de l'essor et de la chute du Royaume de la Lune.\n- Succès critique : le PJ reçoit des informations claires sur les événements et figures clés de l'histoire du Royaume de la Lune et gagne 1d4 Espoir, qu'il peut répartir entre les PJ avec qui il partage ses visions.\n- Succès avec Espoir : le PJ reçoit des informations claires sur les événements et figures clés de l'histoire du Royaume de la Lune.\n- Tout jet avec Peur : le PJ reçoit de brefs éclairs et sensations liés à la fin cataclysmique du royaume. Si le jet était un échec, le PJ subit 4d10+5 dégâts magiques, les visions assaillant sa psyché.",
+            "Au sommet de la plus haute tour de la capitale se trouve une machine à rêves en cristal capable de faire revivre l’histoire. Un PJ qui réussit un jet de Savoir peut réparer la machine. Une fois la machine réparée, un PJ qui réussit un jet de Présence peut la faire fonctionner pour découvrir l’histoire de l’ascension et de la chute du Royaume de la lune.\n• Succès critique. Le PJ perçoit des informations claires sur les événements et les personnalités majeures de l’histoire du Royaume de la lune. Il gagne 1d4 Espoirs, qu’il peut répartir entre les membres du groupe avec lesquels il partage ses visions.\n• Succès avec Espoir. Le PJ perçoit des informations claires sur les événements et les personnalités majeures de l’histoire du Royaume de la lune.\n• N’importe quel résultat avec Peur. Le PJ ne perçoit que de brefs flashs et des sensations liés à la fin cataclysmique du royaume. Si le jet était un échec, l’esprit du PJ est submergé de visions et il subit 4d10+5 dégâts magiques.",
           questions:
-            "À quoi ressemble cette machinerie, et comment fonctionne-t-elle ? Qu'apprennent les PJ sur l'histoire du Royaume de la Lune ?",
+            "À quoi ressemble cette machine et comment fonctionne-t-elle ? Que découvrent les PJ au sujet de l’histoire du Royaume de la lune ?",
         },
         {
-          nom: "Le tombeau de la Reine de la Lune",
+          nom: "Le tombeau de la Souveraine de la Lune",
           tag: "Réaction",
           texte:
-            "Le dernier souverain du Royaume de la Lune a été préservé dans un cercueil de sélénite au plus profond de la citadelle. Sur un jet avec Peur pour enquêter dans sa chambre, son ombre funeste s'éveille et attaque le groupe. Invoquez l'Esprit de la Reine de la Lune (Archi-nécromancien) à côté de son cercueil et donnez-lui immédiatement le devant de la scène.",
+            "La dernière souveraine du Royaume de la lune repose dans un cercueil de sélénite, au plus profond de la citadelle. Effectuer un jet avec Peur en examinant sa chambre provoque l’apparition de son ombre maléfique qui s’éveille et attaque. Invoquez l’esprit de la Souveraine de la lune (Archinécromancien) à côté de son cercueil et mettez-la immédiatement en avant.",
           questions:
-            "Qui l'a enterrée ici, et pourquoi ? Peut-elle être ressuscitée, ou la destruction de son esprit est-elle la seule voie ?",
+            "Qui l’a inhumée ici et pourquoi ? Peut-elle être ressuscitée ou bien la destruction de son esprit est-elle la seule issue possible ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -2133,51 +2134,51 @@ var ENVIRONNEMENTS_DATA = {
       palier: 4,
       type: "Traversée",
       description:
-        "Une étendue d'eau calme apparemment infinie, sans couleur ni rire.",
+        "Une étendue d’eau paisible, apparemment infinie, dépourvue de couleur et de rires.",
       impulsions:
-        "Noyer dans le désespoir, aspirer la vie, tenter vers un sommeil sans fin",
+        " noyer dans le désespoir, absorber la vie, entraîner dans un sommeil sans fin",
       difficulte: 20,
       adversaires: "Tous (voir « Habitants marqués par la mort »)",
       aptitudes: [
         {
-          nom: "Mer de tristesse",
+          nom: "Mer de pénombre",
           tag: "Passive",
           texte:
-            "Ce royaume est un océan argenté sans limites recouvert d'une grisaille sans étoiles ni horizon visibles. Le courant subtil tire inexorablement les jambes des PJ, mais il est trop doux pour troubler la surface plate et miroitante de l'eau. Les jets d'action pour naviguer dans ce royaume ont le désavantage.",
+            "Ce royaume est un océan argenté sans limites, enveloppé de grisaille, où ni les étoiles ni l’horizon ne sont visibles. Les PJ sentent sur leurs jambes la force d’un courant subtil, mais il est trop faible pour troubler la surface lisse et miroitante de l’eau. Les jets d’action effectués pour se repérer dans ce royaume sont désavantagés.",
           questions:
-            "Quels dangers se trouvent sous la surface ? Comment trouver le bord d'un monde sans fin, et que se trouve-t-il au-delà ?",
+            "Quels dangers se cachent sous la surface ? Comment trouver les limites d’un monde sans fin, et qu’y a-t-il au-delà ?",
         },
         {
           nom: "Le fardeau de l'éveil",
           tag: "Passive",
           texte:
-            "Il est impossible de dormir ici. Quand le groupe se repose, chaque PJ ne peut choisir qu'un seul mouvement de temps mort.",
+            "Il est impossible de dormir ici. Lorsque le groupe se repose, chaque PJ peut choisir un seul acte de pause.",
           questions:
-            "Quelles pensées gardent les PJ éveillés ici ? Comment peuvent-ils se soutenir mutuellement sans sombrer eux-mêmes dans le désespoir ?",
+            "Quelles pensées empêchent les PJ de dormir ici ? Comment peuventils se soutenir mutuellement sans sombrer eux-mêmes dans le désespoir ?",
         },
         {
-          nom: "Habitants marqués par la mort",
+          nom: "Habitants touchés par la mort",
           tag: "Passive",
           texte:
-            "Toutes les créatures mortelles passent un jour par ce lieu lors de leur voyage vers l'autre côté, mais celles qui s'attardent ou errent sont déformées et mutées par la grisaille. Tous les adversaires que le groupe rencontre ici sont Fanés. Décrivez comment leur séjour ici les a déformés en quelque chose de pire que mort. Quand un PJ subit des dégâts d'une attaque d'un adversaire Fané, il doit aussi marquer un Stress. Si un PJ est vaincu ici, il devient un adversaire Fané contrôlé par le MJ au lieu d'effectuer un mouvement de mort.",
+            "Toutes les créatures mortelles finissent par traverser cet endroit au cours de leur voyage vers l’au-delà, mais celles qui s’y attardent ou y errent sont perverties et mutées par la pénombre. Tous les adversaires que le groupe rencontre ici sont des Ternis. Décrivez comment leur séjour ici les a transformés en quelque chose de pire que la mort. Quand un PJ subit des dégâts à cause de l’attaque d’un adversaire Terni, il doit aussi cocher un Stress. Si un PJ est vaincu ici, au lieu d’effectuer un acte de mort, il devient un adversaire Terni contrôlé par le MJ.",
           questions:
-            "Pourquoi ces créatures refusent-elles de passer à autre chose ? Y a-t-il une logique dans les formes dans lesquelles la grisaille les fane ?",
+            "Pourquoi ces créatures refusent-elles de partir ? Y a-t-il une certaine logique dans les formes que la pénombre leur fait prendre ?",
         },
         {
-          nom: "Le froid de la mort",
+          nom: "La froideur de la mort",
           tag: "Action",
           texte:
-            "Dépensez une Peur pour forcer un PJ à faire un jet de réaction de Présence tandis que la Mer de tristesse aspire la chaleur de son sang et de ses os. En cas d'échec, il subit 4d10 dégâts magiques directs. En cas de succès, il doit marquer un Stress.",
+            " Dépensez une Peur pour forcer un PJ à effectuer un jet de réaction de Présence alors que la Mer de pénombre aspire la chaleur de son sang et de ses os. Sur un échec, il subit 4d10 dégâts magiques directs. Sur un succès, il doit cocher un Stress.",
           questions:
-            "Que ressent-on quand on se voit drainer de force la volonté de vivre ? Comment vous concentrez-vous malgré le désespoir ?",
+            "Qu’est-ce que cela fait de sentir sa volonté de vivre être lentement aspirée ? Comment se concentrer malgré le désespoir ?",
         },
         {
           nom: "Abandonnez tout espoir",
           tag: "Réaction",
           texte:
-            "Quand un PJ dépense de l'Espoir dans le Royaume des morts, il doit lancer un d6. Sur un résultat impair, il doit dépenser un Espoir supplémentaire ou perdre le bénéfice de l'Espoir déjà dépensé.",
+            "Lorsqu’un PJ dépense un Espoir dans le royaume des morts, il doit lancer un d6. Sur un résultat impair, il doit dépenser un Espoir supplémentaire ou perdre le bénéfice de l’Espoir déjà dépensé",
           questions:
-            "Quels regrets rongent le bord de votre conscience pendant que vous êtes ici ? Quels souvenirs vous rattachent encore au Royaume mortel ?",
+            "En ce lieu maudit, quel regret ronge votre conscience ? Quels souvenirs vous retiennent encore au Royaume mortel ?",
         },
       ],
       source: "Espoir et Peur (2027)",
@@ -2188,55 +2189,126 @@ var ENVIRONNEMENTS_DATA = {
       palier: 4,
       type: "Événement",
       description:
-        "Un ou plusieurs PJ sont arrachés de force à la ligne temporelle et jugés pour des crimes contre la continuité.",
-      impulsions:
-        "Trouver la vérité, rendre la justice, annuler leurs pouvoirs",
+        "Un ou plusieurs PJ sont arrachés de force à la ligne temporelle et traduits en justice pour crimes contre la continuité.",
+      impulsions: "découvrir la vérité, rendre justice, annuler leurs pouvoirs",
       difficulte: 20,
       adversaires:
-        "Juge (Monarque), Jury (Choeur sacré), Bourreaux (Gardien du continuum)",
+        "Luge (Monarque), Jury (Chœur sacré), Exécuteurs (Exécuteurs temporels)",
       aptitudes: [
         {
           nom: "Hors du temps",
           tag: "Passive",
           texte:
-            "Le procès se déroule dans une dimension de poche qui existe au-delà de l'influence des autres royaumes. Tant qu'ils sont ici, les PJ ne peuvent pas utiliser leurs aptitudes et capacités. Chaque joueur doit placer ses cartes de Domaine dans sa réserve.",
+            " Le procès se déroule dans une dimension de poche qui existe au-delà de l’influence des autres royaumes. Ici, les PJ ne peuvent pas utiliser leurs aptitudes ou capacités. Chaque joueur doit ranger ses cartes de domaine dans son caveau.",
           questions:
-            "Qu'y a-t-il d'autre que la salle d'audience dans cette dimension de poche ? Quels pouvoirs maintiennent la barrière universelle qui protège ce lieu ?",
+            "À part la salle d’audience, qu’y a-t-il d’autre dans cette dimension de poche ? Quelles puissances maintiennent la barrière universelle qui protège cet endroit ?",
         },
         {
-          nom: "Procès par jury",
+          nom: "Procès devant un jury",
           tag: "Passive",
           texte:
-            "À la fin des débats, un jury vote pour acquitter ou condamner le groupe. Quand la cour est ouverte, faites présenter à l'accusation son dossier contre les PJ et lancez un compte à rebours (9). Il diminue quand un PJ fait un jet d'action. Quand il se déclenche, les PJ et le MJ lancent leurs dés de Jugement. Si le résultat total du groupe égale ou dépasse celui du MJ, le jury les acquitte.",
+            "À l’issue de la procédure, le jury vote pour décider s’il convient d’acquitter ou de condamner le groupe. Lorsque la séance est ouverte, l’accusation présente ses arguments à l’encontre des PJ. Lancez un compte à rebours (9). Il diminue quand un PJ effectue un jet d’action. Quand il arrive à terme, les PJ et le MJ lancent leurs dés de Jugement. Si le total du groupe est supérieur ou égal à celui du MJ, les PJ sont acquittés.",
           questions:
-            "Quels PJ sont jugés ? De quoi sont-ils accusés ? Quelles peines potentielles un verdict de culpabilité entraînerait-il ?",
+            "Quels PJ sont jugés ? De quoi sont-ils accusés ? Quelles pénalités un verdict de culpabilité pourrait-il entraîner ?",
         },
         {
           nom: "Avocat de la défense",
           tag: "Passive",
           texte:
-            "Un PJ peut faire un jet d'action pour plaider son innocence (comme un jet de Savoir pour interpréter la lettre de la loi, un jet de Présence pour jouer sur les émotions du jury, ou un jet d'Instinct pour relever les failles de l'argumentation de l'accusation). En cas de succès, le groupe gagne un dé de Jugement d6. En cas de succès critique, il en gagne deux. En cas d'échec, l'accusation réfute l'argument du PJ, et vous gagnez un dé de Jugement d6.",
+            "Un PJ peut effectuer un jet d’action pour plaider son innocence (par exemple, un jet de Savoir pour interpréter la lettre de la loi, un jet de Présence pour jouer sur les émotions du jury, ou un jet d’Instinct pour mettre en évidence les failles dans l’argumentation de l’accusation). Sur un succès, le groupe gagne un dé de Jugement (d6). Avec un succès critique, il en gagne deux. En cas d’échec, l’accusation réfute l’argument du PJ, et vous gagnez un dé de Jugement (d6).",
           questions:
-            "Quel est le point le plus faible de l'argumentation de l'accusation ? Quel est le point le plus fort de la défense du groupe ?",
+            "Quel est le point faible du dossier de l’accusation ? Quel est le point fort de la défense du groupe ?",
         },
         {
           nom: "Avocat de l'accusation",
           tag: "Action",
           texte:
-            "L'accusation présente un élément accablant (comme un témoignage oculaire, des résultats d'analyses ou une pièce à conviction prélevée sur la scène du crime), et vous gagnez un dé de Jugement d6. Un PJ peut marquer un Stress pour tenter de réfuter la preuve avec un jet de réaction de Savoir, d'Instinct ou de Présence. En cas de succès, le groupe gagne le dé de Jugement à votre place. En cas d'échec, vous gagnez un dé de Jugement d6 supplémentaire.",
+            " L’accusation présente un élément de preuve accablant (tel qu’un témoignage oculaire, des résultats d’analyses ou une pièce à conviction prélevée sur les lieux du crime), et vous gagnez un dé de Jugement (d6). Un PJ peut cocher un Stress pour tenter de réfuter un élément de preuve à l’aide d’un jet de réaction de Savoir, d’Instinct ou de Présence. Sur un succès, le groupe gagne le dé de Jugement à votre place. Sur un échec, vous gagnez un dé de Jugement supplémentaire (d6).",
           questions:
-            "Qui dirige l'accusation, et quel est son lien avec le Conseil du temps ? Sur quelle magie ou technologie ce tribunal s'appuie-t-il pour présenter et consigner les preuves ?",
+            "Qui dirige l’accusation, et quel est son lien avec le Conseil du Temps ? Sur quelle forme de magie ou de technologie ce tribunal s’appuie-t-il pour présenter et enregistrer les éléments de preuve ?",
         },
         {
           nom: "« Silence dans la salle ! »",
           tag: "Réaction",
           texte:
-            "Quand les PJ tentent de s'échapper ou de mettre fin au procès par la force, invoquez un nombre d'Exécuteurs temporels égal au nombre de PJ dans la scène à portée Proche et donnez immédiatement le devant de la scène à l'un d'eux.",
+            "Lorsque les PJ tentent de s’échapper ou de mettre fin au procès par la force, invoquez à Courte portée un nombre d’Exécuteurs temporels égal au nombre de PJ présents dans la scène et mettez immédiatement l’un d’entre eux en avant.",
           questions:
-            "L'autorité de ce tribunal mérite-t-elle le respect ? Qu'est-ce qui, au-delà de la puissance du Conseil du temps et de ses exécuteurs, justifie leur contrôle sur la ligne temporelle ?",
+            "L’autorité de ce tribunal mérite-t-elle le respect ? Outre la puissance du Conseil du Temps et de ses agents, qu’est-ce qui justifie leur contrôle de la ligne temporelle ?",
         },
       ],
       source: "Espoir et Peur (2027)",
+    },
+    {
+      id: "poursuite-a-travers-richebourg",
+      nom: "Poursuite à travers Richebourg",
+      palier: 1,
+      type: "Événement",
+      description:
+        "Poursuivre la voleuse de souhait à travers Richebourg pendant la fête d'anniversaire de Gerdi.",
+      impulsions:
+        "creuser l'écart entre les poursuivants et leur proie, désorienter et distraire, semer le groupe",
+      difficulte: 12,
+      adversaires:
+        "Guet de la ville (Garde archer, Garde épéiste), Petits malfrats (Bandit du couteau sinueux, Laquais du Couteau sinueux), Festoyeurs (Courtisane, Courtisan, Voleur masqué, Baron marchand, Noble mesquin)",
+      aptitudes: [
+        {
+          nom: "La poursuite commence",
+          tag: "Passive",
+          texte:
+            "Au début de la scène, activez deux comptes à rebours dynamiques : un compte à rebours de progression (8) et un compte à rebours de conséquence (5). Si les PJ ont identifié la voleuse avant que le compte à rebours d'enquête de la scène précédente ne soit arrivé à son terme, réduisez le compte à rebours de progression de 2. Voir « Terminer la poursuite » pour savoir ce qui se passe quand le compte à rebours se termine.",
+          questions:
+            "La voleuse compte-t-elle davantage sur la discrétion, la rapidité ou ses talents d'acrobate pour s'échapper ? Vers quel quartier de la ville semble-t-elle se diriger ?",
+        },
+        {
+          nom: "Mouvement de foule",
+          tag: "Action",
+          texte:
+            "Dépensez une Peur pour que la foule des festivaliers isole un personnage du reste du groupe.",
+          questions:
+            "Où se dirige la foule des festoyeurs ? Comment le PJ égaré tente-t-il de rejoindre le groupe ?",
+        },
+        {
+          nom: "Cachée à la vue de tous",
+          tag: "Action",
+          texte:
+            "Dépensez une Peur pour que la voleuse se déguise en passant et se fonde dans la foule. Le PJ le plus proche doit réussir un jet de réaction d'Instinct pour la repérer, sinon le compte à rebours des conséquences est réduit de 1.",
+          questions:
+            "En qui la voleuse se déguise-t-elle ? Dans sa précipitation, comment se trahit-elle ?",
+        },
+      ],
+      source: "La voleuse de souhaits",
+    },
+    {
+      id: "conserver-la-tiare",
+      nom: "Conserver la tiare",
+      palier: 1,
+      type: "Événement",
+      description:
+        "Empêcher le groupe de s'emparer de la tiare pendant qu'ils combattent la Voleuse de souhait.",
+      impulsions:
+        "détourner l'attention, disperser le groupe, se passer la tiare",
+      difficulte: 12,
+      adversaires:
+        "Stabitha Plume-Noire (Voleuse de souhaits, Frelon), Complices (Assassins de la Plume-Noire, Arcanistes de la Plume-Noire)",
+      aptitudes: [
+        {
+          nom: "Porter la couronne",
+          tag: "Passive",
+          texte:
+            "Au début de la scène, la tiare se met à briller de la lumière des étoiles. La personne qui détient la tiare de Gerdi est Favorisée par le destin. Tant qu'elle est Favorisée, elle a l'avantage pour les jets d'action et ne peut pas être Cachée. Un combattant peut s'emparer de la tiare s'il réussit un jet d'action contre celui qui la porte. Le porteur laisse tomber la tiare s'il subit des dégâts Graves ou supérieurs.",
+          questions:
+            "En quoi la lumière des étoiles modifie-t-elle l'aspect de la tiare ? En quoi la tiare modifie-t-elle l'apparence de celui qui la détient ?",
+        },
+        {
+          nom: "Passer la tiare",
+          tag: "Action",
+          texte:
+            "Un adversaire lance la tiare à un allié situé jusqu'à Longue portée. Chaque personnage se trouvant à Très courte portée de la tiare peut effectuer un jet de réaction de Finesse contre celui qui la lance afin de l'intercepter.",
+          questions:
+            "Comment les adversaires communiquent-ils entre eux sans que les PJ ne se doutent de leurs intentions ? Comment les adversaires mettent-ils à profit leurs talents de discrétion et d'acrobatie pour se passer la tiare entre eux",
+        },
+      ],
+      source: "La voleuse de souhaits",
     },
   ],
 };
