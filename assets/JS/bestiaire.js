@@ -6419,8 +6419,8 @@ const BESTIAIRE_DATA = {
       categorie: "Bête",
       nom: "Ahuizotl",
       description:
-        "Un prédateur d'embuscade canin, doté d'une main griffue au bout d'une longue queue préhensile, qui traîne ses victimes dans les rivières pour les noyer.",
-      motivation: "Tendre une embuscade, noyer, entraver",
+        "Un prédateur embusqué, semblable à un chien, doté d'une patte griffue au bout d'une longue queue préhensile. Il entraîne ses victimes dans les rivières pour les noyer.",
+      motivation: "bloquer, noyer, prendre en embuscade",
       difficulte: 12,
       seuilMineur: 5,
       seuilMajeur: 9,
@@ -6428,25 +6428,25 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 2,
       attaqueStandard: "Morsure : mêlée, 1d6+2 phy",
-      experience: "Discrétion +2, Natation +2",
+      experience: "Discrétion +2, Nage +2",
       aptitudes: [
         {
           nom: "Attaquant aquatique",
           tag: "passive",
           texte:
-            "Quand l'Ahuizotl attaque depuis l'eau, il a l'avantage sur l'attaque et inflige 1d6 dégâts supplémentaires.",
+            "Lorsque l'Ahuizotl attaque depuis l'eau, il a l'avantage pour cette attaque et inflige 1d6 dégâts supplémentaires.",
         },
         {
           nom: "Coup de queue",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre une cible à très courte portée. En cas de succès, infligez 1d8+2 dégâts physiques.",
+            "Cochez un Stress pour faire une attaque contre une cible à Très courte portée. En cas de succès, infligez 1d8+2 dégâts physiques.",
         },
         {
-          nom: "Attraper et traîner",
+          nom: "Saisir et traîner",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que l'Ahuizotl saisisse avec sa queue une cible à courte portée, la tire au Corps à corps et l'Entrave temporairement. L'Ahuizotl a l'avantage sur les attaques contre les cibles ainsi Bloquées.",
+            "Dépensez une Peur pour que l'Ahuizot agrippe une cible à Courte portée avec sa queue, la tire en Mêlée et la Bloque temporairement. L'Ahuizotl a l'avantage pour les attaques contre des cibles ainsi Bloquées.",
         },
       ],
     },
@@ -6458,29 +6458,29 @@ const BESTIAIRE_DATA = {
       categorie: "Artificielle",
       nom: "Armure envoûtée",
       description:
-        "Une armure complète de plates, vide, qui brille d'une faible corona de lumière fantomatique.",
+        "Une armure de plates vide, qui brille d'un léger halo de lumière fantomatique.",
       motivation:
-        "Cliquetie bruyamment, se mouvoir comme un mécanisme, observer en silence",
+        "cliqueter bruyamment, observer en silence, se déplacer mécaniquement",
       difficulte: 10,
       seuilMineur: 9,
       seuilMajeur: 17,
       blessure: 6,
       stress: 0,
       modAttaque: 0,
-      attaqueStandard: "Zweihänder : très courte, 1d10+1 phy",
-      experience: "Gardien +2",
+      attaqueStandard: "Espadon : très courte, 1d10+1 phy",
+      experience: "Garde +2",
       aptitudes: [
         {
           nom: "Infatigable",
           tag: "passive",
           texte:
-            "L'Armure ne peut pas être forcée à marquer du Stress. Quand un effet la ferait marquer du Stress, l'Armure ignore cette partie de l'effet.",
+            "L'Armure ne peut pas être contrainte de cocher du Stress. Lorsqu'un effet lui ferait cocher du Stress, l'armure ignore cette partie de l'effet.",
         },
         {
-          nom: "Cliquetis et réassemblage",
+          nom: "Cliquetis & réassemblement",
           tag: "réaction",
           texte:
-            "Une fois par scène, quand l'Armure est vaincue, vous pouvez dépenser une Peur pour la réactiver. Effacez 2 PB et mettez-la immédiatement en avant.",
+            "Une fois par scène, lorsque l'Armure est vaincue, vous pouvez dépenser une Peur pour la réactiver. Effacez 2 PB et mettez-la immédiatement en avant.",
         },
       ],
     },
@@ -6492,8 +6492,8 @@ const BESTIAIRE_DATA = {
       categorie: "Bête",
       nom: "Atototl",
       description:
-        "Un majestueux oiseau vert d’eau, d'une envergure de trois mètres, chassé pour la pierre divinatoire qu'il porte dans l'estomac.",
-      motivation: "Éviter, fuir, détourner l'attention",
+        "Un majestueux échassier vert, doté d'une envergure de 3 m, qui est chassé pour la pierre de divination qu'il renferme dans son estomac.",
+      motivation: "égarer, éviter, s'enfuir",
       difficulte: 12,
       seuilMineur: 8,
       seuilMajeur: 12,
@@ -6501,25 +6501,25 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 1,
       attaqueStandard: "Serres : mêlée, 1d8+1 phy",
-      experience: "Vol +3, Jungles +3",
+      experience: "Jungles +3, Vol +3",
       aptitudes: [
         {
           nom: "Seigneur du vent",
           tag: "passive",
           texte:
-            "Tant que l'Atototl vole, les attaques contre lui sont faites avec désavantage.",
+            "Tant que l'Atototl vole, les attaques dirigées contre lui sont effectuées avec un désavantage.",
         },
         {
           nom: "Pierre des présages",
           tag: "passive",
           texte:
-            "L'Atototl porte une pierre qui présage la bonne ou la mauvaise fortune selon sa couleur. Un PJ qui fouille la dépouille de l'Atototl trouve la pierre et fait un jet de destin. Sur un résultat pair, le PJ gagne de l'Espoir égal à la moitié du résultat, qu'il peut répartir entre les PJ comme il le souhaite. Sur un résultat impair, vous gagnez de la Peur égale à la moitié du résultat.",
+            "Dans le corps de l'Atototl se trouve une pierre qui prédit la bonne ou la mauvaise fortune, selon sa couleur. Un PJ qui fouille les restes de l'Atototl trouve la pierre et effectue un jet de destin. Sur un résultat pair, le PJ gagne un nombre de points d'Espoir égal à la moitié du résultat, qu'il peut répartir entre les PJ comme il le souhaite. Sur un résultat impair, vous gagnez un nombre de Peurs égal à la moitié de ce résultat.",
         },
         {
-          nom: "Fléau des archers",
+          nom: "Fléau de l'archer",
           tag: "réaction",
           texte:
-            "Quand une créature au-delà de très courte portée s'apprête à infliger des dégâts à l'Atototl avec une attaque d'arme, vous pouvez dépenser une Peur pour faire un jet d'attaque contre elle. En cas de succès, des vents tourbillonnants réfléchissent l'attaque et renvoient à l'attaquant les dégâts qu'il a infligés.",
+            "Lorsqu'une créature située au-delà d'une Très courte portée s'apprête à infliger des dégâts à l'Atototl avec une attaque d'arme, vous pouvez dépenser une Peur pour effectuer un jet d'attaque contre elle. Sur un succès, des vents tourbillonnants renvoient l'attaque vers l'attaquant qui subit les dégâts qu'il aurait dû infliger.",
         },
       ],
     },
@@ -6529,11 +6529,11 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Horde",
       categorie: "Fée",
-      nom: "Bande de Gremlins (4/PB)",
+      nom: "Troupe de grimmelins (4/PB)",
       description:
-        "Un groupe de petites créatures étranges vêtues d'armures fabriquées avec des déchets et des ustensiles ménagers volés.",
+        "Un groupe de petites créatures étranges portant des armures fabriquées à partir de déchets et d'articles ménagers volés.",
       motivation:
-        "Tendre une embuscade, célébrer un peu trop tôt, frapper et fuir, se battre entre eux, saboter, semer le chaos",
+        "célébrer un peu trop tôt, frapper et battre en retraite, prendre en embuscade, saboter, semer le chaos, susciter des conflits internes",
       difficulte: 12,
       seuilMineur: 5,
       seuilMajeur: 11,
@@ -6547,13 +6547,13 @@ const BESTIAIRE_DATA = {
           nom: "Horde (1d4+1)",
           tag: "passive",
           texte:
-            "Quand la Bande a marqué la moitié ou plus de ses PB, son attaque standard inflige 1d4+1 dégâts physiques à la place.",
+            "Lorsque la Troupe a coché au moins la moitié de ses PB, son attaque standard n'inflige plus que 1d4+1 dégâts physiques.",
         },
         {
-          nom: "Lâche",
+          nom: "Pleutre",
           tag: "réaction",
           texte:
-            "Quand la Bande marque son dernier Stress ou qu'un Meneur allié est vaincu, lancez un d6. Sur un résultat de 2 ou moins, la Bande fuit la scène.",
+            "Lorsque la Troupe coche son dernier Stress ou qu'un Meneur allié est vaincu, lancez un d6. Sur un résultat inférieur ou égal à 2, la Troupe fuit la scène.",
         },
       ],
     },
@@ -6563,37 +6563,37 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Standard",
       categorie: "Aquatique",
-      nom: "Mordeur des profondeurs",
+      nom: "Branchieux à dents de scie",
       description:
-        "Une créature-poisson trapue aux rangées de dents tranchantes comme des rasoirs.",
+        "Une créature trapue évoquant un poisson avec des rangées de dents acérées comme des rasoirs.",
       motivation:
-        "Grimper sur la berge, frapper et fuir, guetter au-dessus de la ligne d'eau",
+        "frapper et battre en retraite, monter sur la berge, observer juste au-dessus de la surface",
       difficulte: 12,
       seuilMineur: 5,
       seuilMajeur: 10,
       blessure: 4,
       stress: 2,
       modAttaque: 1,
-      attaqueStandard: "Armement détrempé : courte, 1d8+1 phy",
+      attaqueStandard: "Armes détrempées : courte, 1d8+1 phy",
       experience: "Aquatique +2",
       aptitudes: [
         {
-          nom: "Ka-Croc",
+          nom: "Scrontch",
           tag: "action",
           texte:
-            "Marquez un Stress pour attaquer une cible au Corps à corps. En cas de succès, la cible subit 1d12 dégâts physiques et doit marquer un emplacement d'Armure sans en recevoir le bénéfice (elle peut tout de même utiliser son armure pour réduire les dégâts).",
+            "Cochez un Stress pour attaquer une cible en Mêlée. Sur un succès, la cible subit 1d12 dégâts physiques. Elle doit également cocher un Emplacement d'armure sans bénéficier de son effet (elle peut tout de même en cocher un autre pour réduire les dégâts).",
         },
         {
           nom: "Frénésie alimentaire",
           tag: "réaction",
           texte:
-            "Quand une créature marque des PB, vous pouvez dépenser une Peur pour mettre en avant toutes les Bêtes-branchies dentées à très courte portée de celle-ci. Ces Bêtes-branchies se déplacent au Corps à corps de la créature et font chacune une attaque standard contre elle. Si des attaques réussissent, additionnez leurs dégâts.",
+            "Lorsqu'une créature coche des PB, vous pouvez dépenser une Peur pour mettre en avant tous les Branchieux à dents de scie situés à Très courte portée d'elle. Ces Branchieux se déplacent à portée de Mêlée de la créature et chacun d'eux effectue une attaque standard contre elle. Combinez les dégâts des attaques qui réussissent.",
         },
         {
           nom: "Écailleux",
           tag: "réaction",
           texte:
-            "Quand la Bête-branchie devrait marquer un nombre quelconque de PB, lancez un d6. Sur un résultat de 6, vous pouvez marquer un Stress à la place.",
+            "Quand un Branchieux doit cocher des PB, lancer un d6. Sur un résultat de 6, à la place vous pouvez cocher un Stress.",
         },
       ],
     },
@@ -6603,30 +6603,31 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Standard",
       categorie: "Bonnet-rouge",
-      nom: "Boucher bonnet-rouge",
+      nom: "Bonnet-rouge boucher",
       description:
-        "Une créature féerique de la taille d'un halfelin qui dépèce ses victimes avec divers instruments tranchants. Elle porte un bonnet rouge conique scellé sur la tête avec de la cire de bougie.",
-      motivation: "Sourire de façon dérangeante, taillader, se précipiter",
+        "Une créature féerique de la taille d'un halfelin qui découpe ses victimes en morceaux à l'aide de divers instruments tranchants. Elle porte un chapeau rouge conique, fixé sur sa tête à l'aide de cire de bougie.",
+      motivation:
+        "grimacer d'un air déconcertant, se précipiter, taillader et trancher",
       difficulte: 12,
       seuilMineur: 5,
       seuilMajeur: 10,
       blessure: 4,
       stress: 3,
       modAttaque: 1,
-      attaqueStandard: "Couperet : mêlée, 1d8+1 phy",
-      experience: "Détaler +2",
+      attaqueStandard: "Couteau à viande : mêlée, 1d8+1 phy",
+      experience: "Précipitation +2",
       aptitudes: [
         {
-          nom: "Frénésie de hachage",
+          nom: "Joie du découpage",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard contre jusqu'à trois cibles. Pour chaque cible qui marque des PB, vous gagnez une Peur.",
+            "Cochez un Stress pour effectuer une attaque standard contre un maximum de trois cibles. Pour chaque cible qui coche des PB, vous gagnez une Peur.",
         },
         {
           nom: "Lanceur de couteaux",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard contre une cible à longue portée. Si le Boucher est Caché, il fait l'attaque avec avantage.",
+            "Cochez un stress pour effectuer une attaque standard contre une cible située jusqu'à Longue portée. Si le Boucher est Caché, il a l'avantage sur cette attaque.",
         },
       ],
     },
@@ -6636,11 +6637,11 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Cogneur",
       categorie: "Bonnet-rouge",
-      nom: "Briseur bonnet-rouge",
+      nom: "Bonnet-rouge briseur",
       description:
-        "Une grande créature féerique brutale, coiffée d'un bonnet rouge conique scellé sur la tête avec de la cire de bougie.",
+        "Une grande créature féerique brutale, coiffée d'un bonnet rouge conique scellé sur sa tête avec de la cire de bougie.",
       motivation:
-        "Se frapper la poitrine et beugler, malmener les faibles ennemis, charger avec témérité",
+        "malmener des ennemis chétifs, se frapper la poitrine et beugler, se précipiter tête baissée",
       difficulte: 13,
       seuilMineur: 8,
       seuilMajeur: 15,
@@ -6648,19 +6649,19 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 1,
       attaqueStandard: "Maillet en bois : mêlée, 1d12+2 phy",
-      experience: "Os +2",
+      experience: "Ossements +2",
       aptitudes: [
         {
-          nom: "Brise-échine",
+          nom: "Brise-dos",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre une cible au Corps à corps. En cas de succès, infligez 3d4+10 dégâts physiques. Une cible qui marque des PB à cause de cette attaque est Bloquée jusqu'à ce qu'elle efface un PB.",
+            "Cochez un Stress pour faire une attaque contre une cible en Mêlée. En cas de succès, infligez 3d4+10 dégâts physiques. Les cibles qui cochent des PB à cause de cette attaque sont Bloquées jusqu'à ce qu'elles effacent un PB.",
         },
         {
-          nom: "Casse-genoux",
+          nom: "Brise-genoux",
           tag: "réaction",
           texte:
-            "Quand le Briseur réussit une attaque standard, vous pouvez dépenser une Peur pour rendre la cible temporairement Vulnérable.",
+            "Lorsque le Briseur réussit une attaque standard, vous pouvez dépenser une Peur pour que la cible soit temporairement Vulnérable.",
         },
       ],
     },
@@ -6670,37 +6671,37 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Cogneur",
       categorie: "Guerrier",
-      nom: "Gobelour",
+      nom: "Insecglier",
       description:
-        "Une grande créature bipède au museau garni de défenses et au pelage rêche.",
+        "Une grande créature bipède au pelage rugueux et dotée d'un groin encadré de défenses.",
       motivation:
-        "Tendre une embuscade, brutaliser, rechercher le carnage et les objets brillants",
+        "prendre en embuscade, rechercher le carnage et les objets brillants, tyranniser",
       difficulte: 13,
       seuilMineur: 8,
       seuilMajeur: 15,
       blessure: 5,
       stress: 3,
       modAttaque: 1,
-      attaqueStandard: "Masse hérissée : très courte, 1d8+6 phy",
+      attaqueStandard: "Masse à pointes : très courte, 1d8+6 phy",
       experience: "Pièges +3",
       aptitudes: [
         {
           nom: "Surprise !",
           tag: "passive",
           texte:
-            "Si le Bugboar fait sa première attaque d'une scène avant d'avoir marqué des PB ou du Stress, il a l'avantage sur l'attaque et inflige 1d8 dégâts supplémentaires.",
+            "Si l'Insecglier effectue sa première attaque d'une scène avant d'avoir coché des PB ou du Stress, il est avantagé lors de cette attaque et inflige 1d8 dégâts supplémentaires.",
         },
         {
           nom: "Brutal",
           tag: "réaction",
           texte:
-            "Quand le Bugboar réussit une attaque standard, vous pouvez marquer un Stress pour infliger 1d6 dégâts supplémentaires.",
+            "Lorsque l'Insecglier réussit une attaque standard, vous pouvez cocher un Stress pour infliger 1d6 dégâts supplémentaires.",
         },
         {
           nom: "Cœur de guerrier",
           tag: "réaction",
           texte:
-            "Quand une condition serait imposée au Bugboar, vous pouvez dépenser une Peur pour l'annuler.",
+            "Lorsque l'Insecglier est sur le point de subir un état, vous pouvez dépenser une Peur pour l'annuler.",
         },
       ],
     },
@@ -6710,37 +6711,37 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Meneur",
       categorie: "Bonnet-rouge",
-      nom: "Chandelier bonnet-rouge",
+      nom: "Bonnet-rouge cirier",
       description:
-        "Un chef de secte pâle et décharné coiffé d'un bonnet rouge conique scellé sur la tête avec de la cire de bougie. Il brandit une longue perche surmontée d'une chandelle faite de la main d'un criminel pendu.",
+        "Un chef de secte au teint pâle et au visage émacié, coiffé d'un bonnet rouge conique scellé sur sa tête avec de la cire de bougie. Il brandit une longue tige surmontée de la main d'un criminel pendu dont les doigts sont des bougies.",
       motivation:
-        "Projeter de longues ombres, rester hors de la mêlée, leur montrer la lumière",
+        "leur révéler la lumière, projeter de longues ombres, rester à l'écart de la mêlée",
       difficulte: 13,
       seuilMineur: 7,
       seuilMajeur: 13,
       blessure: 6,
       stress: 3,
       modAttaque: 3,
-      attaqueStandard: "Chandelier ardent : très courte, 1d10+2 mag",
+      attaqueStandard: "Bougie allumée : très courte, 1d10+2 mag",
       experience: "Vigilance +3",
       aptitudes: [
         {
           nom: "Main de gloire",
           tag: "passive",
           texte:
-            "Quand le Chandelier apparaît, placez 5 jetons sur ce bloc de stats. Retirez un jeton chaque fois que le Chandelier marque un PB. Tant que ce bloc de stats a 1 jeton ou plus, le Chandelier est Caché.",
+            "Lorsque le Cirier apparaît, placez 5 jetons sur ce bloc de stats. Retirez un jeton chaque fois que le Cirier coche un PB. Tant qu'il y a encore au moins 1 jeton sur ce bloc de stats, le Cirier est Caché.",
         },
         {
-          nom: "Porteur de flambeau",
+          nom: "Porte-flambeau",
           tag: "passive",
           texte:
-            "La lumière de la Main de gloire du Chandelier inspire la soif de sang chez ses alliés. Tant que ce bloc de stats a 1 jeton ou plus, chaque adversaire bonnet-rouge à courte portée gagne un bonus de +1 à ses jets de dégâts.",
+            "La lumière de la Main de la gloire du Cirier attise la soif de sang chez ses alliés. Tant qu'il y a encore au moins 1 jeton sur ce bloc de stats, chaque adversaire Bonnet-rouge jusqu'à Courte portée gagne un bonus de +1 à ses jets de dégâts.",
         },
         {
           nom: "Danse dans les flammes",
           tag: "action",
           texte:
-            "Dépensez un jeton de ce bloc de stats. Le Chandelier fait surgir une boule de feu sur un groupe de PJ à longue portée. Chaque cible doit faire un jet de réaction d'Agilité. Celles qui échouent subissent 2d10 dégâts magiques. Celles qui réussissent subissent la moitié des dégâts.",
+            "Dépensez un jeton de ce bloc de stats. Le Cirier invoque une boule de feu contre un groupe de PJ jusqu'à Longue portée. Chaque cible doit faire un jet de réaction d'Agilité. Celles qui échouent subissent 2d10 dégâts magiques. Celles qui réussissent subissent seulement la moitié des dégâts.",
         },
       ],
     },
@@ -6750,11 +6751,11 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Solo",
       categorie: "Bonnet-rouge",
-      nom: "Création de cire",
+      nom: "Cireux",
       description:
-        "Un construct de cire de bougie semi-solide (et semi-conscient) haut de trois mètres.",
+        "Une créature en cire de bougie de 3 m de haut, semi-solide (et semi-consciente).",
       motivation:
-        "Avancer d'un pas lourd et menaçant, gémir de la douleur d'une non-vie, étouffer",
+        "avancer d'un pas menaçant, gémir de la souffrance de la non-vie, asphyxier",
       difficulte: 13,
       seuilMineur: 8,
       seuilMajeur: 15,
@@ -6762,37 +6763,37 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 2,
       attaqueStandard: "Poings : très courte, 1d20 phy",
-      experience: "Gigantesque +2",
+      experience: "Géant +2",
       aptitudes: [
         {
           nom: "Impitoyable (2)",
           tag: "passive",
           texte:
-            "La Création peut être mise en avant jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour la mettre en avant.",
+            "Le Cireux peut être mis en avant jusqu'à deux fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
-          nom: "Sans organes vitaux",
+          nom: "Pas d'organes vitaux",
           tag: "passive",
           texte:
-            "La Création ne subit pas de dégâts supplémentaires des attaques qui réussissent de manière critique contre elle.",
+            "Le Cireux ne subit pas de dégâts supplémentaires lors d'attaques qui lui infligent un coup critique.",
         },
         {
           nom: "Boule de cire",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Création lance une boule de cire sur une cible à longue portée. Faites une attaque contre la cible. En cas de succès, la cible subit 1d12+2 dégâts physiques et devient Bloquée jusqu'à ce qu'elle réussisse un jet de Force (15).",
+            "Cochez un Stress pour que le Cireux lance une boule de cire sur une cible située jusqu'à Longue portée. Effectuez une attaque contre cette cible. Sur un succès, la cible subit 1d12+2 dégâts physiques et est Bloquée jusqu'à ce qu'elle réussisse un jet de Force (15).",
         },
         {
-          nom: "Splotch !",
+          nom: "Plaf !",
           tag: "réaction",
           texte:
-            "Quand un PJ au Corps à corps de la Création fait une attaque d'arme contre elle, lancez un d6. Sur un 5 ou plus, l'arme de l'attaquant reste coincée dans la Création et ne peut être retirée qu'avec un jet de Force (15) réussi.",
+            "Lorsqu'un PJ en Mêlée avec le Cireux effectue une attaque d'arme contre celui-ci, lancez un d6. Si le résultat est supérieur ou égal à 5, l'arme de l'attaquant reste coincée dans le Cireux et ne peut être retirée qu'en réussissant un jet de Force (15).",
         },
         {
-          nom: "Étreinte étouffante",
+          nom: "Empoignade étouffante",
           tag: "réaction",
           texte:
-            "Quand la Création réussit une attaque standard contre une cible au Corps à corps, vous pouvez dépenser une Peur pour Piéger la cible à l'intérieur de son corps de cire. Tant qu'elle est Piégée, la cible est Bloquée, doit marquer un Stress et se déplacer avec la Création chaque fois que celle-ci est mise en avant. Une créature Piégée est libérée quand la Création subit des dégâts Majeurs ou supérieurs.",
+            "Lorsque le Cireux réussit une attaque standard contre une cible en Mêlée, vous pouvez dépenser une Peur pour la Piéger à l'intérieur du corps de cire. Tant qu'elle est Piégée, la cible est Bloquée. De plus, elle doit cocher un Stress et se déplacer avec le Cireux chaque fois qu'il est mis en avant. Une créature Piégée est libérée quand le Cireux subit des dégâts Majeurs ou supérieurs.",
         },
       ],
     },
@@ -6802,10 +6803,10 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Sbire",
       categorie: "Bonnet-rouge",
-      nom: "Écorcheur bonnet-rouge",
+      nom: "Bonnet-rouge écorcheur",
       description:
-        "Une créature féerique de la taille d'un chat, armée d'un rasoir droit et coiffée d'un bonnet rouge conique scellé sur la tête avec de la cire de bougie.",
-      motivation: "Dépecer, ricaner, racler, trancher",
+        "Une créature féerique de la taille d'un chat, armée d'un rasoir droit et coiffée d'un bonnet rouge conique scellé sur sa tête avec de la cire de bougie.",
+      motivation: "découper, désosser, glousser, racler",
       difficulte: 9,
       seuilMineur: null,
       seuilMajeur: null,
@@ -6819,19 +6820,19 @@ const BESTIAIRE_DATA = {
           nom: "Sbire (4)",
           tag: "passive",
           texte:
-            "L'Écorcheur est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 4 dégâts qu'un PJ inflige à l'Écorcheur, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "L'Écorcheur est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 4 dégâts infligés à l'Écorcheur, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
-          nom: "Entailles superficielles",
+          nom: "Plaies superficielles",
           tag: "passive",
           texte:
-            "Quand un PJ échoue à un jet, il subit 1 dégât physique pour chaque Écorcheur à son Corps à corps. Additionnez ces dégâts.",
+            "Lorsqu'un PJ rate un jet, il subit 1 dégât physique pour chaque Écorcheur en Mêlée avec lui. Combinez ces dégâts.",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Écorcheurs bonnets-rouges à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 2 dégâts physiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Écorcheurs à Courte portée de cette dernière. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 2 dégâts physiques. Combinez ces dégâts.",
         },
       ],
     },
@@ -6841,37 +6842,37 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Standard",
       categorie: "Esprit",
-      nom: "Fantôme",
+      nom: "Apparition",
       description:
-        "L'écho d'une âme perdue sous la forme d'une ombre ectoplasmique.",
+        "L'écho d'une âme perdue se manifestant sous forme d'une ombre ectoplasmique.",
       motivation:
-        "Créer des zones froides, planer dans les airs, chuchoter de sombres présages",
+        "créer des zones froides, fendre l'air, murmurer de sombres présages",
       difficulte: 11,
       seuilMineur: 5,
       seuilMajeur: null,
       blessure: 2,
       stress: 1,
       modAttaque: -1,
-      attaqueStandard: "Toucher glacial : mêlée, 1d6+2 mag",
-      experience: "Effrayant +3",
+      attaqueStandard: "Contact glacial : mêlée, 1d6+2 mag",
+      experience: "Lugubre +3",
       aptitudes: [
         {
-          nom: "Immatériel",
+          nom: "Intangible",
           tag: "passive",
           texte:
-            "Le Fantôme a une résistance aux dégâts physiques et peut traverser les objets solides.",
+            "L'Apparition a une résistance aux dégâts physiques et peut traverser les objets solides.",
         },
         {
           nom: "Aura de peur",
           tag: "passive",
           texte:
-            "Un PJ qui prend la mise en avant à très courte portée du Fantôme doit réussir un jet de réaction de Présence (10) ou marquer un Stress.",
+            "Un PJ qui est mis en avant jusqu'à Très courte portée de l'Apparition doit réussir un jet de réaction de Présence (10) ou cocher un Stress.",
         },
         {
           nom: "Hantise persistante",
           tag: "réaction",
           texte:
-            "Compte à rebours (1d6). Quand le Fantôme est vaincu, vous pouvez dépenser une Peur pour activer le compte à rebours. Il avance quand un PJ fait un jet avec Peur. Quand il arrive à terme, effacez les PB du Fantôme et mettez-le immédiatement en avant.",
+            "Compte à rebours (1d6). Quand l'Apparition est vaincue, vous pouvez dépenser une Peur pour activer le compte à rebours. Il diminue quand un PJ effectue un jet avec Peur. Quand il arrive à terme, effacez les PB de l'Apparition et mettez-la immédiatement en avant.",
         },
       ],
     },
@@ -6883,8 +6884,8 @@ const BESTIAIRE_DATA = {
       categorie: "Bête",
       nom: "Faucon",
       description:
-        "Un oiseau de proie aux longues ailes pointues et au bec crochu.",
-      motivation: "Tournoyer, saisir, plonger, épier",
+        "Un oiseau de proie doté d'ailes longues et pointues et d'un bec crochu.",
+      motivation: "décrire des cercles, espionner, plonger, serrer",
       difficulte: 12,
       seuilMineur: 5,
       seuilMajeur: 8,
@@ -6892,18 +6893,19 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 2,
       attaqueStandard: "Serres : mêlée, 1d6+1 phy",
-      experience: "Sens aiguisés +4, Vol +3",
+      experience: "Sens affûtés +4, Voler +3",
       aptitudes: [
         {
-          nom: "Voltigeur agile",
+          nom: "Volant agile",
           tag: "passive",
-          texte: "En vol, le Faucon gagne un bonus de +3 à sa Difficulté.",
+          texte:
+            "En vol, le Faucon bénéficie d'un bonus de +3 à sa Difficulté.",
         },
         {
           nom: "Piqué",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard contre une cible depuis les airs. Le Faucon gagne un bonus de +2 aux jets d'attaque et de dégâts.",
+            "Cochez un Stress pour effectuer une attaque standard en piqué contre une cible située en dessous de vous. Le Faucon gagne un bonus de +2 à son jet d'attaque et de dégâts.",
         },
       ],
     },
@@ -6914,34 +6916,36 @@ const BESTIAIRE_DATA = {
       type: "Horde",
       categorie: "Esprit",
       nom: "Feux follets (8/PB)",
-      description: "Des orbes de lumière changeante flottant paresseusement.",
-      motivation: "Éblouir et distraire, désorienter, égarer",
+      description:
+        "Des sphères de lumière féerique aux couleurs changeantes, flottant nonchalamment dans les airs.",
+      motivation:
+        "aveugler et distraire, désorienter, détourner du droit chemin",
       difficulte: 9,
       seuilMineur: 5,
       seuilMajeur: 9,
       blessure: 4,
       stress: 2,
       modAttaque: -3,
-      attaqueStandard: "Éclair : courte, 1d4+2 mag",
-      experience: "Obscurité +3",
+      attaqueStandard: "Flash : courte, 1d4+2 mag",
+      experience: "Ténèbres +3",
       aptitudes: [
         {
           nom: "Horde (1d4-1)",
           tag: "passive",
           texte:
-            "Quand les Feux follets ont marqué la moitié ou plus de leurs PB, leur attaque standard inflige 1d4-1 dégâts magiques à la place.",
+            "Lorsque les Feux follets ont coché au moins la moitié de leurs PB, leur attaque standard n'inflige plus que 1d4-1 dégâts magiques.",
         },
         {
-          nom: "Kaléidoscopiques",
+          nom: "Kaléidoscopique",
           tag: "passive",
           texte:
-            "Les Feux follets pulsent et dansent en motifs hypnotiques aux couleurs changeantes qui fascinent toute créature qui les regarde. Toutes les cibles à très courte portée des Feux follets sont Vulnérables.",
+            "Les Feux follets clignotent et virevoltent en formant des motifs hypnotiques aux couleurs changeantes qui envoûtent toute créature qui les contemple. Toutes les cibles à Très courte portée des Feux follets sont Vulnérables.",
         },
         {
-          nom: "Fascinants",
+          nom: "Fascinant",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que les Feux follets tracent des traînées lumineuses sinueuses dans l'air, laissant des images rémanentes qui supplient d'être déchiffrées. Chaque PJ à longue portée doit réussir un jet de réaction d'Instinct (13) ou marquer un Stress et se déplacer jusqu'à courte portée vers les Feux follets.",
+            "Dépensez une Peur pour que les Feux follets tracent dans les airs des traînées lumineuses, laissant derrière eux des images rémanentes intrigantes. Chaque PJ jusqu'à Longue portée doit réussir un jet de réaction d'Instinct (13) ou cocher un Stress et se rapprocher jusqu'à Courte portée des Feux follets.",
         },
       ],
     },
@@ -6951,30 +6955,30 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Standard",
       categorie: "Sombretoile",
-      nom: "Tisseuse de Sombretoile",
+      nom: "Tramesombre (fileur)",
       description:
-        "Un arachnide de la taille d'un sanglier, tissé de soie d'ombre primordiale.",
-      motivation: "Mordre, rester dans l'obscurité",
+        "Un arachnide de la taille d'un sanglier, tissé à partir de soie d'ombre primordiale.",
+      motivation: "mordre, rester dans l'obscurité",
       difficulte: 12,
       seuilMineur: 6,
       seuilMajeur: 9,
       blessure: 4,
       stress: 3,
       modAttaque: 1,
-      attaqueStandard: "Crocs : mêlée, 1d8+1 phy",
-      experience: "Trous +2, Toiles +2",
+      attaqueStandard: "Crochets : mêlée, 1d8+1 phy",
+      experience: "Toiles +2, Trous +2",
       aptitudes: [
         {
-          nom: "Emmailloter de soie d'ombre",
+          nom: "Envelopper dans de la soie d'ombre",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre une cible au Corps à corps. En cas de succès, la cible est Vulnérable et Bloquée jusqu'à ce qu'elle réussisse un jet de Force (10).",
+            "Cochez un Stress pour porter une attaque contre une cible en Mêlée. Sur un succès, la cible est Vulnérable et Bloquée jusqu'à ce qu'elle réussisse un jet de Force (10).",
         },
         {
-          nom: "Croc d'ombre",
+          nom: "Crochets d'ombre",
           tag: "réaction",
           texte:
-            "Quand la Fileuse réussit une attaque contre une cible au Corps à corps, vous pouvez dépenser une Peur pour rendre la cible Tremblante jusqu'à ce qu'elle réussisse un jet d'Instinct (10). Tant qu'elle est Tremblante, la cible a le désavantage sur ses jets d'attaque.",
+            "Lorsque le Fileur réussit une attaque contre une cible en mêlée, vous pouvez dépenser une Peur pour rendre la cible Chancelante jusqu'à ce qu'elle réussisse un jet d'Instinct (10). Tant qu'elle est Chancelante, la cible est désavantagée pour ses jets d'attaque.",
         },
       ],
     },
@@ -6986,9 +6990,9 @@ const BESTIAIRE_DATA = {
       categorie: "Monstre",
       nom: "Harpie",
       description:
-        "Un oiseau féroce et nauséabond, d'une envergure de deux mètres quarante, au buste et au visage humains.",
+        "Un oiseau féroce et nauséabond d'une envergure de 2,4 m dont le haut du corps et le visage ressemblent à ceux d'un humain.",
       motivation:
-        "Défendre le nid, larguer les ennemis de très haut, ravager depuis les airs, hurler sans cesse",
+        "défendre le nid, faire tomber les ennemis d'une grande hauteur, mener des raids depuis les airs, pousser constamment des cris stridents",
       difficulte: 12,
       seuilMineur: 3,
       seuilMajeur: 7,
@@ -7002,13 +7006,13 @@ const BESTIAIRE_DATA = {
           nom: "Aura toxique",
           tag: "passive",
           texte:
-            "La Harpie dégage une puanteur qui rend Vulnérables toutes les créatures autres que des Harpies à très courte portée.",
+            "La Harpie dégage une odeur nauséabonde qui rend toutes les créatures à Très courte portée, autres que les Harpies, Vulnérables.",
         },
         {
           nom: "Attaque en piqué",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Harpie se déplace en ligne droite jusqu'à un point à longue portée et fasse une attaque contre une cible sur son trajet. En cas de succès, la Harpie inflige 3d6 dégâts physiques.",
+            "Cochez un Stress pour que la Harpie se déplace en ligne droite jusqu'à un point situé jusqu'à Longue portée et effectue une attaque contre une cible se trouvant sur sa trajectoire. Sur un succès, la Harpie inflige 3d6 dégâts physiques.",
         },
       ],
     },
@@ -7020,9 +7024,9 @@ const BESTIAIRE_DATA = {
       categorie: "Fée",
       nom: "Kelpie",
       description:
-        "Un métamorphe des rivières qui préfère prendre une séduisante forme équine, dans l'eau comme hors de l'eau.",
+        "Un métamorphe vivant dans les rivières qui préfère prendre une forme envoûtante d'équidé, tant dans l'eau qu'en dehors.",
       motivation:
-        "Adopter une forme attirante ou utile, noyer et dévorer, attirer les voyageurs imprudents",
+        "attirer les voyageurs imprudents, noyer et dévorer, prendre une forme séduisante ou utile",
       difficulte: 12,
       seuilMineur: 4,
       seuilMajeur: 8,
@@ -7030,31 +7034,31 @@ const BESTIAIRE_DATA = {
       stress: 5,
       modAttaque: -2,
       attaqueStandard: "Sabots : très courte, 1d8+2 phy",
-      experience: "Entrave +3, Lecteur d'esprit +3",
+      experience: "Enchevêtrement +3, Lecture des pensées +3",
       aptitudes: [
         {
-          nom: "Captivante",
+          nom: "Envoûtant",
           tag: "passive",
           texte:
-            "Un PJ doit marquer un Stress pour quitter le Corps à corps de la Kelpie.",
+            "Un PJ doit cocher un Stress pour s'éloigner de la portée de Mêlée du Kelpie.",
         },
         {
           nom: "Désir du cœur",
           tag: "passive",
           texte:
-            "Après avoir interagi avec une créature ou l'avoir observée pendant au moins cent battements de cœur, la Kelpie connaît la forme physique que cette créature trouverait la plus plaisante ou séduisante.",
+            "Après avoir interagi avec une créature ou l'avoir observée pendant au moins cent battements de cœur, le Kelpie identifie la forme physique que cette créature trouverait la plus agréable ou la plus séduisante.",
         },
         {
           nom: "Métamorphe",
           tag: "action",
           texte:
-            "Marquez un Stress pour changer la forme physique de la Kelpie en n'importe quelle créature ou objet plus petit qu'un chariot. Une créature a le désavantage sur ses jets contre la Kelpie tant que celle-ci est sous une forme que la créature trouve plaisante ou séduisante.",
+            "Cochez un Stress pour que le Kelpie adopte l'apparence physique de n'importe quelle créature ou objet plus petit qu'un chariot. Une créature est désavantagée pour ses jets contre le Kelpie tant que celui-ci revêt une forme qu'elle trouve agréable ou séduisante.",
         },
         {
-          nom: "Envoûter",
+          nom: "Enchanter",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que la Kelpie berne un PJ à courte portée. Le PJ doit réussir un jet de réaction d'Instinct ou être Envoûté jusqu'à ce qu'il subisse des dégâts. Tant qu'il est Envoûté, le PJ perçoit la Kelpie comme un ami ou un allié de confiance et fait ce que la Kelpie dit, à moins que cela ne contredise ses convictions morales les plus profondes.",
+            "Dépensez une Peur pour que le Kelpie enchante un PJ situé à Courte portée. Le PJ doit réussir un jet de réaction d'Instinct ou être Enchanté jusqu'à ce qu'il subisse des dégâts. Tant qu'il est Enchanté, le PJ considère le Kelpie comme un ami ou un allié de confiance et fera tout ce que celui-ci lui demandera, à moins que cela ne soit en contradiction avec ses principes moraux les plus profonds",
         },
       ],
     },
@@ -7066,35 +7070,35 @@ const BESTIAIRE_DATA = {
       categorie: "Mort-vivant",
       nom: "Mage à l'âme brisée",
       description:
-        "Un lanceur de sorts dont la psyché a été brisée par un savoir qu'il aurait mieux valu laisser caché.",
+        "Un lanceur de sorts dont l'esprit a été brisé par des connaissances qu'il aurait mieux valu garder secrètes.",
       motivation:
-        "Babiller dans une langue inconnue, rire de façon troublante, manier un pouvoir hors de contrôle",
+        "bredouiller dans une langue inconnue, exercer un pouvoir incontrôlable, rire de manière inquiétante",
       difficulte: 12,
       seuilMineur: 8,
       seuilMajeur: 15,
       blessure: 6,
       stress: 5,
       modAttaque: 2,
-      attaqueStandard: "Bâton d'armoise : longue, 1d12 mag",
-      experience: "Savoir interdit +2",
+      attaqueStandard: "Bâton en armoise : longue, 1d12 mag",
+      experience: "Connaissances interdites +2",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Mage peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le mage peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Magie brisée",
           tag: "action",
           texte:
-            "Marquez un Stress pour lancer un d6. Le Mage utilise l'action correspondante. 1-2 : Faille dimensionnelle. Choisissez une cible à longue portée. La cible se téléporte à un point que vous choisissez à courte portée de sa position d'origine et subit 2d6 dégâts magiques directs pendant que son corps et son esprit se reconstituent. 3-4 : Dilatation du temps. Choisissez un groupe de PJ à longue portée. Chaque cible est Ralentie jusqu'à ce qu'elle fasse un jet avec Espoir. Tant qu'elle est Ralentie, la cible est Vulnérable et doit marquer un Stress quand elle se déplace. 5-6 : Visions discordantes. Faites une attaque contre jusqu'à trois cibles à courte portée. Les cibles contre lesquelles le Mage réussit subissent 2d8 dégâts magiques directs.",
+            "Cochez un Stress pour lancer un d6. Le mage utilise l'acte correspondant. 1–2 : Rupture dimensionnelle. Choisissez une cible jusqu'à Longue portée. La cible se téléporte à un endroit de votre choix situé à Courte portée de sa position initiale et subit 2d6 dégâts magiques directs tandis que son corps et son esprit se reconstituent. 3–4 : Dilatation temporelle. Choisissez un groupe de PJ jusqu'à Longue portée. Chaque cible est Ralentie jusqu'à ce qu'elle effectue un jet avec Espoir. Tant qu'elle est Ralentie, une cible est Vulnérable et doit cocher un Stress quand elle se déplace. 5–6 : Visions discordantes. Effectuez une attaque contre un maximum de trois cibles à Courte portée. Les cibles touchées par le mage subissent 2d8 dégâts magiques directs.",
         },
         {
           nom: "Ressentez ma douleur",
           tag: "réaction",
           texte:
-            "Quand le Mage marque des PB, lancez un nombre de d6 égal au nombre de Stress que le Mage a marqués. Le Mage inflige des dégâts magiques directs égaux au résultat total à tous les PJ à très courte portée.",
+            "Lorsque le mage coche des PB, lancez un nombre de d6 égal au nombre de Stress que le mage a cochés. Le Mage inflige des dégâts magiques directs égaux au résultat total à tous les PJ jusqu'à Très courte portée.",
         },
       ],
     },
@@ -7104,18 +7108,18 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Solo",
       categorie: "Esprit",
-      nom: "Máscara de la Muerte",
-      description: "L'âme furieuse d'un catcheur masqué et malfaisant.",
+      nom: "Masque Muerte",
+      description: "L'âme déchaînée d'un catcheur masqué malfaisant.",
       motivation:
-        "Haranguer, humilier, galvaniser le public, clouer ses adversaires au sol",
+        "clouer les adversaires au sol, dynamiser le public, embarrasser, interpeller",
       difficulte: 13,
       seuilMineur: 7,
       seuilMajeur: 14,
       blessure: 8,
       stress: 4,
       modAttaque: 4,
-      attaqueStandard: "Coups : mêlée, 1d12+2 mag",
-      experience: "Lutteur +3, M'as-tu-vu +3",
+      attaqueStandard: "Frappe de la paume : mêlée, 1d12+2 mag",
+      experience: "Frime +3, Lutte +3",
       aptitudes: [
         {
           nom: "Libre",
@@ -7123,28 +7127,28 @@ const BESTIAIRE_DATA = {
           texte: "Le Masque Muerte ne peut pas être Bloqué.",
         },
         {
-          nom: "Tour de traître",
+          nom: "Revirement du catcheur",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre un PJ à courte portée. En cas de succès, la cible doit marquer un Stress et est temporairement Vulnérable tandis que le Masque Muerte l'accable d'un flot d'insultes.",
+            "Cochez un Stress pour faire une attaque contre une cible à Courte portée. Sur un succès, la cible coche un Stress et est temporairement Vulnérable, tandis que le Masque Muerte l'accable de railleries insultantes.",
         },
         {
           nom: "Suplex spectral",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Masque Muerte exécute un suplex sur un PJ Bloqué, lui infligeant 1d10+6 dégâts magiques.",
+            "Dépensez une Peur pour que le Masque Muerte exécute un suplex contre un PJ Bloqué, lui infligeant 1d10+6 dégâts magiques.",
         },
         {
-          nom: "Démasquage mortel",
+          nom: "Démasquer la mort",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Masque Muerte retire un instant son masque, révélant l'horrible visage en dessous. Chaque PJ à courte portée doit réussir un jet de réaction de Présence ou marquer un Stress.",
+            "Dépensez une Peur pour que le Masque Muerte retire momentanément son masque, révélant ainsi son visage terrifiant. Chaque PJ à Courte portée doit réussir un jet de réaction de Présence ou cocher un Stress.",
         },
         {
-          nom: "Relais d'équipe",
+          nom: "Tag Team",
           tag: "réaction",
           texte:
-            "Quand le Masque Muerte inflige des dégâts à un PJ, vous pouvez dépenser une Peur pour qu'un catcheur spectral apparaisse et Cloue la cible jusqu'à ce qu'elle s'échappe avec un jet de Force réussi. Tant qu'elle est Clouée, la cible est Bloquée et subit 1d12 dégâts magiques supplémentaires des attaques du Masque Muerte.",
+            "Quand le Masque Muerte inflige des dégâts à un PJ, vous pouvez dépenser une Peur pour faire apparaître un lutteur spectral qui Immobilise la cible jusqu'à ce qu'elle parvienne à s'échapper en réussissant un jet de Force. Tant qu'elle est Immobilisée, la cible est Bloquée et les attaques du Masque Muerte lui infligent 1d12 dégâts magiques supplémentaires.",
         },
       ],
     },
@@ -7154,31 +7158,30 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Horde",
       categorie: "Monstre",
-      nom: "Des Gueules sur pied(3/PB)",
+      nom: "Machmieute (3/PB)",
       description:
-        "Ces boules de poils, de membres et de dents, grosses comme des chats, voyagent en « mawb » d'une douzaine.",
-      motivation:
-        "Chuchoter et mâchonner, se serrer les uns contre les autres, rouler",
+        "Ces boules de poils, de pattes et de dents, de la taille d'un chat, se déplacent en « mieute » d'une douzaine d'individus.",
+      motivation: "piailler et mâchouiller, rouler par terre, se regrouper",
       difficulte: 8,
       seuilMineur: 4,
       seuilMajeur: 8,
       blessure: 4,
       stress: 2,
       modAttaque: -2,
-      attaqueStandard: "Morsure : mêlée, 1d6+3 phy",
+      attaqueStandard: "Mastication : mêlée, 1d6+3 phy",
       experience: "Souterrain +2",
       aptitudes: [
         {
           nom: "Horde (1d4+1)",
           tag: "passive",
           texte:
-            "Quand le Mawb a marqué la moitié ou plus de ses PB, son attaque standard inflige 1d4+1 dégâts physiques à la place.",
+            "Lorsque la Machmieute a coché au moins la moitié de ses PB, son attaque standard n'inflige plus que 1d4+1 dégâts physiques.",
         },
         {
-          nom: "Revenir pire",
+          nom: "De mal en pis",
           tag: "réaction",
           texte:
-            "Quand le Mawb est vaincu, vous pouvez dépenser une Peur pour le ramener à la vie, effaçant tous ses PB et son Stress. Le Mawb gagne un bonus à tous ses jets égal au nombre de fois que cette aptitude a été utilisée par ce Mawb.",
+            "Lorsque la Machmieute est vaincue, vous pouvez dépenser une Peur pour la ramener à la vie, en effaçant tous ses PB et son Stress. La Machmieute bénéficie d'un bonus à tous ses jets égal au nombre de fois où cette aptitude a été utilisée par cette Machmieute.",
         },
       ],
     },
@@ -7188,11 +7191,11 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Standard",
       categorie: "Artificielle",
-      nom: "Orbe mécanique",
+      nom: "Mécanorbe",
       description:
-        "Une sphère d'horlogerie flottante aux membres télescopiques, venue d'un royaume de machines et de métal.",
+        "Une sphère mécanique flottante, dotée de membres télescopiques, issue d'un univers de machines et de métal.",
       motivation:
-        "Coordonner, (dés)assembler, se déplacer orthogonalement, parler en binaire",
+        "coordonner, (dés)assembler, se déplacer orthogonalement, s'exprimer en binaire",
       difficulte: 12,
       seuilMineur: 5,
       seuilMajeur: 10,
@@ -7203,16 +7206,16 @@ const BESTIAIRE_DATA = {
       experience: "Machines +2",
       aptitudes: [
         {
-          nom: "Esprit de ruche",
+          nom: "Esprit collectif",
           tag: "passive",
           texte:
-            "Le Mécanorbe gagne un bonus de +1 à sa Difficulté pour chaque autre Mécanorbe à courte portée.",
+            "Le Mécanorbe bénéficie d'un bonus de +1 à sa Difficulté pour chaque autre Mécanorbe se trouvant à Courte portée.",
         },
         {
-          nom: "Tactique adaptative",
+          nom: "Tactiques adaptatives",
           tag: "passive",
           texte:
-            "Réserve. Quand un Mécanorbe échoue à un jet d'attaque, ajoutez un jeton à la Réserve des Mécanorbes. Tous les Mécanorbes de la scène gagnent un bonus aux jets d'attaque égal au nombre de jetons dans la Réserve. Retirez tous les jetons quand un Mécanorbe subit des dégâts Grave ou est vaincu.",
+            "Réserve. Quand un Mécanorbe rate un jet d'attaque, ajoutez un jeton à la réserve du Mécanorbe. Tous les Mécanorbes de la scène bénéficient d'un bonus aux jets d'attaque égal au nombre de jetons présents dans la réserve du Mécanorbe. Retirez tous les jetons lorsqu'un Mécanorbe subit des dégâts Graves ou est vaincu.",
         },
       ],
     },
@@ -7222,31 +7225,31 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Horde",
       categorie: "Bonnet-rouge",
-      nom: "Mordeurs bonnets-rouges (3/PB)",
+      nom: "Bonnets-rouges mordeurs (3/PB)",
       description:
-        "Une troupe de créatures féeriques grosses comme des poings, aux dents acérées comme des aiguilles et coiffées de bonnets rouges coniques scellés sur leur tête avec de la cire de bougie.",
+        "Une troupe de créatures féeriques de la taille d'un poing, dotées de dents fines comme des aiguilles et coiffées de bonnets rouges coniques scellés sur leur tête avec de la cire de bougie.",
       motivation:
-        "Les mettre à terre, célébrer de petites victoires, ricaner et gazouiller, filer entre les murs",
+        "abattre ses adversaires, célébrer les petites victoires, détaler entre les murs, glousser et gazouiller",
       difficulte: 10,
       seuilMineur: 6,
       seuilMajeur: 11,
       blessure: 5,
       stress: 3,
       modAttaque: -1,
-      attaqueStandard: "Morsure : mêlée, 1d8+4 phy",
-      experience: "Recoins +3",
+      attaqueStandard: "Mâchouille : mêlée, 1d8+4 phy",
+      experience: "Coins et recoins +3",
       aptitudes: [
         {
           nom: "Horde (1d4+2)",
           tag: "passive",
           texte:
-            "Quand les Mordeurs ont marqué la moitié ou plus de leurs PB, leur attaque standard inflige 1d4+2 dégâts physiques à la place.",
+            "Lorsque les Mordeurs ont coché au moins la moitié de leurs PB, leur attaque standard n'inflige plus que 1d4+2 dégâts physiques.",
         },
         {
-          nom: "Poids aux chevilles",
+          nom: "Rivés aux chevilles",
           tag: "passive",
           texte:
-            "Un PJ doit marquer un Stress pour quitter le Corps à corps des Mordeurs.",
+            "Un PJ doit cocher un Stress pour s'éloigner de la portée de Mêlée des Mordeurs.",
         },
       ],
     },
@@ -7256,31 +7259,31 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Horde",
       categorie: "Sombretoile",
-      nom: "Nuée de Sombretoile (8/PB)",
+      nom: "Tramesombre (nuée) (8/PB)",
       description:
         "Une nuée grouillante de minuscules araignées tissées de soie d'ombre.",
       motivation:
-        "Jaillir des trous, grimper le long des jambes, ramper dans les oreilles, se faufiler sous les vêtements",
+        "grimper le long des jambes, jaillir des trous, se faufiler sous les vêtements, se glisser dans les oreilles",
       difficulte: 9,
       seuilMineur: 4,
       seuilMajeur: 8,
       blessure: 8,
       stress: 4,
       modAttaque: 0,
-      attaqueStandard: "Morsure : mêlée, 1d8 phy",
+      attaqueStandard: "Mordillement : mêlée, 1d8 phy",
       experience: "Escalade +2",
       aptitudes: [
         {
           nom: "Horde (1d4)",
           tag: "passive",
           texte:
-            "Quand la Nuée a marqué la moitié ou plus de ses PB, son attaque standard inflige 1d4 dégâts physiques à la place.",
+            "Lorsque la Nuée a coché au moins la moitié de ses PB, son attaque standard n'inflige plus que 1d4 dégâts physiques.",
         },
         {
           nom: "« Enlevez-les, enlevez-les ! »",
           tag: "réaction",
           texte:
-            "Quand une attaque de la Nuée fait marquer des PB à une cible, vous pouvez marquer un Stress pour que la cible soit temporairement Couverte d'araignées. Tant qu'elle est Couverte d'araignées, la cible doit lancer un d6 quand elle fait un jet d'action. Sur un résultat de 4 ou plus, elle doit marquer un Stress ou vous gagnez une Peur.",
+            "Lorsqu'une attaque de la Nuée oblige une cible à cocher des PB, vous pouvez cocher un Stress pour qu'elle soit temporairement Couverte d'araignées. Tant qu'elle est Couverte d'araignées, la cible doit lancer un d6 quand elle effectue un jet d'action. Sur un résultat supérieur ou égal à 4, elle doit cocher un Stress ou vous gagnez une Peur.",
         },
       ],
     },
@@ -7293,27 +7296,27 @@ const BESTIAIRE_DATA = {
       nom: "Panthère",
       description:
         "Un grand félin prédateur qui traque ses proies depuis l'ombre.",
-      motivation: "Grimper aux arbres, bondir, traquer",
+      motivation: "bondir, grimper aux arbres, traquer",
       difficulte: 14,
       seuilMineur: 5,
       seuilMajeur: 10,
       blessure: 4,
       stress: 3,
       modAttaque: 2,
-      attaqueStandard: "Crocs et griffes : mêlée, 1d8+1 phy",
-      experience: "Sens aiguisés +3, Se faufiler +3",
+      attaqueStandard: "Dents et griffes : mêlée, 1d8+1 phy",
+      experience: "Furtif +3, Sens affûtés +3",
       aptitudes: [
         {
-          nom: "Traqueuse de l'ombre",
+          nom: "Traqueur de l'ombre",
           tag: "passive",
           texte:
-            "Tant qu'elle est Cachée, la Panthère gagne un bonus de +2 à ses jets d'attaque.",
+            "Lorsqu'elle est Cachée, la Panthère bénéficie d'un bonus de +2 à ses jets d'attaque.",
         },
         {
           nom: "Attaque bondissante",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Panthère bondisse au Corps à corps d'une cible à longue portée et fasse une attaque contre elle. En cas de succès, infligez 1d12+2 dégâts physiques.",
+            "Cochez un Stress pour que la panthère bondisse à portée de Mêlée d'une cible située jusqu'à Longue portée et effectue une attaque contre elle. Sur un succès, l'attaque inflige 1d12+2 dégâts physiques.",
         },
       ],
     },
@@ -7325,9 +7328,9 @@ const BESTIAIRE_DATA = {
       categorie: "Aquatique",
       nom: "Pieuvre",
       description:
-        "Un invertébré aquatique au corps mou, aux huit bras garnis de ventouses et à la mâchoire dure en forme de bec.",
+        "Un mollusque aquatique au corps mou, doté de huit bras munis de ventouses et d'une mâchoire dure en forme de bec.",
       motivation:
-        "Ramper sur le fond marin, manger du poisson, projeter de l'encre pour s'échapper",
+        "manger des poissons, projeter de l'encre pour s'enfuir, ramper sur les fonds marins",
       difficulte: 12,
       seuilMineur: 3,
       seuilMajeur: 7,
@@ -7338,16 +7341,16 @@ const BESTIAIRE_DATA = {
       experience: "Dextérité +3, Eau +3",
       aptitudes: [
         {
-          nom: "Agripper",
+          nom: "Empoigner",
           tag: "action",
           texte:
-            "Faites un jet d'attaque contre une cible à courte portée. En cas de succès, la cible devient Bloquée et Vulnérable jusqu'à ce qu'elle s'échappe avec un jet de Force réussi.",
+            "Effectuez un jet d'attaque contre une cible à Courte portée. Sur un succès, la cible est Bloquée et Vulnérable jusqu'à ce qu'elle parvienne à s'échapper en réussissant un jet de Force.",
         },
         {
-          nom: "Jet d'encre",
+          nom: "Projection d'encre",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Pieuvre projette de l'encre. Sur terre, l'encre recouvre le sol à très courte portée. Chaque créature qui traverse cette zone doit réussir un jet de réaction d'Agilité ou glisser et tomber, devenant Vulnérable jusqu'à ce qu'elle quitte la zone. Si cette aptitude est utilisée alors que la Pieuvre est sous l'eau, elle crée à la place un nuage d'obscurité qui remplit une zone à très courte portée et bloque la ligne de vue.",
+            "Cochez un Stress pour que la Pieuvre projette de l'encre. Sur la terre ferme, l'encre recouvre le sol à Courte portée. Chaque créature qui traverse cette zone doit réussir un jet de réaction d'Agilité ou glisser et tomber. Elle est alors Vulnérable jusqu'à ce qu'elle quitte la zone. Si cette aptitude est utilisée alors que la Pieuvre est sous l'eau, elle génère à la place un nuage d'obscurité qui envahit une zone à Très courte portée et bloque le champ de vision.",
         },
       ],
     },
@@ -7359,9 +7362,9 @@ const BESTIAIRE_DATA = {
       categorie: "Esprit",
       nom: "Poltergeist",
       description:
-        "Un esprit funeste et translucide qui possède des objets inanimés.",
+        "Un esprit sinistre et translucide qui possède des objets inanimés.",
       motivation:
-        "Faire vaciller les bougies, secouer les chaînes, faire trembler les fenêtres, projeter les gens à travers la pièce",
+        "faire cliqueter des chaînes, faire trembler les fenêtres, faire vaciller les bougies, projeter les gens à travers la pièce",
       difficulte: 9,
       seuilMineur: 4,
       seuilMajeur: 7,
@@ -7369,25 +7372,25 @@ const BESTIAIRE_DATA = {
       stress: 2,
       modAttaque: -1,
       attaqueStandard: "Objet projeté : longue, 1d6+3 phy",
-      experience: "Effrayant +3",
+      experience: "Lugubre +3",
       aptitudes: [
         {
-          nom: "Spectre",
+          nom: "Ectoplasme",
           tag: "passive",
           texte:
-            "Le Poltergeist a une résistance aux dégâts physiques. Marquez un Stress pour vous déplacer jusqu'à courte portée à travers des objets solides.",
+            "Le Poltergeist est résistant aux dégâts physiques. Cochez un Stress pour avancer à Courte portée à travers des objets solides.",
         },
         {
           nom: "Possesseur",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Poltergeist s'insinue dans un objet non magique entièrement à courte portée, l'imprégnant d'une lueur fantomatique. La prochaine fois que le Poltergeist devrait subir des dégâts, l'objet est détruit à la place et le Poltergeist en est expulsé.",
+            "Cochez un Stress pour que le Poltergeist possède un objet non magique se trouvant entièrement à Courte portée. De l'objet émane alors une lueur fantomatique. La prochaine fois que le Poltergeist devra subir des dégâts, à la place l'objet est détruit et le Poltergeist en est expulsé.",
         },
         {
-          nom: "Tempête fantôme",
+          nom: "Tempête fantomatique",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Poltergeist aspire dans un tourbillon violent tous les objets non magiques non équipés à très courte portée. Chaque cible dans cette zone doit faire un jet de réaction d'Agilité. Celles qui échouent subissent 1d12+2 dégâts physiques. Celles qui réussissent subissent la moitié des dégâts.",
+            "Dépensez une Peur pour que le Poltergeist aspire tous les objets non magiques non équipés situés jusqu'à Très courte portée dans un vortex violent. Toutes les cibles de la zone doivent faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 1d12+2 dégâts magiques. Celles qui réussissent subissent seulement la moitié des dégâts.",
         },
       ],
     },
@@ -7397,11 +7400,11 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Sbire",
       categorie: "Sombretoile",
-      nom: "Chasseuse Sombretoile",
+      nom: "Tramesombre (rampant)",
       description:
         "Une araignée de la taille d'une tête humaine, tissée de soie d'ombre.",
       motivation:
-        "Se cacher dans l'ombre, frapper les imprudents, attendre une ouverture",
+        "attendre la bonne occasion, frapper les imprudents, se cacher dans l'ombre",
       difficulte: 10,
       seuilMineur: null,
       seuilMajeur: null,
@@ -7409,31 +7412,31 @@ const BESTIAIRE_DATA = {
       stress: 1,
       modAttaque: -2,
       attaqueStandard: "Morsure : mêlée, 2 phy",
-      experience: "Obscurité +3",
+      experience: "Ténèbres +3",
       aptitudes: [
         {
           nom: "Sbire (3)",
           tag: "passive",
           texte:
-            "Le Rampant est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 3 dégâts qu'un PJ inflige au Rampant, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "Le rampant est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 3 dégâts infligés au Rampant, les PJ triomphent d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Chair de poule",
           tag: "action",
           texte:
-            "Dépensez une Peur pour forcer tous les PJ au Corps à corps du Rampant à marquer un Stress.",
+            "Dépensez une Peur pour forcer tous les PJ se trouvant en Mêlée avec le Rampant à cocher un Stress.",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Rampants tisse-ombre à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 2 dégâts physiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Rampants tramesombres à Courte portée de cette dernière. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 2 dégâts physiques. Combinez ces dégâts.",
         },
         {
-          nom: "Venin tisse-ombre",
+          nom: "Venin de tramesombre",
           tag: "réaction",
           texte:
-            "Quand le Rampant réussit une attaque, vous pouvez marquer un Stress pour Épuiser la cible jusqu'à ce qu'elle réussisse un jet de Force (9). Tant qu'elle est Épuisée, la cible doit marquer un Stress chaque fois qu'elle fait un jet d'action.",
+            "Lorsque le Rampant réussit une attaque, vous pouvez cocher un Stress pour Épuiser la cible jusqu'à ce qu'elle réussisse un jet de Force (9). Tant qu'elle est Épuisée, elle doit cocher un Stress de plus chaque fois qu'elle fait un jet d'action.",
         },
       ],
     },
@@ -7443,11 +7446,11 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Solo",
       categorie: "Sombretoile",
-      nom: "Reine Sombretoile",
+      nom: "Tramesombre (reine)",
       description:
-        "Une araignée grande comme un chariot, tissée de soie d'ombre par un dieu oublié depuis longtemps. Chacun de ses nombreux yeux porte le visage d'une victime différente.",
+        "Une araignée aussi grande qu'une charrette, tissée dans de la soie d'ombre par un dieu tombé depuis longtemps dans l'oubli. Chacun de ses nombreux yeux est le visage d'une victime différente.",
       motivation:
-        "Tendre une embuscade, escalader murs et plafonds, détourner l'attention, paralyser, mettre les corps de côté pour plus tard, voler des visages",
+        "cacher des corps pour plus tard, détourner l'attention, grimper aux murs et au plafond, paralyser, prendre une proie en embuscade, voler des visages",
       difficulte: 14,
       seuilMineur: 8,
       seuilMajeur: 15,
@@ -7455,37 +7458,37 @@ const BESTIAIRE_DATA = {
       stress: 4,
       modAttaque: 3,
       attaqueStandard: "Morsure d'araignée : très courte, 1d12+4 phy",
-      experience: "Gigantesque +3, Chasseuse +3",
+      experience: "Chasseur +3, Géant +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "La Reine peut être mise en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour la mettre en avant.",
+            "La Reine peut être mise en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
-          nom: "Mère nourricière",
+          nom: "Terrifiante",
+          tag: "passive",
+          texte:
+            "Quand un PJ rate un jet d'attaque contre la Reine, vous gagnez une Peur.",
+        },
+        {
+          nom: "Mère de la tanière",
           tag: "action",
           texte:
-            "Une fois par scène, dépensez 2 Peur pour invoquer jusqu'à deux adversaires tisse-ombre (autres que des Reines tisse-ombre), qui apparaissent à courte portée et prennent immédiatement la mise en avant.",
+            "Une fois par scène, dépensez 2 Peurs pour invoquer jusqu'à deux adversaires Tramesombres (autres qu'une Reine), qui apparaissent à Courte portée et sont immédiatement mis en avant.",
         },
         {
           nom: "Plus rapide qu'elle n'en a l'air",
           tag: "action",
           texte:
-            "Dépensez une Peur pour vous déplacer jusqu'à longue portée et faire une attaque standard avec avantage.",
+            "Dépensez une Peur pour la déplacer jusqu'à Longue portée et effectuer une attaque standard avec avantage.",
         },
         {
-          nom: "Envenimation des crocs sombres",
+          nom: "Crochets noirs d'envenimation",
           tag: "réaction",
           texte:
-            "Quand la Reine réussit une attaque standard, vous pouvez dépenser une Peur pour rendre la cible Vulnérable et Bloquée jusqu'à ce qu'elle réussisse un jet de Force (12) ou prenne un repos.",
-        },
-        {
-          nom: "Terrifiante",
-          tag: "réaction",
-          texte:
-            "Quand un PJ échoue à un jet d'attaque contre la Reine, vous gagnez une Peur.",
+            "Lorsque la Reine réussit une attaque standard, vous pouvez dépenser une Peur pour rendre la cible Vulnérable et Bloquée jusqu'à ce qu'elle réussisse un jet de Force (12) ou qu'elle prenne un repos.",
         },
       ],
     },
@@ -7495,48 +7498,48 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Solo",
       categorie: "Monstre",
-      nom: "Rugaru",
+      nom: "Rugarou",
       description:
-        "Un humanoïde à tête de loup, maudit par les dieux à hanter les marais en quête de sang.",
-      motivation: "Blasphémer, viser la gorge, traquer, terroriser",
+        "Un humanoïde à tête de loup, maudit par les dieux et condamné à arpenter les marais à la recherche de sang.",
+      motivation: "blasphémer, terroriser, traquer, viser la gorge",
       difficulte: 14,
       seuilMineur: 7,
       seuilMajeur: 14,
       blessure: 8,
       stress: 4,
       modAttaque: 4,
-      attaqueStandard: "Morsure : mêlée, 2d8+4 phy",
+      attaqueStandard: "Mâchoires claquantes : mêlée, 2d8+4 phy",
       experience: "Marais +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Rugaru peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Rugarou peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Enfant de la nuit",
           tag: "passive",
           texte:
-            "Au clair de lune, le Rugaru gagne un bonus de +2 à sa Difficulté.",
+            "Sous le clair de lune, le Rugarou bénéficie d'un bonus de +2 à sa Difficulté.",
         },
         {
-          nom: "Soif de sang",
+          nom: "Sanguinaire",
           tag: "passive",
           texte:
-            "Quand un PJ marque des PB à cause de l'attaque standard du Rugaru, ajoutez un jeton à ce bloc de stats. Le Rugaru gagne un bonus aux jets d'attaque égal au nombre de jetons sur ce bloc de stats. Retirez tous les jetons quand le Rugaru subit des dégâts Grave.",
+            "Lorsqu'un PJ coche des PB à cause de l'attaque standard du Rugarou, ajoutez un jeton sur ce bloc de stats. Le Rugarou gagne un bonus à ses jets d'attaque égal au nombre de jetons sur ce bloc de stats. Retirez tous les jetons quand le Rugarou subit des dégâts Graves.",
         },
         {
-          nom: "Hurlement à la lune",
+          nom: "Hurler à la lune",
           tag: "action",
           texte:
-            "Marquez un Stress pour forcer chaque PJ à longue portée à faire un jet de réaction de Présence (15). Les cibles qui échouent perdent un Espoir. Gagnez une Peur pour chaque Espoir perdu. Si un PJ n'a plus d'Espoir, il doit marquer un Stress et devenir Vulnérable jusqu'à ce qu'il fasse un jet avec Espoir.",
+            "Cochez un Stress pour obliger tous les PJ jusqu'à Longue portée à faire un jet de réaction de Présence (15). Les cibles qui ratent perdent un Espoir. Gagnez une Peur pour chaque Espoir perdu. Si un PJ n'a pas d'Espoir, il doit cocher un Stress et est Vulnérable jusqu'à ce qu'il effectue un jet avec Espoir.",
         },
         {
           nom: "Déchireur de chair",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre une cible au Corps à corps. En cas de succès, infligez 1d12+2 dégâts physiques directs.",
+            "Cochez un Stress pour effectuer une attaque contre une cible en Mêlée. Sur un succès, l'attaque inflige 1d12+2 dégâts physiques directs.",
         },
       ],
     },
@@ -7548,47 +7551,47 @@ const BESTIAIRE_DATA = {
       categorie: "Géant",
       nom: "Troll des montagnes",
       description:
-        "Un géant hideux né d'un énorme rocher. Il porte une armure volée et une ceinture de têtes ou de crânes tranchés.",
+        "Un géant hideux né d'un énorme rocher. Il porte une armure volée et une ceinture de têtes coupées ou de crânes.",
       motivation:
-        "Tendre une embuscade, beugler, lancer d'énormes rochers, fracasser, piétiner",
+        "brailler, fracasser, lancer de gros rochers, piétiner, prendre en embuscade",
       difficulte: 14,
       seuilMineur: 8,
       seuilMajeur: 15,
       blessure: 8,
       stress: 3,
       modAttaque: 2,
-      attaqueStandard: "Fléau à crâne : très courte, 1d8+1 phy",
+      attaqueStandard: "Fléau de crânes : très courte, 1d8+1 phy",
       experience: "Montagnes +4",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Troll peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Troll peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Armure volée",
           tag: "passive",
           texte:
-            "Compte à rebours. Quand le combat commence, activez un compte à rebours dont la valeur est égale au nombre de PJ. Quand le Troll subit des dégâts, réduisez la gravité d'un seuil, puis faites avancer le compte à rebours. Quand il arrive à terme, le Troll évolue (voir « Troll des montagnes enragé »).",
+            "Compte à rebours. Lorsque le combat commence, activez un compte à rebours avec une valeur égale au nombre de PJ. Lorsque le troll subit des dégâts, réduisez la gravité des dégâts d'un seuil, puis diminuez de 1 le compte à rebours. Quand il arrive à terme, le Troll évolue (voir « Troll des montagnes enragé »).",
         },
         {
-          nom: "Balayage de fléau",
+          nom: "Balayage au fléau",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre toutes les cibles devant le Troll à très courte portée. Les cibles contre lesquelles le Troll réussit subissent 2d8+2 dégâts physiques.",
+            "Cochez un Stress pour effectuer une attaque contre toutes les cibles situées à Très courte portée devant le troll. Celles qu'il touche subissent 2d8+2 dégâts physiques.",
         },
         {
           nom: "Troll des montagnes enragé",
           tag: "évolution",
           texte:
-            "Le Troll perd ses aptitudes « Armure volée » et « Balayage de fléau », puis gagne un bonus de +1 à sa Difficulté. De plus, il gagne l'aptitude « Double balayage » et remplace « Fléau à crâne » par l'attaque standard suivante : Coup de griffes : très courte, 1d10+3 phy",
+            "Le Troll perd ses aptitudes « Armure volée » et « Balayage au fléau », puis bénéficie d'un bonus de +1 à sa Difficulté. De plus, il gagne l'aptitude « Double balayage » et remplace « Fléau de crânes » par l'attaque standard suivante : Coup de griffes : Très courte | 1d10+3 phy.",
         },
         {
           nom: "Double balayage",
           tag: "action",
           texte:
-            "Dépensez une Peur pour vous déplacer jusqu'à courte portée et faire deux attaques standard contre une cible au Corps à corps. Si les deux attaques réussissent, additionnez les dégâts et la cible perd un Espoir.",
+            "Dépensez une Peur pour avancer à Courte portée et effectuer deux attaques standard contre une cible située à portée de mêlée. Si les deux attaques réussissent, combinez les dégâts et la cible perd un Espoir.",
         },
       ],
     },
@@ -7600,8 +7603,8 @@ const BESTIAIRE_DATA = {
       categorie: "Bête",
       nom: "Vipère",
       description:
-        "Un petit serpent qui envenime ses proies avec ses crocs articulés.",
-      motivation: "Attendre à l'affût, glisser, frapper",
+        "Un petit serpent qui injecte du venin à ses proies à l'aide de crochets articulés.",
+      motivation: "frapper, guetter, serpenter",
       difficulte: 11,
       seuilMineur: null,
       seuilMajeur: null,
@@ -7609,25 +7612,25 @@ const BESTIAIRE_DATA = {
       stress: 1,
       modAttaque: 3,
       attaqueStandard: "Morsure : mêlée, 1 phy",
-      experience: "Au ras du sol +4",
+      experience: "À terre +4",
       aptitudes: [
         {
           nom: "Sbire (4)",
           tag: "passive",
           texte:
-            "La Vipère est vaincue dès qu'elle subit des dégâts. Pour chaque tranche de 4 dégâts qu'un PJ inflige à la Vipère, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "La Vipère est vaincue dès qu'elle subit des dégâts. Pour chaque tranche de 4 dégâts infligés à la Vipère, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Venimeuse",
           tag: "passive",
           texte:
-            "Quand la Vipère réussit une attaque standard, la cible devient temporairement Envenimée. Tant qu'elle est Envenimée, la cible doit marquer un Stress chaque fois qu'elle fait un jet d'action.",
+            "Quand une Vipère réussit une attaque standard, la cible est temporairement Envenimée. Tant qu'elle est Envenimée, elle doit cocher un Stress chaque fois qu'elle fait un jet d'action.",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant toutes les Vipères à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 1 dégât physique. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant toutes les Vipères à Courte portée. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 1 dégât physique. Combinez ces dégâts.",
         },
       ],
     },
@@ -7637,10 +7640,10 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Standard",
       categorie: "Royaume",
-      nom: "Voyou ordinaire",
+      nom: "Ruffian ordinaire",
       description:
-        "Un ouvrier ou un artisan du coin que les circonstances ont poussé à s'en prendre aux autres.",
-      motivation: "Faire usage de violence, chercher sécurité et survie",
+        "Un ouvrier ou un artisan local poussé par les circonstances à s'en prendre à autrui.",
+      motivation: "rechercher la sécurité et survivre, recourir à la violence",
       difficulte: 12,
       seuilMineur: 6,
       seuilMajeur: 10,
@@ -7648,19 +7651,19 @@ const BESTIAIRE_DATA = {
       stress: 4,
       modAttaque: 0,
       attaqueStandard: "Arme improvisée : mêlée, 1d8 phy",
-      experience: "Désespéré +3",
+      experience: "Désespoir +3",
       aptitudes: [
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Voyous à courte portée de celle-ci. Les Voyous se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 1d8 dégâts physiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Ruffians à Courte portée de cette dernière. Les Ruffians s'approchent de la cible jusqu'à se trouver en Mêlée et effectuent un jet d'attaque commun. En cas de succès, ils infligent chacun 1d8 dégâts physiques. Combinez ces dégâts.",
         },
         {
           nom: "Instinct de survie",
           tag: "réaction",
           texte:
-            "Quand le Voyou marque la moitié de ses PB, lancez un d6. Sur un résultat de 4 ou plus, le Voyou fuit la scène. Sinon, vous gagnez une Peur.",
+            "Lorsque le Ruffian a coché la moitié de ses PB, lancez un d6. Sur un résultat supérieur ou égal à 4, le Ruffian fuit la scène. Sinon, vous gagnez une Peur.",
         },
       ],
     },
@@ -7670,29 +7673,29 @@ const BESTIAIRE_DATA = {
       palier: 1,
       type: "Traqueur",
       categorie: "Bête",
-      nom: "Wapiti",
-      description: "Un grand cervidé.",
-      motivation: "Bondir au loin, brouter, être en rut, sentir le danger",
+      nom: "Élan",
+      description: "Un grand cerf.",
+      motivation: "brouter, détaler, sentir le danger, se reproduire",
       difficulte: 13,
       seuilMineur: 4,
       seuilMajeur: 8,
       blessure: 3,
       stress: 2,
       modAttaque: 0,
-      attaqueStandard: "Bois : mêlée, 1d8+1 phy",
-      experience: "Sens aiguisés +3, Course +3",
+      attaqueStandard: "Ramures : mêlée, 1d8+1 phy",
+      experience: "Course +3, Sens affûtés +3",
       aptitudes: [
         {
           nom: "Coup de tête",
           tag: "passive",
           texte:
-            "Quand le Wapiti se déplace depuis courte portée ou plus loin avant de faire une attaque standard, il inflige 1d12+2 dégâts physiques au lieu de ses dégâts standard.",
+            "Lorsque l'Élan se déplace depuis une Courte portée ou une distance supérieure avant d'effectuer une attaque standard, il inflige 1d12+2 dégâts physiques au lieu de ses dégâts standard.",
         },
         {
-          nom: "Détaler",
+          nom: "Déguerpir",
           tag: "réaction",
           texte:
-            "Quand le Wapiti marque un PB ou du Stress, il doit réussir un jet de réaction (10) ou fuir la scène.",
+            "Lorsque l'Élan coche un PB ou un Stress, il doit réussir un jet de réaction (10) ou s'enfuir.",
         },
       ],
     },
@@ -7704,41 +7707,41 @@ const BESTIAIRE_DATA = {
       categorie: "Royaume extérieurs",
       nom: "Yufo",
       description:
-        "Une grande créature interdimensionnelle semblable à une méduse, qui flotte dans le flux du temps et en sort.",
+        "Une grande créature interdimensionnelle ressemblant à une méduse qui flotte au gré des flux temporels.",
       motivation:
-        "Échanger des informations sur de possibles lignes temporelles, se nourrir d'émotions exacerbées, observer depuis l'ombre",
+        "échanger des informations sur les lignes temporelles possibles, observer depuis les ombres, se nourrir de l'intensification des émotions",
       difficulte: 14,
       seuilMineur: 6,
       seuilMajeur: 10,
       blessure: 3,
       stress: 5,
       modAttaque: -3,
-      attaqueStandard: "Fouet de tentacule : très courte, 1d6+3 phy",
-      experience: "Secrets +3, Bizarrerie flottante +3",
+      attaqueStandard: "Coup de tentacule : très courte, 1d6+3 phy",
+      experience: "Curiosité flottante +3, Secrets +3",
       aptitudes: [
         {
-          nom: "Télépathe",
+          nom: "Télépathique",
           tag: "passive",
           texte:
-            "Le Yufo peut communiquer mentalement avec les créatures à très longue portée.",
+            "Le Yufo peut communiquer par la pensée avec des créatures situées jusqu'à Très longue portée.",
         },
         {
-          nom: "Coffre-fort psychique",
+          nom: "Forteresse psychique",
           tag: "passive",
           texte:
-            "Le Yufo est immunisé contre les capacités et aptitudes qui affecteraient ou altéreraient ses pensées ou émotions.",
+            "Le Yufo est immunisé contre les capacités et les effets susceptibles d'influencer ou d'altérer ses pensées ou ses émotions.",
         },
         {
-          nom: "Onde de dysfonctionnement",
+          nom: "Vague de perturbation",
           tag: "action",
           texte:
-            "Dépensez une Peur et choisissez jusqu'à trois cibles à courte portée. Chaque cible doit réussir un jet de réaction d'Instinct ou être désynchronisée de la réalité et avoir le désavantage aux jets d'Instinct jusqu'à ce qu'elle utilise une action de temps mort pour ancrer sa psyché dans le présent.",
+            "Dépensez une Peur et choisissez jusqu'à trois cibles à Courte portée. Chaque cible doit réussir un jet de réaction d'Instinct ou être désynchronisée de la réalité et être désavantagée pour ses jets d'Instinct jusqu'à ce qu'elle utilise un acte de pause pour ancrer son esprit dans le présent.",
         },
         {
           nom: "Corrosion temporelle",
           tag: "réaction",
           texte:
-            "Quand le Yufo réussit une attaque standard, vous pouvez marquer un Stress pour que le Yufo excrète un acide entropique par sa peau, donnant à la cible une pénalité de -2 à ses seuils de dégâts jusqu'à ce qu'elle utilise une action de temps mort pour réparer son armure.",
+            "Lorsque le Yufo réussit une attaque standard, vous pouvez cocher un Stress pour que sa peau sécrète un acide entropique. La cible subit alors un malus de −2 à ses seuils de dégâts jusqu'à ce qu'elle utilise un acte de pause pour réparer son armure.",
         },
       ],
     },
@@ -7748,48 +7751,48 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Solo",
       categorie: "Guahalan",
-      nom: "Alebrujo guahalan",
+      nom: "Guahalan (alebrujo)",
       description:
-        "Une énorme bête chimérique et colorée, formée de nombreux animaux.",
-      motivation: "Détruire, ne faire aucun quartier, ravager",
+        "Une énorme bête chimérique et colorée, composée de nombreux animaux.",
+      motivation: "détruire, pas de quartier, ravager",
       difficulte: 14,
       seuilMineur: 13,
       seuilMajeur: 26,
       blessure: 6,
       stress: 5,
       modAttaque: 3,
-      attaqueStandard: "Crocs et griffes : très courte, 2d10+4 mag",
+      attaqueStandard: "Dents et griffes : très courte, 2d10+4 mag",
       experience: "Brutal +2, Rapide +2",
       aptitudes: [
         {
           nom: "La bête déchaînée",
           tag: "passive",
           texte:
-            "L'Alebrujo gagne un bonus aux jets de dégâts égal au nombre de Peur que vous avez.",
+            "L'Alébrujo bénéficie d'un bonus aux jets de dégâts égal au nombre de Peurs que vous possédez.",
         },
         {
           nom: "Sacrifice guahalan",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que l'Alebrujo dévore un Sbire à très courte portée, puis efface un PB ou un Stress.",
+            "Dépensez une Peur pour que l'Alébrujo dévore un Sbire situé jusqu'à Très courte portée, puis effacez un PB ou un Stress.",
         },
         {
-          nom: "Hurlement des Guahala",
+          nom: "Hurlement du guahala",
           tag: "action",
           texte:
-            "Marquez un Stress pour que l'Alebrujo pousse un hurlement. Chaque PJ à longue portée doit réussir un jet de réaction de Présence ou devenir temporairement Paniqué. Tant qu'il est Paniqué, un PJ doit marquer un Stress quand il prend la mise en avant.",
+            "Cochez un Stress pour que l'Alébrujo pousse un hurlement. Chaque PJ jusqu'à Longue portée doit réussir un jet de réaction de Présence ou être temporairement Paniqué. Tant qu'il est Paniqué, un PJ coche un Stress quand il est mis en avant.",
         },
         {
-          nom: "Déchirer et lacérer",
+          nom: "Déchirer et arracher",
           tag: "action",
           texte:
-            "Dépensez une Peur pour faire une attaque standard avec avantage. En cas de succès, vous pouvez marquer un Stress pour faire une autre attaque standard contre une cible supplémentaire à portée. Vous pouvez continuer à marquer du Stress pour faire des attaques supplémentaires jusqu'à ce que l'Alebrujo rate un jet d'attaque.",
+            "Dépensez une Peur pour effectuer une attaque standard avec avantage. Sur un succès, vous pouvez cocher un Stress pour effectuer une autre attaque standard contre une cible supplémentaire se trouvant à portée. Vous pouvez continuer à cocher du Stress pour effectuer des attaques supplémentaires jusqu'à ce que l'Alébrujo rate un jet d'attaque.",
         },
         {
           nom: "Spectacle brutal",
           tag: "réaction",
           texte:
-            "Quand l'Alebrujo inflige des dégâts Grave, vous pouvez dépenser une Peur pour forcer toutes les cibles à courte portée à marquer un Stress.",
+            "Lorsque l'Alébrujo inflige des dégâts Graves, vous pouvez dépenser une Peur pour forcer toutes les cibles situées jusqu'à Courte portée à cocher un Stress.",
         },
       ],
     },
@@ -7799,37 +7802,37 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Meneur",
       categorie: "Guerrier",
-      nom: "Chef berserker",
+      nom: "Berserk (alpha)",
       description:
-        "Un chef de guerre vétéran qui boit des élixirs magiques pour se transformer en bête et mener sa meute à la chasse.",
+        "Un commandant chevronné qui avale des élixirs magiques pour se transformer en être bestial et mener ses compagnons de meute à la chasse.",
       motivation:
-        "Embrasser le changement, hurler à la lune, mener la meute, traquer les ennemis",
+        "accepter le changement, hurler à la lune, mener la meute, renverser les ennemis",
       difficulte: 14,
       seuilMineur: 13,
       seuilMajeur: 26,
       blessure: 6,
       stress: 4,
       modAttaque: 3,
-      attaqueStandard: "Crocs et griffes : mêlée, 2d10+2 phy",
-      experience: "Chasse +3, Sens aiguisés +2",
+      attaqueStandard: "Dents et griffes : mêlée, 2d10+2 phy",
+      experience: "Chasse +3, Sens affûtés +2",
       aptitudes: [
         {
           nom: "Furie de la meute",
           tag: "passive",
           texte:
-            "L'Alpha gagne un bonus de +1 à ses jets d'attaque pour chaque allié à très courte portée de la cible de son attaque.",
+            "L'Alpha bénéficie d'un bonus de +1 à ses jets d'attaque pour chaque allié se trouvant jusqu'à Très courte portée de sa cible.",
         },
         {
-          nom: "Aboiement à la lune",
+          nom: "Aboyer à la lune",
           tag: "action",
           texte:
-            "Une fois par scène, dépensez une Peur pour que chaque allié à courte portée de l'Alpha efface un PB et un Stress.",
+            "Une fois par scène, dépensez une Peur pour que chaque allié se trouvant jusqu'à Courte portée de l'Alpha efface un PB et un Stress.",
         },
         {
-          nom: "Rage berserker",
+          nom: "Rage du berserk",
           tag: "réaction",
           texte:
-            "La première fois dans une scène que l'Alpha marque son dernier Stress, il gagne un bonus de +6 à ses jets de dégâts.",
+            "La première fois dans une scène où l'Alpha coche son dernier Stress, il bénéficie d'un bonus de +6 aux jets de dégâts.",
         },
       ],
     },
@@ -7839,11 +7842,11 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Traqueur",
       categorie: "Esprit",
-      nom: "Banshee",
+      nom: "Banshie",
       description:
-        "Un esprit féerique corrompu qui hante la nuit sous la forme d'un spectre longiligne vêtu d'une robe de gaze lumineuse.",
+        "Un esprit féerique corrompu qui hante la nuit sous la forme d'un spectre élancé vêtu d'une robe vaporeuse et lumineuse.",
       motivation:
-        "Surgir d'objets solides, effrayer à mort, pleurer la vie et la beauté perdues, hurler lugubrement",
+        "faire mourir de peur, hurler sinistrement, prendre en embuscade depuis l'intérieur d'objets solides, se lamenter de la vie et de la beauté perdues",
       difficulte: 14,
       seuilMineur: 9,
       seuilMajeur: 18,
@@ -7851,31 +7854,31 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 2,
       attaqueStandard: "Ongles : mêlée, 2d6+1 mag",
-      experience: "Vaniteuse +3, Courroucée +3",
+      experience: "Orgueil +3, Colérique +3",
       aptitudes: [
         {
-          nom: "Spectre",
+          nom: "Ectoplasme",
           tag: "passive",
           texte:
-            "La Banshee a une résistance aux dégâts physiques. Marquez un Stress pour vous déplacer jusqu'à courte portée à travers des objets solides.",
+            "La Banshie est résistante aux dégâts physiques. Cochez un Stress pour avancer à Courte portée à travers des objets solides.",
         },
         {
-          nom: "Terrifiante",
+          nom: "Terrifiant",
           tag: "passive",
           texte:
-            "Quand la Banshee réussit une attaque, tous les PJ à courte portée perdent un Espoir et vous gagnez une Peur.",
+            "Lorsque la Banshie réussit une attaque, tous les PJ à Courte portée perdent un Espoir et vous gagnez une Peur.",
         },
         {
-          nom: "Coup de frayeur",
+          nom: "Tactique effrayante",
           tag: "action",
           texte:
-            "Jusqu'à trois fois par scène, dépensez une Peur pour que la Banshee se téléporte jusqu'à très longue portée et effraie un PJ au Corps à corps. Le PJ marque 1d4 Stress. Si cela lui fait marquer des PB, il perd aussi un Espoir.",
+            "Jusqu'à trois fois par scène, dépensez une Peur pour que la Banshie se téléporte jusqu'à Très longue portée et effraie un PJ se trouvant en Mêlée. Le PJ coche 1d4 Stress. Si cela le contraint à cocher des PB, il perd aussi un Espoir.",
         },
         {
-          nom: "Lamentation du désespoir",
+          nom: "Plainte de désespoir",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Banshee pousse un cri funèbre de douleur et d'angoisse. Chaque PJ à courte portée doit faire un jet de réaction de Présence. Les cibles qui réussissent subissent 1d12+1 dégâts magiques. Celles qui échouent subissent le double des dégâts et sont repoussées à courte portée.",
+            "Cochez un Stress pour que la Banshie pousse une plainte lugubre de douleur et d'angoisse. Tous les PJ jusqu'à Courte portée doivent faire un jet de réaction de Présence. Les cibles qui réussissent subissent 1d12+1 dégâts magiques. Celles qui échouent subissent le double des dégâts et sont repoussées à Courte portée.",
         },
       ],
     },
@@ -7887,29 +7890,29 @@ const BESTIAIRE_DATA = {
       categorie: "Monstre",
       nom: "Basilic",
       description:
-        "Un lézard monstrueux à six pattes, à la tête de vautour, à l'échine hérissée de pointes et au regard pétrifiant.",
+        "Un varan à six pattes doté d'une tête de vautour, d'une colonne vertébrale hérissée de pointes et d'un regard pétrifiant.",
       motivation:
-        "Se mouvoir lentement et sûrement, savourer les proies pétrifiées, changer tout le monde en pierre, observer et attendre",
+        "avancer lentement et sûrement, observer et attendre, savourer les proies pétrifiées, transformer tout le monde en pierre",
       difficulte: 14,
       seuilMineur: 8,
       seuilMajeur: 19,
       blessure: 4,
       stress: 4,
       modAttaque: 1,
-      attaqueStandard: "Mâchoires et griffes : mêlée, 2d6+4 phy",
+      attaqueStandard: "Mâchoires & griffes : mêlée, 2d6+4 phy",
       experience: null,
       aptitudes: [
         {
           nom: "Pétrifier",
           tag: "action",
           texte:
-            "Dépensez une Peur pour forcer un PJ à longue portée à faire un jet de réaction d'Instinct. En cas de succès, la cible marque un Stress. En cas d'échec, la cible devient Raide. Si la cible est déjà Raide, elle devient Pétrifiée. Tant qu'il est Raide, le PJ doit marquer un Stress chaque fois qu'il agit, jusqu'à ce qu'il prenne un repos ou que le Basilic soit vaincu. Tant qu'il est Pétrifié, le PJ ne peut pas agir. L'état Pétrifié ne peut être levé qu'en appliquant de la salive de Basilic sur la cible.",
+            "Dépenser une Peur pour forcer un PJ situé jusqu'à Longue portée à effectuer un jet de réaction d'Instinct. Sur un succès, il doit cocher un Stress. En cas d'échec, il est Figé. Si la cible est déjà Figée, elle est désormais Pétrifiée. Tant qu'il est Figé, le PJ doit cocher un Stress chaque fois qu'il agit, jusqu'à ce qu'il prenne un repos ou que le Basilic soit vaincu. Tant qu'il est Pétrifié, le PJ ne peut pas agir. L'état Pétrifié ne peut être effacé qu'en badigeonnant la cible de salive de Basilic.",
         },
         {
-          nom: "CROUNCH !",
+          nom: "Glurb !",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Basilic broie un PJ Pétrifié au Corps à corps. La cible doit faire une action de mort.",
+            "Cochez un Stress pour que le Basilic dévore un PJ Pétrifié en Mêlée. La cible doit faire un acte de mort. 2 À 4)",
         },
       ],
     },
@@ -7919,30 +7922,30 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Solo",
       categorie: "Monstre",
-      nom: "Béhémoth requin terrestre",
+      nom: "Requin terrestre béhémoth",
       description:
-        "Un requin terrestre qui a vécu assez longtemps pour devenir une monstruosité fouisseuse à la peau d'acier et aux dents tranchantes comme des rasoirs.",
-      motivation: "Mordre, creuser, jaillir du sol",
+        "Un Requin terrestre qui a vécu assez longtemps pour devenir une énorme monstruosité souterraine dotée d'une peau dure comme l'acier et de dents acérées comme des lames de rasoir.",
+      motivation: "mordre, creuser, jaillir du sol",
       difficulte: 15,
       seuilMineur: 15,
       seuilMajeur: 28,
       blessure: 10,
       stress: 4,
       modAttaque: 2,
-      attaqueStandard: "Morsure : très courte, 2d12+6 phy",
-      experience: "Souterrain +4, Assoiffé de sang +3",
+      attaqueStandard: "Gueule de dents acérées : très courte, 2d12+6 phy",
+      experience: "Sous terre +4, Sanguinaire +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Béhémoth peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Béhémoth peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
-          nom: "Plongeur des profondeurs",
+          nom: "Fouisseur profond",
           tag: "passive",
           texte:
-            "Le Béhémoth peut se déplacer dans le sol aussi facilement qu'à la surface. Quand il se déplace, il peut choisir de s'enfouir ou de remonter à la surface. Tant qu'il est sous terre, le Béhémoth est immunisé contre les dégâts mais ne peut pas attaquer.",
+            "Le Béhémoth peut se déplacer sous terre aussi facilement que sur la terre ferme. Lorsqu'il se déplace, il peut choisir de s'enfouir ou de remonter à la surface. Lorsqu'il est sous terre, le Béhémoth est immunisé contre tous les dégâts, mais il ne peut pas attaquer.",
         },
         {
           nom: "Peau d'acier",
@@ -7951,10 +7954,10 @@ const BESTIAIRE_DATA = {
             "Tous les dégâts infligés au Béhémoth sont réduits d'un seuil.",
         },
         {
-          nom: "Éruption puissante",
+          nom: "Éruption violente",
           tag: "action",
           texte:
-            "Le Béhémoth jaillit du sol, forçant chaque PJ à très courte portée à réussir un jet de réaction d'Agilité ou être renversé, devenant Vulnérable jusqu'à ce qu'il fasse un jet d'action. Pour chaque PJ rendu Vulnérable ainsi, vous gagnez une Peur.",
+            "Le Béhémoth jaillit du sol, obligeant chaque PJ à Très courte portée à réussir un jet de réaction d'Agilité ou être renversé et Vulnérable jusqu'à ce qu'il effectue un jet d'action. Pour chaque PJ rendu ainsi Vulnérable, vous gagnez une Peur.",
         },
       ],
     },
@@ -7964,40 +7967,41 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Sbire",
       categorie: "Guahalan",
-      nom: "Bête spirituelle guahalan",
-      description: "Un esprit aux couleurs vives, sous la forme d'un animal.",
-      motivation: "Protéger, se sacrifier, encercler",
+      nom: "Guahalan (bête spirituelle)",
+      description: "Un esprit aux couleurs vives qui a la forme d'un animal.",
+      motivation: "encercler, protéger, sacrifier",
       difficulte: 13,
       seuilMineur: null,
       seuilMajeur: null,
       blessure: 1,
       stress: 2,
       modAttaque: 1,
-      attaqueStandard: "Morsure et griffes : mêlée, 5 mag",
+      attaqueStandard: "Morsure & griffes : mêlée, 5 mag",
       experience: null,
       aptitudes: [
         {
           nom: "Sbire (5)",
           tag: "passive",
           texte:
-            "La Bête spirituelle est vaincue dès que elle subit des dégâts. Pour chaque tranche de 5 dégâts qu'un PJ inflige à la Bête spirituelle, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "La Bête spirituelle est vaincue dès qu'elle subit des dégâts. Pour chaque tranche de 5 dégâts infligés à la Bête spirituelle, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Forme éthérée",
           tag: "passive",
-          texte: "La Bête spirituelle a une résistance aux dégâts physiques.",
+          texte:
+            "La Bête spirituelle bénéficie d'une résistance aux dégâts physiques.",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Bêtes spirituelles guahalan à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 5 dégâts magiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant toutes les Bêtes spirituelles guahalanes à Courte portée d'elle. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacune inflige 5 dégâts magiques. Combinez ces dégâts.",
         },
         {
           nom: "Bombe bestiale",
           tag: "réaction",
           texte:
-            "Quand la Bête spirituelle est vaincue, elle explose en une flamme blanche et inflige 5 dégâts magiques aux créatures au Corps à corps.",
+            "Lorsqu'une Bête spirituelle est vaincue, elle explose dans une flamme blanche et inflige 5 dégâts magiques aux créatures en Mêlée.",
         },
       ],
     },
@@ -8007,48 +8011,48 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Solo",
       categorie: "Momie",
-      nom: "Momie panthère",
+      nom: "Inhumé (bête féline)",
       description:
-        "Un grand squelette humanoïde mort-vivant à tête de crâne de panthère.",
-      motivation: "Charger, déchiqueter, terrifier",
+        "Un grand squelette humanoïde mort-vivant dont la tête est un crâne de panthère.",
+      motivation: "attaquer rapidement, déchiqueter, terrifier",
       difficulte: 15,
       seuilMineur: 12,
       seuilMajeur: 23,
       blessure: 7,
       stress: 3,
       modAttaque: 2,
-      attaqueStandard: "Griffes-rasoirs : très courte, 2d12+2 phy",
-      experience: "Sauvage +2",
+      attaqueStandard: "Griffes acérées : très courte, 2d12+2 phy",
+      experience: "Féroce +2",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "La Bête-chat peut être mise en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour la mettre en avant.",
+            "La Bête féline peut être mise en avant jusqu'à 3 fois par tour de MJ. Vous devez dépenser de la Peur normalement pour la mettre en avant.",
         },
         {
           nom: "Frappe sanglante",
           tag: "passive",
           texte:
-            "Un PJ qui marque 3 PB ou plus à cause d'une attaque de la Bête-chat doit marquer 1 PB supplémentaire.",
+            "Un PJ qui coche au moins 3 PB à cause d'une attaque de la Bête féline doit cocher un PB de plus.",
         },
         {
-          nom: "Miaulement strident",
+          nom: "Feulement strident",
           tag: "action",
           texte:
-            "Marquez un Stress pour forcer chaque PJ à longue portée de la Bête-chat à faire un jet de réaction de Présence. Les cibles qui échouent deviennent Ébranlées jusqu'à ce qu'elles fassent un jet avec Espoir. Quand la Bête-chat réussit une attaque contre un PJ Ébranlé, lancez les dégâts deux fois et gardez le meilleur résultat, puis retirez l'état Ébranlé de la cible.",
+            "Cochez un Stress pour obliger chacun des PJ jusqu'à Longue portée de la Bête féline à effectuer un jet de réaction de Présence. Les cibles qui échouent sont Ébranlées jusqu'à ce qu'elles effectuent un jet avec Espoir. Lorsque la Bête féline réussit une attaque contre un PJ Ébranlé, lancez deux fois le dé de dégâts et conservez le meilleur résultat, puis effacez l'état Ébranlé de la cible.",
         },
         {
           nom: "Moi seul",
           tag: "réaction",
           texte:
-            "Quand la Bête-chat apparaît pour la première fois, vous pouvez choisir de lui faire absorber l'essence de ses alliés. Vainquez immédiatement n'importe quel nombre d'alliés sur le champ de bataille et gagnez une Peur pour chaque allié ainsi vaincu.",
+            "Lorsque la Bête féline apparaît pour la première fois, vous pouvez choisir de lui faire absorber l'essence de ses alliés. Éliminez immédiatement autant d'alliés que vous le souhaitez sur le champ de bataille, et gagnez une Peur pour chaque allié éliminé de cette manière.",
         },
         {
-          nom: "Représailles vicieuses",
+          nom: "Représailles féroces",
           tag: "réaction",
           texte:
-            "Quand la Bête-chat subit des dégâts d'une attaque faite par un PJ à très courte portée, vous pouvez marquer un Stress pour faire une attaque standard contre ce PJ.",
+            "Lorsque la Bête féline subit des dégâts à cause d'une attaque d'un PJ situé jusqu'à Très courte portée, vous pouvez cocher un Stress pour effectuer une attaque standard contre ce PJ.",
         },
       ],
     },
@@ -8058,10 +8062,10 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Cogneur",
       categorie: "Artificielle",
-      nom: "Cabane à pattes de poulet",
+      nom: "Cabane aux pattes de poulet",
       description:
-        "Une haute cabane en bois qui se déplace sur d'immenses pattes de poulet.",
-      motivation: "Griffer, protéger son maître, courir et sauter, piétiner",
+        "Une grande cabane en bois qui se déplace sur des pattes de poulet géantes.",
+      motivation: "courir et sauter, griffer, piétiner, protéger le maître",
       difficulte: 16,
       seuilMineur: 14,
       seuilMajeur: 27,
@@ -8072,22 +8076,22 @@ const BESTIAIRE_DATA = {
       experience: "Forêts +2",
       aptitudes: [
         {
-          nom: "Rapide",
+          nom: "Véloce",
           tag: "passive",
           texte:
-            "La Cabane peut se déplacer jusqu'à longue portée quand elle est mise en avant.",
+            "La Cabane peut se déplacer jusqu'à Longue portée lorsqu'elle est mise en avant.",
         },
         {
           nom: "Double frappe",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire deux attaques standard. Si les deux attaques réussissent contre la même cible, additionnez les dégâts.",
+            "Cochez un Stress pour effectuer deux attaques standard. Si les deux attaques touchent une même cible, leurs dégâts s'additionnent.",
         },
         {
-          nom: "Clouer",
+          nom: "Immobiliser",
           tag: "réaction",
           texte:
-            "Quand la Cabane réussit une attaque standard, vous pouvez marquer un Stress pour Entraver temporairement la cible. La Cabane traîne la cible Bloquée quand elle se déplace.",
+            "Quand la Cabane réussit une attaque standard, vous pouvez cocher un Stress pour Bloquer temporairement la cible. Quand elle se déplace, la Cabane traîne la cible Bloquée avec elle.",
         },
       ],
     },
@@ -8097,9 +8101,9 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Soutien",
       categorie: "Guahalan",
-      nom: "Chantre d'esprits guahalan",
-      description: "Un invocateur métamorphe aux traits animaux.",
-      motivation: "Conjurer, renforcer, invoquer",
+      nom: "Guahalan (chante-esprit)",
+      description: "Un invocateur métamorphe, doté de traits bestiaux.",
+      motivation: "abjurer, invoquer, renforcer",
       difficulte: 14,
       seuilMineur: 9,
       seuilMajeur: 18,
@@ -8107,31 +8111,31 @@ const BESTIAIRE_DATA = {
       stress: 6,
       modAttaque: 2,
       attaqueStandard: "Flamme spirituelle : courte, 2d6+4 mag",
-      experience: "Rituel +3, Histoire ancienne +2",
+      experience: "Rituel +3, Histoire antique +2",
       aptitudes: [
         {
           nom: "Libérer la bête",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Chantre adopte une forme plus bestiale. Sous cette forme, il gagne un bonus aux jets d'attaque et de dégâts égal au nombre de Stress il a marqués. De plus, il peut se déplacer jusqu'à longue portée au lieu de courte portée avant d'agir.",
+            "Dépensez une Peur pour que le Chante-esprit prenne une forme bestiale. Sous cette forme, il bénéficie d'un bonus aux jets d'attaque et de dégâts égal au nombre de Stress qu'il a coché. De plus, il peut se déplacer jusqu'à Longue portée au lieu de Courte portée avant d'effectuer une action.",
         },
         {
-          nom: "Appel des bêtes",
+          nom: "Invocateur des bêtes",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Chantre invoque 2d4 Bêtes spirituelles guahalan à très courte portée et en mette une immédiatement en avant.",
+            "Dépensez une Peur pour que le Chante-esprit invoque 2d4 Bêtes spirituelles guahalanes à Très courte portée et mettez-en immédiatement une en avant.",
         },
         {
-          nom: "Rage des esprits",
+          nom: "Fureur des esprits",
           tag: "action",
           texte:
-            "Marquez un Stress pour mettre en avant n'importe quel nombre de Bêtes spirituelles guahalan à très courte portée. Chacune se déplace au Corps à corps du PJ le plus proche et fait une attaque standard. Si des attaques réussissent contre la même cible, additionnez leurs dégâts.",
+            "Cochez un Stress pour mettre en avant un nombre quelconque de Bêtes spirituelles guahalanes à Très courte portée. Chacune d'elles se déplace à portée de Mêlée du PJ le plus proche et effectue une attaque standard. Si plusieurs attaques touchent une même cible, leurs dégâts s'additionnent.",
         },
         {
           nom: "Sacrifice spirituel",
           tag: "réaction",
           texte:
-            "Quand le Chantre devrait subir des dégâts alors qu'il est à très courte portée d'une Bête spirituelle guahalan, vous pouvez dépenser une Peur pour sacrifier la Bête spirituelle et annuler les dégâts.",
+            "Lorsque le Chante-esprit subit des dégâts alors qu'il est à Très courte portée d'une Bête spirituelle guahalane, vous pouvez dépenser une Peur pour sacrifier la Bête spirituelle et annuler les dégâts.",
         },
       ],
     },
@@ -8141,37 +8145,37 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Cogneur",
       categorie: "Millitaire",
-      nom: "Chevalier-dragon",
+      nom: "Chevalier dragon",
       description:
-        "Un chevalier vêtu d'une armure en écailles de dragon et coiffé d'un heaume en forme de tête de dragon.",
+        "Un chevalier revêtu d'une armure de plates draconique et coiffé d'un casque en forme de tête de dragon.",
       motivation:
-        "Exploiter une ouverture, prendre de la distance, déséquilibrer les ennemis, frapper d'en haut",
+        "déséquilibrer les adversaires, frapper depuis les hauteurs, prendre de la distance, profiter d'une ouverture",
       difficulte: 15,
       seuilMineur: 15,
       seuilMajeur: 30,
       blessure: 5,
       stress: 3,
       modAttaque: 2,
-      attaqueStandard: "Lance : très courte, 2d12+3 phy",
+      attaqueStandard: "Lance d'arçon : très courte, 2d12+3 phy",
       experience: "Joutes +2",
       aptitudes: [
         {
-          nom: "Position dominante",
+          nom: "Position surélevée",
           tag: "passive",
           texte:
-            "Le Chevalier a l'avantage sur les attaques faites contre des cibles en contrebas.",
+            "Le chevalier bénéficie d'un avantage lors des attaques menées contre des cibles situées en contrebas.",
         },
         {
           nom: "Frappe bondissante",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Chevalier bondisse au Corps à corps d'une cible à longue portée et fasse une attaque standard contre elle. En cas de succès, l'attaque inflige 1d12 dégâts supplémentaires et la cible doit marquer un emplacement d'Armure sans en recevoir les bénéfices (elle peut tout de même utiliser son armure pour réduire les dégâts).",
+            "Cochez un Stress pour que le Chevalier bondisse à portée de Mêlée d'une cible située jusqu'à Longue portée et effectue une attaque contre elle. Sur un succès, la cible subit 1d12 dégâts physiques supplémentaires. Elle doit également cocher un Emplacement d'armure sans bénéficier de son effet (elle peut tout de même en cocher un autre pour réduire les dégâts).",
         },
         {
-          nom: "Retour en force",
+          nom: "Réplique",
           tag: "réaction",
           texte:
-            "Quand le Chevalier échoue à une attaque standard, vous pouvez dépenser une Peur pour relancer l'attaque avec avantage.",
+            "Lorsque le Chevalier rate une attaque standard, vous pouvez dépenser une Peur pour relancer l'attaque avec un avantage.",
         },
       ],
     },
@@ -8181,31 +8185,31 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Traqueur",
       categorie: "Bête",
-      nom: "Chien illusoire",
+      nom: "Chien miroir",
       description:
-        "Un vicieux canidé magique aux yeux brillants et à deux queues barbelées en forme de fouet. Il déconcerte ses ennemis en conjurant un double illusoire de lui-même.",
+        "Un canidé magique féroce aux yeux brillants et doté de deux queues barbelées, semblables à des fouets. Il sème la confusion chez ses adversaires en créant un double illusoire de lui-même.",
       motivation:
-        "Tendre une embuscade à sa proie, tuer pour le plaisir, jouer avec sa nourriture, tromper et duper",
+        "jouer avec la nourriture, prendre une proie en embuscade, ruser et tromper, tuer pour le plaisir",
       difficulte: 14,
       seuilMineur: 9,
       seuilMajeur: 17,
       blessure: 4,
       stress: 5,
       modAttaque: 3,
-      attaqueStandard: "Fouet barbelé : très courte, 2d8+2 phy",
+      attaqueStandard: "Coup de queue barbelée : très courte, 2d8+2 phy",
       experience: "Ombres +3",
       aptitudes: [
         {
           nom: "Bête clignotante",
           tag: "passive",
           texte:
-            "Quand le combat commence, placez un double à courte portée du Chien-sosie. Le Chien-sosie occupe à la fois sa place et celle de son double. Le double peut se déplacer quand le Chien-sosie est mis en avant, et le Chien-sosie peut cibler des ennemis avec ses attaques comme s'il se trouvait à la place de son double. Quand le Chien-sosie ou son double est attaqué, l'attaquant lance un d6. Sur un résultat pair, il cible le Chien-sosie. Sur un résultat impair, il cible le double et l'attaque échoue. Si une attaque réussit contre le Chien-sosie, le double est dissipé jusqu'à ce que vous dépensiez une Peur pour le conjurer de nouveau.",
+            "Au début du combat, placez jusqu'à Courte portée un double du Chien miroir. Le Chien miroir occupe à la fois son espace et celui de son double. Le double peut se déplacer lorsque le Chien miroir est mis en avant, et ce dernier peut cibler des ennemis avec ses attaques comme s'il se trouvait à la place de son double. Lorsque le Chien miroir ou son double est attaqué, l'attaquant lance un d6. Sur un résultat pair, il cible le Chien miroir. Sur un résultat impair, il cible son double et l'attaque échoue. Si une attaque réussit contre le Chien miroir, le double disparaît jusqu'à ce que vous dépensiez une Peur pour le faire réapparaître.",
         },
         {
           nom: "Double frappe",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire deux attaques standard. Si les deux attaques réussissent contre la même cible, additionnez les dégâts.",
+            "Cochez un Stress pour effectuer deux attaques standard, Si les deux attaques touchent une même cible, leurs dégâts s'additionnent.",
         },
       ],
     },
@@ -8217,28 +8221,28 @@ const BESTIAIRE_DATA = {
       categorie: "Bête",
       nom: "Éléphant",
       description:
-        "Un énorme pachyderme aux grandes oreilles et à la trompe préhensile.",
-      motivation: "Manger de la végétation, protéger le troupeau, socialiser",
+        "Un énorme pachyderme doté de grandes oreilles et d'une trompe préhensile.",
+      motivation: "protéger le troupeau, se nourrir de végétaux, socialiser",
       difficulte: 15,
       seuilMineur: 14,
       seuilMajeur: 28,
       blessure: 6,
       stress: 3,
       modAttaque: 3,
-      attaqueStandard: "Pieds et défenses : très courte, 2d12 phy",
-      experience: "Énorme +2, N'oublie jamais +2",
+      attaqueStandard: "Pattes et défenses : très courte, 2d12 phy",
+      experience: "Gigantesque +2, N'oublie jamais +2",
       aptitudes: [
         {
-          nom: "Piétinement",
+          nom: "Piétiner",
           tag: "action",
           texte:
-            "Marquez un Stress pour que l'Éléphant charge en ligne droite jusqu'à longue portée. Chaque cible sur son chemin doit réussir un jet de réaction d'Agilité ou subir 2d10+3 dégâts physiques.",
+            "Dépensez une Peur pour que l'Éléphant charge en ligne droite jusqu'à Longue portée. Chaque cible sur sa trajectoire doit effectuer un jet de réaction d'Agilité ou subir 2d10+3 dégâts physiques.",
         },
         {
-          nom: "Projection",
+          nom: "Projeter",
           tag: "réaction",
           texte:
-            "Quand l'Éléphant réussit une attaque standard, vous pouvez dépenser une Peur pour qu'il projette la cible à un autre endroit à courte portée et lui inflige 1d12 dégâts supplémentaires.",
+            "Lorsque l'Éléphant réussit une attaque standard, vous pouvez dépenser une Peur pour qu'il projette la cible vers un autre emplacement jusqu'à Courte portée et lui inflige 1d12 points de dégâts supplémentaires.",
         },
       ],
     },
@@ -8250,28 +8254,28 @@ const BESTIAIRE_DATA = {
       categorie: "Artificielle",
       nom: "Épouvantail",
       description:
-        "Un fagot de paille ligoté en forme humanoïde, vêtu de haillons et animé par une âme prisonnière.",
-      motivation: "Se reconstituer, griffer et lacérer",
+        "Une botte de paille façonnée en forme humaine, vêtue de haillons et animée par une âme emprisonnée.",
+      motivation: "griffer et lacérer, se reconstituer",
       difficulte: 15,
       seuilMineur: 7,
       seuilMajeur: 15,
       blessure: 4,
       stress: 3,
       modAttaque: 1,
-      attaqueStandard: "Faucille : mêlée, 2d6+1 phy",
-      experience: "Oiseaux +2, Champs +2",
+      attaqueStandard: "Faux : mêlée, 2d6+1 phy",
+      experience: "Champs +2, Oiseaux +2",
       aptitudes: [
         {
           nom: "Fait de paille",
           tag: "passive",
           texte:
-            "L'Épouvantail a une résistance aux dégâts physiques mais subit le double des dégâts du feu.",
+            "L'Épouvantail est résistant aux dégâts physiques, mais le feu lui inflige le double des dégâts.",
         },
         {
-          nom: "Vision de terreur",
+          nom: "Vision terrifiante",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que l'Épouvantail plonge son regard dans celui d'un PJ à très courte portée, lui infligeant 2d8 dégâts magiques et le rendant Vulnérable jusqu'à ce qu'il fasse un jet avec Espoir.",
+            "Dépensez une Peur pour que l'Épouvantail fixe du regard un PJ situé à Très courte portée, lui infligeant 2d8 dégâts magiques et le rendant Vulnérable jusqu'à ce qu'il effectue un jet avec Espoir.",
         },
       ],
     },
@@ -8281,31 +8285,31 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Standard",
       categorie: "Momie",
-      nom: "Garde d'élite Momie",
+      nom: "Inhumé (garde d'élite)",
       description:
-        "Un soldat d'élite mort-vivant enterré avec son impératrice pour défendre la tombe contre le vol et la profanation.",
+        "Un soldat mort-vivant d'élite enterré aux côtés de son impératrice pour protéger le tombeau contre le pillage et la profanation.",
       motivation:
-        "Se mettre en formation, protéger l'impératrice, frapper à l'unisson",
+        "frapper de concert, protéger l'impératrice, se mettre en formation",
       difficulte: 15,
       seuilMineur: 9,
       seuilMajeur: 18,
       blessure: 4,
       stress: 3,
       modAttaque: 2,
-      attaqueStandard: "Lame courbe : mêlée, 2d10+2 phy",
+      attaqueStandard: "Lame incurvée : mêlée, 2d10+2 phy",
       experience: "Soldat +3",
       aptitudes: [
         {
           nom: "Formation de combat",
           tag: "passive",
           texte:
-            "Le Garde gagne un bonus de +1 à sa Difficulté pour chaque allié à très courte portée.",
+            "Le Garde bénéficie d'un bonus de +1 à sa Difficulté pour chaque allié se trouvant jusqu'à Très courte portée.",
         },
         {
           nom: "Javelot",
           tag: "action",
           texte:
-            "Faites une attaque contre une cible à très longue portée. En cas de succès, infligez 2d6+2 dégâts physiques.",
+            "Effectuez une attaque contre une cible jusqu'à Très longue portée. Sur un succès, vous infligez 2d6+2 dégâts physiques.",
         },
       ],
     },
@@ -8315,11 +8319,11 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Distant",
       categorie: "Millitaire",
-      nom: "Garde centaure",
+      nom: "Centaure gardien",
       description:
-        "Un gardien mi-humain, mi-cheval qui patrouille aux frontières de terres idylliques épargnées par la civilisation.",
+        "Un gardien mi-homme, mi-cheval qui patrouille aux confins de contrées idylliques, épargnées par la civilisation.",
       motivation:
-        "Vivre en harmonie avec la nature, protéger la nature sauvage, user de mobilité et de distance pour chasser les intrus",
+        "vivre en harmonie avec la nature, protéger la nature sauvage, tirer parti de la mobilité et de la distance pour repousser les intrus",
       difficulte: 14,
       seuilMineur: 10,
       seuilMajeur: 19,
@@ -8330,28 +8334,28 @@ const BESTIAIRE_DATA = {
       experience: "Nature +2, Philosophie +2",
       aptitudes: [
         {
-          nom: "Manœuvre de flanc",
+          nom: "Manœuvre de prise en tenaille",
           tag: "passive",
           texte:
-            "Quand le Gardien fait une attaque standard contre une cible au Corps à corps d'un ou plusieurs alliés du Gardien, il gagne un bonus de +2 au jet d'attaque.",
+            "Lorsque le Gardien effectue une attaque standard contre une cible en Mêlée avec un ou plusieurs de ses alliés, il bénéficie d'un bonus de +2 au jet d'attaque.",
         },
         {
           nom: "Œil du sage",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard. Le Gardien a l'avantage au jet d'attaque et réussit de manière critique sur un résultat de 19-20.",
+            "Cochez un Stress pour effectuer une attaque standard. Le Gardien a un avantage lors du jet d'attaque et obtient un coup critique sur un résultat de 19 à 20.",
         },
         {
-          nom: "Piétinement",
+          nom: "Piétiner",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Gardien galope en ligne droite jusqu'à longue portée. Chaque cible sur son chemin doit faire un jet de réaction d'Agilité. Celles qui réussissent subissent 1d6+2 dégâts physiques. Celles qui échouent subissent le double des dégâts et doivent marquer un Stress.",
+            "Dépensez une Peur pour que le Gardien galope en ligne droite jusqu'à Longue portée. Toutes les cibles sur sa trajectoire doivent faire un jet de réaction d'Agilité. Celles qui réussissent subissent 1d6+2 dégâts physiques. Celles qui échouent subissent le double des dégâts et doivent cocher un Stress.",
         },
         {
           nom: "Volée rapide",
           tag: "réaction",
           texte:
-            "Quand le Gardien fait une attaque standard, vous pouvez marquer n'importe quel nombre de Stress pour cibler un nombre égal de créatures supplémentaires à portée.",
+            "Lorsque le Gardien effectue une attaque standard, vous pouvez cocher autant de Stress que vous le souhaitez pour cibler autant de créatures supplémentaires se trouvant à portée.",
         },
       ],
     },
@@ -8363,8 +8367,9 @@ const BESTIAIRE_DATA = {
       categorie: "Artificielle",
       nom: "Gargouille",
       description:
-        "Une statue animée par magie qui ressemble à une bête ou à un démon terrifiant.",
-      motivation: "Se cacher à la vue de tous, faire le guet, fondre en piqué",
+        "Une statue animée par magie, ressemblant à une bête ou à un démon terrifiant.",
+      motivation:
+        "attaquer en piqué, se dissimuler à la vue de tous, surveiller",
       difficulte: 13,
       seuilMineur: 14,
       seuilMajeur: 28,
@@ -8375,21 +8380,22 @@ const BESTIAIRE_DATA = {
       experience: "Camouflage +4, Ruines +3",
       aptitudes: [
         {
-          nom: "Inanimée",
+          nom: "Non-vivante",
           tag: "passive",
-          texte: "La Gargouille a une résistance aux dégâts magiques.",
+          texte:
+            "La Gargouille bénéficie d'une résistance aux dégâts magiques.",
         },
         {
-          nom: "Piqué en vol",
+          nom: "Frappe en piqué",
           tag: "action",
           texte:
-            "Choisissez un point à longue portée. La Gargouille se déplace jusqu'à ce point et fait une attaque standard contre une cible sur son trajet.",
+            "Choisissez un point jusqu'à Longue portée. La Gargouille se déplace jusqu'à ce point et effectue une attaque standard contre une cible sur sa trajectoire.",
         },
         {
-          nom: "Entaille pétrifiante",
+          nom: "Lacération pétrifiante",
           tag: "réaction",
           texte:
-            "Quand la Gargouille inflige des dégâts, la cible doit réussir un jet de réaction de Force ou devenir Vulnérable. Si la cible est déjà Vulnérable, elle devient Bloquée. Si la cible est déjà Vulnérable et Bloquée, elle doit faire une action de mort. Le PJ peut dépenser un Espoir par condition pour la lever.",
+            "Lorsque la Gargouille inflige des dégâts, la cible doit réussir un jet de réaction de Force ou devenir Vulnérable. Si la cible est déjà Vulnérable, elle est désormais Bloquée. Si la cible est déjà Vulnérable et Bloquée, elle doit effectuer un acte de mort. Un PJ peut se débarrasser de ces états en dépensant un Espoir pour chacun d'eux.",
         },
       ],
     },
@@ -8399,43 +8405,43 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Solo",
       categorie: "Monstre",
-      nom: "Traqueur",
+      nom: "Traque-gueule",
       description:
-        "Une boule de chair flottante, hérissée de dents, dotée de nombreux yeux et d'un faisceau de tentacules en quête de proie qui tirent des rayons magiques.",
+        "Une boule charnue et flottante composée de dents, dotée de nombreux yeux et d'un faisceau de tentacules buccaux qui projettent des rayons magiques.",
       motivation:
-        "Tendre une embuscade à ses rivaux, chercher des richesses, tirer des rayons",
+        "prendre les rivaux en embuscade, rechercher des richesses, tirer des rayons",
       difficulte: 15,
       seuilMineur: 10,
       seuilMajeur: 20,
       blessure: 8,
       stress: 6,
       modAttaque: 2,
-      attaqueStandard: "Tentacules : très courte, 2d6+3 phy",
+      attaqueStandard: "Tentacules buccaux : très courte, 2d6+3 phy",
       experience: "Magie +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Traqueur peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Traque-gueule peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
-          nom: "Anti-Mystica-Halitose",
+          nom: "Halitose anti-mystique",
           tag: "passive",
           texte:
-            "L'haleine rance du Traqueur crée un miasme invisible qui annule la magie. Une attaque, une capacité ou un sort qui inflige des dégâts magiques ou crée un effet magique échoue automatiquement s'il est utilisé à courte portée du Gobstalker.",
+            "L'haleine rance du Traque-gueule crée un miasme invisible qui neutralise la magie. Une attaque, une aptitude ou un sort qui inflige des dégâts magiques ou produit un effet magique échoue automatiquement s'il est utilisé jusqu'à Courte portée du Traque-gueule.",
         },
         {
-          nom: "Rayons de tentacule",
+          nom: "Rayons-tentacules",
           tag: "action",
           texte:
-            "Marquez un Stress pour attaquer une cible à longue portée. En cas de succès, lancez un d8 pour un rayon aléatoire ou dépensez une Peur pour choisir à la place : \\n1. Berner. Le Traqueur Berne la cible. Tant qu'elle est Bernée, la cible voit le Traqueur comme un ami et ne peut pas l'attaquer. De plus, quand un PJ fait un jet avec Peur, un PJ Berné doit marquer un Stress ou attaquer une cible choisie par le Gobstalker. Un PJ Berné doit réussir un jet d'Instinct (16) pour lever l'état.\\n 2. Corroder. La cible subit 2d8 dégâts magiques et doit marquer un emplacement d'Armure sans en recevoir les bénéfices (elle peut tout de même utiliser son armure pour réduire les dégâts). Si elle ne le peut pas, doublez les dégâts.\\n 3. Funeste. La cible doit marquer tous ses PB, mais elle peut dépenser n'importe quel nombre d'Espoir pour réduire d'autant le nombre de PB ainsi marqués.\\n 4. Hypnose. La cible tombe dans une Transe profonde et ne peut rien faire d'autre que tenter de se réveiller. Cet état dure jusqu'à ce que la cible subisse des dégâts ou se réveille avec un jet de Présence (16) réussi.\\n 5. Paralyser. La cible se fige sur place, devenant Vulnérable et Bloquée jusqu'à ce qu'elle marque 2 Stress.\\n 6. Brûlure. La cible subit 2d8 dégâts magiques directs.\\n 7. Effrayer. La cible est Effrayée. Tant qu'elle est Effrayée, la cible ne peut rien faire d'autre que fuir le combat ou tenter de dissiper sa terreur. De plus, la cible doit marquer un Stress chaque fois que vous dépensez une Peur. La cible peut lever l'état avec un jet de Présence (16) réussi.\\n 8. Ralentir. La cible devient Vulnérable et doit marquer un Stress pour se déplacer jusqu'à ce qu'elle dépense 2 Espoir.",
+            "Cochez un Stress pour attaquer une cible jusqu'à Longue portée. Sur un succès, lancez un d8 pour déterminer une attaque de rayon aléatoire ou dépensez une Peur pour la choisir : 1. Captiver. Le Traque-gueule Captive une cible. Tant qu'elle est Captivée, la cible considère le Traque-gueule comme un ami et ne peut pas l'attaquer. De plus, lorsqu'un PJ effectue un jet avec Peur, un PJ Captivé doit cocher un Stress ou attaquer une cible choisie par le Traque-gueule. Un PJ Captivé doit réussir un jet d'Instinct (16) pour se débarrasser de cet état. 2. Corroder. La cible subit 2d8 dégâts magique et doit cocher un Emplacement d'armure sans en recevoir les bénéfices (mais elle peut tout de même en dépenser un autre pour réduire les dégâts). Si elle ne le peut pas, les dégâts sont doublés. 3. Condamner. La cible doit cocher tous ses PB, mais elle peut dépenser n'importe quel nombre d'Espoirs pour réduire d'autant les PB cochés. 4. Hypnotiser. La cible sombre dans une Transe profonde et ne peut agir que pour tenter de se réveiller. Cet état persiste jusqu'à ce que la cible subisse des dégâts ou se réveille en réussissant un jet de Présence (16). 5. Paralyser. La cible se fige sur place, devenant Vulnérable et Bloquée jusqu'à ce qu'elle coche 2 Stress. 6. Calciner. La cible subit 2d8 dégâts magiques directs. 7. Effrayer. La cible est Effrayée. Tant qu'elle est Effrayée, la cible ne peut effectuer aucune action autre que de fuir le combat ou essayer de se débarrasser de sa terreur. De plus, elle doit cocher un Stress chaque fois que vous dépensez de la Peur. La cible peut se débarrasser de cet état en réussissant un jet de Présence (16). 8. Ralentir. La cible devient Vulnérable et doit cocher un Stress pour se déplacer tant qu'elle n'a pas dépensé 2 Espoirs.",
         },
         {
-          nom: "Léchage vampirique",
+          nom: "Coup de langue sangsue",
           tag: "réaction",
           texte:
-            "Quand le Gobstalker réussit une attaque standard, vous pouvez dépenser une Peur pour effacer un nombre de Stress égal au nombre de PB que la cible a marqués.",
+            "Avec une attaque standard réussie, vous pouvez dépenser une Peur pour effacer un nombre de Stress égal au nombre de PB coché par la cible.",
         },
       ],
     },
@@ -8445,37 +8451,37 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Standard",
       categorie: "Monstre",
-      nom: "Mimique",
+      nom: "Simulacre vorace",
       description:
-        "Un prédateur métamorphe qui prend l'apparence d'objets inanimés pour attirer les proies imprudentes à portée de ses attaques.",
+        "Un prédateur métamorphe qui prend l'apparence d'objets inanimés pour attirer des proies imprudentes à portée de ses attaques.",
       motivation:
-        "Tendre une embuscade, rester à l'affût, avaler sans mâcher, prendre une forme anodine",
+        "avaler sans mâcher, guetter, prendre en embuscade, prendre une apparence anodine",
       difficulte: 14,
       seuilMineur: 8,
       seuilMajeur: 19,
       blessure: 4,
       stress: 4,
       modAttaque: 1,
-      attaqueStandard: "Morsure : mêlée, 2d6+4 phy",
-      experience: "Mimétisme +5, Affamé +3",
+      attaqueStandard: "Dents claquantes : mêlée, 2d6+4 phy",
+      experience: "Imitation +5, Affamé +3",
       aptitudes: [
         {
           nom: "Attaque de langue",
           tag: "action",
           texte:
-            "Marquez un Stress pour attaquer une créature à courte portée. En cas de succès, la cible est attirée au Corps à corps de l'Imitation et Bloquée jusqu'à ce qu'elle s'échappe avec un jet de Force réussi, et vous pouvez dépenser une Peur pour activer l'aptitude Dévorer de l'Imitation contre la cible.",
+            "Cochez un Stress pour attaquer une cible à Courte portée. Sur un succès, la cible est attirée à portée de Mêlée du Simulacre et Bloquée jusqu'à ce qu'elle parvienne à s'échapper en réussissant un jet de Force. De plus, vous pouvez dépenser une Peur pour activer l'aptitude Dévorer du Simulacre contre la cible.",
         },
         {
           nom: "Dévorer",
           tag: "action",
           texte:
-            "Faites une attaque contre une cible au Corps à corps. En cas de succès, l'Imitation Avale la cible. Tant qu'elle est Avalée, la cible est Bloquée et marque un PB quand l'Imitation est mise en avant. L'Imitation recrache toutes les créatures Avalées quand elle subit des dégâts Majeurs ou Grave.",
+            "Attaquez une cible en Mêlée. Sur un succès, le Simulacre Avale sa cible. Tant qu'elle est Avalée, la cible est Bloquée et coche un PB quand le Simulacre est mis en avant. Le Simulacre régurgite toutes les créatures Avalées quand il subit des dégâts Majeurs ou Graves.",
         },
         {
-          nom: "Jamais un seul",
+          nom: "Jamais seul",
           tag: "action",
           texte:
-            "Dépensez une Peur pour révéler qu'un autre objet du champ de bataille était en fait une Imitation vorace depuis le début, puis mettez-la immédiatement en avant.",
+            "Dépensez une Peur pour révéler qu'un autre objet sur le champ de bataille est en réalité un Simulacre vorace, puis mettez-le immédiatement en avant.",
         },
       ],
     },
@@ -8485,10 +8491,10 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Meneur",
       categorie: "Momie",
-      nom: "Impératrice Momie",
+      nom: "Inhumé (impératrice)",
       description:
-        "La souveraine morte-vivante d'un royaume oublié. On lui a infligé des rites funéraires blasphématoires pour empêcher son âme de poursuivre son chemin.",
-      motivation: "Commander ses inférieurs, maudire les envahisseurs",
+        "La souveraine morte-vivante d'un royaume oublié. Elle a subi des rites funéraires blasphématoires pour empêcher son âme de passer dans l'au-delà.",
+      motivation: "commander les subordonnés, maudire les envahisseurs",
       difficulte: 16,
       seuilMineur: 12,
       seuilMajeur: 24,
@@ -8496,42 +8502,42 @@ const BESTIAIRE_DATA = {
       stress: 5,
       modAttaque: 2,
       attaqueStandard: "Balayage : mêlée, 2d8+2 phy",
-      experience: "Souveraine +4, Mort-vivante +2",
+      experience: "Gouvernant +4, Mort-vivant +2",
       aptitudes: [
         {
-          nom: "Coquille vide",
+          nom: "Carcasse vide",
           tag: "passive",
-          texte: "L'Impératrice a une résistance aux dégâts physiques.",
+          texte: "L'Impératrice est résistante aux dégâts physiques.",
         },
         {
           nom: "Organes manquants",
           tag: "passive",
           texte:
-            "Les organes internes de l'Impératrice ont été retirés et placés dans six récipients de cristal cachés dans sa tombe. Chaque fois que les PJ trouvent et détruisent l'un d'eux, l'Impératrice marque un PB.",
+            "Les organes internes de l'Impératrice ont été prélevés et placés dans six récipients en cristal dissimulés dans son tombeau. Chaque fois que les PJ en trouvent un et le détruisent, l'Impératrice coche un PB.",
         },
         {
-          nom: "Chaînes agrippantes",
+          nom: "Chaînes de saisie",
           tag: "action",
           texte:
-            "Marquez un Stress pour que l'Impératrice cible une créature à courte portée et tente de la lier par télékinésie avec ses chaînes funéraires. Faites une attaque contre une cible à courte portée. En cas de succès, l'Impératrice attire la cible au Corps à corps, lui inflige 2d8 dégâts physiques et l'Entrave temporairement.",
+            "Cochez un Stress pour que l'Impératrice cible une créature jusqu'à Courte portée et tente de la ligoter par télékinésie à l'aide de ses chaînes funéraires. Effectuez une attaque contre une cible jusqu'à Courte portée. Sur un succès, l'Impératrice attire la cible en Mêlée, inflige 2d8 dégâts physiques et la Bloque temporairement.",
         },
         {
           nom: "Obéissance éternelle",
           tag: "action",
           texte:
-            "Jusqu'à trois fois par scène, vous pouvez dépenser une Peur pour mettre en avant n'importe quel nombre d'alliés à courte portée. Si des attaques réussissent contre la même cible, additionnez les dégâts.",
+            "Jusqu'à trois fois par scène, vous pouvez dépenser une Peur pour mettre en avant autant d'alliés que vous le souhaitez situés jusqu'à Courte portée. Si plusieurs attaques touchent une même cible, leurs dégâts s'additionnent.",
         },
         {
           nom: "Caresse maudite",
           tag: "réaction",
           texte:
-            "Quand l'Impératrice réussit une attaque standard contre un PJ, vous pouvez dépenser une Peur pour activer un compte à rebours de Destin funeste (1d6+1) pour ce PJ. Il avance quand un PJ fait un jet avec Peur. Quand il arrive à terme, le PJ marque tous ses PB et fait une action de mort. Si l'Impératrice est vaincue ou que les PJ prennent un repos, tous les comptes à rebours de Destin funeste prennent fin.",
+            "Lorsque l'Impératrice réussit une attaque standard contre un PJ, vous pouvez dépenser une Peur pour activer un compte à rebours funeste (1d6+1) pour ce PJ. Il diminue quand un PJ effectue un jet avec Peur. Quand il arrive à terme, le PJ coche tous ses PB et effectue un acte de mort. Si l'Impératrice est vaincue ou que les PJ se reposent, tous les comptes à rebours funestes cessent.",
         },
         {
           nom: "Transformation finale (Changement de phase)",
           tag: "réaction",
           texte:
-            "Quand l'Impératrice marque son dernier PB, remplacez-la par la Bête-chat ensevelie et mettez-la immédiatement en avant.",
+            "Lorsque l'Impératrice coche son dernier PB, remplacez-la par une Bête féline inhumée et mettez-la immédiatement en avant.",
         },
       ],
     },
@@ -8541,31 +8547,31 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Standard",
       categorie: "Guerrier",
-      nom: "Initié berserker",
+      nom: "Berserk (initié)",
       description:
-        "Un guerrier enragé qui absorbe des concoctions rituelles pour doter son corps d'aspects d'une bête prédatrice.",
+        "Un guerrier enragé qui ingère des potions rituelles afin d'améliorer ses capacités physiques avec des aspects d'une bête prédatrice.",
       motivation:
-        "Se coordonner avec les compagnons de meute, danser autour du feu, hurler à la lune",
+        "danser autour du feu, hurler à la lune, se coordonner avec le reste de la meute",
       difficulte: 13,
       seuilMineur: 9,
       seuilMajeur: 18,
       blessure: 4,
       stress: 3,
       modAttaque: 1,
-      attaqueStandard: "Crocs et griffes : mêlée, 2d10 phy",
+      attaqueStandard: "Dents et griffes : mêlée, 2d10 phy",
       experience: "Chasse +3",
       aptitudes: [
         {
           nom: "Furie de la meute",
           tag: "passive",
           texte:
-            "L'Initié gagne un bonus de +1 à ses jets d'attaque pour chaque allié à très courte portée de la cible de son attaque.",
+            "L'Initié bénéficie d'un bonus de +1 à ses jets d'attaque pour chaque allié se trouvant jusqu'à Très courte portée de sa cible.",
         },
         {
-          nom: "Rage berserker",
+          nom: "Rage du berserk",
           tag: "réaction",
           texte:
-            "La première fois dans une scène que l'Initié marque son dernier Stress, il gagne un bonus de +4 à ses jets de dégâts.",
+            "La première fois dans une scène où l'Initié coche son dernier Stress, il bénéficie d'un bonus de +4 aux jets de dégâts.",
         },
       ],
     },
@@ -8575,36 +8581,36 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Sbire",
       categorie: "Royaume",
-      nom: "Jack-o'-lantern",
+      nom: "Citrouille-lanterne",
       description:
-        "Une citrouille ou autre cucurbitacée flottante dans laquelle un visage a été sculpté. L'âme qui y est piégée émet une lueur étrange.",
-      motivation: "Mordre, flotter, rire, raconter des histoires effrayantes",
+        "Une citrouille ou une autre courge flottante sur laquelle on a sculpté un visage. L'âme qui y est emprisonnée émet une lueur surnaturelle.",
+      motivation: "flotter, mordre, raconter des histoires effrayantes, rire",
       difficulte: 14,
       seuilMineur: null,
       seuilMajeur: null,
       blessure: 1,
       stress: 1,
       modAttaque: 2,
-      attaqueStandard: "Croc : mêlée, 6 phy",
+      attaqueStandard: "Mastication : mêlée, 6 phy",
       experience: null,
       aptitudes: [
         {
           nom: "Sbire (4)",
           tag: "passive",
           texte:
-            "Le Jack-o'-lantern est vaincu dès que il subit des dégâts. Pour chaque tranche de 4 dégâts qu'un PJ inflige au Jack-o'-lantern, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "La Citrouille-lanterne est vaincue dès qu'elle subit des dégâts. Pour chaque tranche de 4 dégâts infligés à la Citrouille-lanterne, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Jack-o'-lanterns à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 6 dégâts physiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant toutes les Citrouilles-lanternes à Courte portée d'elle. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 6 dégâts physiques. Combinez ces dégâts.",
         },
         {
-          nom: "Ricanement glaçant",
+          nom: "Ricanement terrifiant",
           tag: "réaction",
           texte:
-            "Quand un PJ à très courte portée fait un jet avec Peur, vous pouvez marquer un Stress pour gagner une Peur supplémentaire.",
+            "Lorsqu'un PJ à Très courte portée effectue un jet avec Peur, vous pouvez cocher un Stress pour gagner une Peur supplémentaire.",
         },
       ],
     },
@@ -8614,11 +8620,11 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Sbire",
       categorie: "Fée",
-      nom: "Lutin",
+      nom: "Farfadet",
       description:
-        "Un minuscule guerrier ailé qui attaque les intrus avec des flèches empoisonnées.",
+        "Un minuscule guerrier ailé qui attaque les intrus à l'aide de flèches empoisonnées.",
       motivation:
-        "Éviter la détection, laisser le poison faire son œuvre, protéger la nature sauvage",
+        "éviter d'être repéré, laisser le poison agir, protéger la nature sauvage",
       difficulte: 13,
       seuilMineur: null,
       seuilMajeur: null,
@@ -8626,25 +8632,25 @@ const BESTIAIRE_DATA = {
       stress: 1,
       modAttaque: 0,
       attaqueStandard: "Flèches acérées : courte, 5 phy",
-      experience: "Discrétion +2, Vengeance +2",
+      experience: "Discrétion +2, Vengeur +2",
       aptitudes: [
         {
           nom: "Sbire (5)",
           tag: "passive",
           texte:
-            "Le Lutin est vaincu dès que il subit des dégâts. Pour chaque tranche de 5 dégâts qu'un PJ inflige au Lutin, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "Le Farfadet est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 5 dégâts infligés au Farfadet, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Art de l'invisibilité",
           tag: "action",
           texte:
-            "Dépensez une Peur pour rendre le Lutin Caché jusqu'à ce qu'il attaque.",
+            "Dépensez une Peur pour que le Farfadet soit Caché jusqu'à ce qu'il attaque.",
         },
         {
-          nom: "Poison de pétale de rêve",
+          nom: "Poison de pétales de rêve",
           tag: "action",
           texte:
-            "Quand le Lutin réussit une attaque standard, vous pouvez dépenser une Peur pour rendre la cible Somnolente jusqu'à ce qu'elle subisse des dégâts. Tant qu'elle est Somnolente, la cible doit faire un jet de réaction de Présence avant de faire un jet d'action. En cas d'échec, elle doit marquer 2 Stress ou s'endormir jusqu'à ce qu'elle subisse des dégâts.",
+            "Lorsque le Farfadet réussit une attaque standard, vous pouvez dépenser une Peur pour que la cible soit Somnolente jusqu'à ce qu'elle subisse des dégâts. Tant qu'elle est Somnolente, la cible doit effectuer un jet de réaction de Présence avant de faire un jet d'action. En cas d'échec, elle coche 2 Stress ou s'endort jusqu'à ce qu'elle subisse des dégâts.",
         },
       ],
     },
@@ -8654,37 +8660,37 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Sbire",
       categorie: "Momie",
-      nom: "Maçon Momie",
+      nom: "Inhumé (tailleur de pierre)",
       description:
-        "Un malheureux ouvrier mort-vivant, désigné par tirage au sort pour murer de l'intérieur la tombe de son impératrice.",
+        "Un malheureux ouvrier mort-vivant, tiré au sort pour murer de l'intérieur le tombeau de son impératrice.",
       motivation:
-        "Ne jamais cesser de travailler, se sacrifier pour l'impératrice",
+        "ne jamais cesser de travailler, se sacrifier pour l'impératrice",
       difficulte: 12,
       seuilMineur: null,
       seuilMajeur: null,
       blessure: 1,
       stress: 1,
       modAttaque: -1,
-      attaqueStandard: "Marteau et ciseau : mêlée, 5 phy",
+      attaqueStandard: "Marteau et burin : mêlée, 5 phy",
       experience: "Bâtisseur +2",
       aptitudes: [
         {
           nom: "Sbire (5)",
           tag: "passive",
           texte:
-            "Le Maçon est vaincu dès que il subit des dégâts. Pour chaque tranche de 5 dégâts qu'un PJ inflige au Maçon, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "Le Tailleur de pierre est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 5 dégâts infligés au Tailleur de pierre, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Maçons ensevelis à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 5 dégâts physiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Tailleurs de pierre inhumés situés à Courte portée de cette dernière. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 5 dégâts physiques. Combinez ces dégâts.",
         },
         {
           nom: "Le travail ne s'arrête jamais",
           tag: "réaction",
           texte:
-            "Quand le Maçon est vaincu par une attaque qui inflige des dégâts physiques, vous pouvez dépenser une Peur pour effacer les PB et le Stress du Maçon.",
+            "Lorsque le Tailleur de pierre est vaincu par une attaque infligeant des dégâts physiques, vous pouvez dépenser une Peur pour effacer les PB et le Stress du Tailleur de pierre.",
         },
       ],
     },
@@ -8696,8 +8702,9 @@ const BESTIAIRE_DATA = {
       categorie: "Insecte",
       nom: "Mange-rouille",
       description:
-        "Un cafard de la taille d'un poney, couvert d'une chitine corrosive qui transforme le métal en rouille.",
-      motivation: "Éviter la détection, manger de la rouille, flairer le métal",
+        "Un cafard de la taille d'un poney recouvert d'une chitine corrosive qui fait rouiller le métal.",
+      motivation:
+        "détecter le métal, éviter d'être repéré, se nourrir de rouille",
       difficulte: 12,
       seuilMineur: 10,
       seuilMajeur: 18,
@@ -8711,13 +8718,13 @@ const BESTIAIRE_DATA = {
           nom: "Phéromones suffocantes",
           tag: "passive",
           texte:
-            "Un PJ qui fait un jet d'action à très courte portée du Mange-rouille doit réussir un jet de réaction d'Instinct ou marquer un Stress.",
+            "Un PJ qui effectue un jet d'action à Très courte portée du Mange-rouille doit réussir un jet de réaction d'Instinct ou cocher un Stress.",
         },
         {
-          nom: "Toucher de rouille",
+          nom: "Contact oxydant",
           tag: "passive",
           texte:
-            "La carapace du Mange-rouille est couverte d'un acide corrosif qui ronge et rouille le métal. Quand un PJ au Corps à corps du Mange-rouille réussit une attaque contre lui avec une arme en métal, réduisez le dé de dégâts de l'arme d'un cran (par exemple d8 en d6 ou d6 en d4). Si le dé de dégâts d'une arme est réduit en dessous d'un d4, l'arme tombe en rouille. Le Mange-rouille dévore alors le tas de rouille et efface un PB.",
+            "La carapace du Mange-rouille est recouverte d'un acide corrosif qui ronge et fait rouiller le métal. Lorsqu'un PJ à portée de Mêlée du Mange-rouille réussit une attaque contre celui-ci avec une arme en métal, réduisez le dé de dégâts de l'arme d'un cran (par exemple, de d8 à d6 ou de d6 à d4). Si le dé de dégâts d'une arme passe en dessous d'un d4, celle-ci se désagrège et se transforme en rouille. Puis le Mange-rouille dévore le tas de rouille et efface un PB.",
         },
       ],
     },
@@ -8727,30 +8734,30 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Standard",
       categorie: "Insecte",
-      nom: "Marcheur de la ruche",
+      nom: "Rucheur",
       description:
-        "Un cadavre rempli et animé par une colonie d'abeilles charognardes.",
-      motivation: "Enrober ses proies de miel, protéger la ruche",
+        "Un cadavre envahi et manipulé par une colonie d'abeilles nécrophages.",
+      motivation: "envelopper les proies de miel, protéger la ruche",
       difficulte: 12,
       seuilMineur: 11,
       seuilMajeur: 24,
       blessure: 3,
       stress: 3,
       modAttaque: 1,
-      attaqueStandard: "Poing putride : mêlée, 2d6+3 phy",
-      experience: "Mangeur de viande +2",
+      attaqueStandard: "Poing pourri : mêlée, 2d6+3 phy",
+      experience: "Carnivore +2",
       aptitudes: [
         {
           nom: "Miel de sang",
           tag: "action",
           texte:
-            "Le Marcheur régurgite un miel cramoisi épais sur toutes les cibles entre lui et un point à courte portée. Chaque cible sur cette ligne doit réussir un jet de réaction d'Agilité ou subir 2d8 dégâts magiques et devenir temporairement Bloquée tandis que le miel durcit sur elle.",
+            "Le Rucheur régurgite un miel épais et cramoisi sur toutes les cibles situées entre lui et un point à Courte portée. Chaque cible sur cette ligne doit réussir un jet de réaction d'Agilité ou subir 2d8 dégâts magiques et, le miel se solidifiant, être temporairement Bloquée.",
         },
         {
           nom: "Éruption d'abeilles",
           tag: "réaction",
           texte:
-            "Quand le Marcheur marque des PB, des abeilles vengeresses jaillissent de son corps pour le protéger. Chaque cible à très courte portée doit réussir un jet de réaction d'Instinct ou subir 1d8 dégâts physiques directs pour chaque PB que le Marcheur a marqué. Les cibles Bloquées échouent automatiquement au jet de réaction.",
+            "Lorsque le Rucheur coche des PB, des abeilles furieuses jaillissent de son corps pour le protéger. Chaque cible à Très courte portée doit réussir un jet de réaction d'Instinct ou subir 1d8 dégâts physiques directs pour chaque PB coché par le Rucheur. Les cibles Bloquées ratent automatiquement le jet de réaction.",
         },
       ],
     },
@@ -8760,9 +8767,9 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Standard",
       categorie: "Guahalan",
-      nom: "Métamorphe guahalan",
-      description: "Un guerrier masqué métamorphe aux traits animaux.",
-      motivation: "Fuir, tirer profit, jeter de la poudre aux yeux",
+      nom: "Guahalan (changeur)",
+      description: "Un guerrier masqué métamorphe, doté de traits bestiaux.",
+      motivation: "s'enfuir, tirer profit, lancer de la fumée",
       difficulte: 15,
       seuilMineur: 9,
       seuilMajeur: 18,
@@ -8776,13 +8783,13 @@ const BESTIAIRE_DATA = {
           nom: "Libérer la bête",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Métamorphe adopte une forme plus bestiale. Sous cette forme, il gagne un bonus aux jets d'attaque et de dégâts égal au nombre de Stress il a marqués. De plus, il peut se déplacer jusqu'à longue portée au lieu de courte portée avant d'agir.",
+            "Dépensez une Peur pour que le Changeur prenne une forme bestiale. Sous cette forme, il bénéficie d'un bonus aux jets d'attaque et de dégâts égal au nombre de Stress qu'il a coché. De plus, il peut se déplacer jusqu'à Longue portée au lieu de Courte portée avant d'effectuer une action.",
         },
         {
-          nom: "Attaque de meute",
+          nom: "Attaque en meute",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard. En cas de succès, l'attaque gagne un bonus aux dégâts égal au nombre d'autres Métamorphes à très courte portée de la cible.",
+            "Cochez un Stress pour effectuer une attaque standard. Sur un succès, l'attaque bénéficie d'un bonus aux dégâts égal au nombre d'autres Changeurs à Très courte portée de la cible.",
         },
       ],
     },
@@ -8792,37 +8799,37 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Soutien",
       categorie: "Momie",
-      nom: "Nécroprêtre Momie",
+      nom: "Inhumé (nécroprêtre)",
       description:
         "Un nécromancien chargé de préserver la vie de l'impératrice au-delà de la mort.",
       motivation:
-        "Renforcer ses alliés, conquérir le temps, immobiliser les ennemis, servir l'impératrice, manier la mort comme une arme",
+        "dompter le temps, manier la mort comme une arme, renforcer les alliés, servir l'impératrice, tenir les ennemis en échec",
       difficulte: 13,
       seuilMineur: 8,
       seuilMajeur: 16,
       blessure: 3,
       stress: 7,
       modAttaque: 2,
-      attaqueStandard: "Trait de mort : longue, 2d6+2 mag",
-      experience: "Magie noire +4, Protéger +2",
+      attaqueStandard: "Rayon de mort : longue, 2d6+2 mag",
+      experience: "Magie noire +4, Protection +2",
       aptitudes: [
         {
-          nom: "Revigorer",
+          nom: "Vivifier",
           tag: "action",
           texte:
-            "Marquez un Stress pour choisir jusqu'à trois alliés à longue portée. Chacun gagne l'avantage à son prochain jet d'attaque.",
+            "Cochez un Stress pour choisir jusqu'à trois alliés jusqu'à Longue portée. Chacun d'eux est avantagé pour son prochain jet d'attaque.",
         },
         {
-          nom: "Dernière étreinte",
+          nom: "Ultime étreinte",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir un PJ à longue portée. Des mains squelettiques jaillissent du sol aux pieds du PJ et l'Entravent jusqu'à ce qu'il se libère avec un jet de Force réussi. Quand une cible Bloquée de cette façon dépense de l'Espoir, vous gagnez une Peur.",
+            "Dépensez une Peur pour choisir un PJ jusqu'à Longue portée. Des mains squelettiques jaillissent du sol aux pieds du PJ et le Bloquent jusqu'à ce qu'il se libère en réussissant un jet de Force. Quand une cible ainsi Bloquée dépense de l'Espoir, vous gagnez une Peur.",
         },
         {
           nom: "Toucher glacial",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard contre une cible au Corps à corps. En cas de succès, la cible subit les dégâts standard et doit marquer 1d4 Stress. Si la cible marque son dernier Stress à cause de cette attaque, vous gagnez une Peur.",
+            "Cochez un Stress pour effectuer une attaque standard contre une cible située en Mêlée. Sur un succès la cible subit des dégâts standard et doit cocher 1d4 Stress. Si à cause de cette attaque la cible coche son dernier Stress, vous gagnez une Peur.",
         },
       ],
     },
@@ -8832,31 +8839,31 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Horde",
       categorie: "Mort-vivant",
-      nom: "Nuée de corbeaux décharné (3/PB)",
+      nom: "Volée de fiélons ailés (3/PB)",
       description:
-        "Une nuée de cadavres de corbeaux morts-vivants, les yeux brillants d'une lueur nécroplasmique.",
+        "Une nuée de corbeaux morts-vivants, dont les yeux brillent d'une lumière nécroplasmique.",
       motivation:
-        "Croasser sans cesse, griffer les visages, voleter dans les airs, picorer les yeux",
+        "croasser sans cesse, griffer les visages, picorer les yeux, voleter dans les airs",
       difficulte: 14,
       seuilMineur: 10,
       seuilMajeur: 20,
       blessure: 5,
       stress: 3,
       modAttaque: 0,
-      attaqueStandard: "Becs et griffes : mêlée, 2d6+2 mag",
-      experience: "Voler +2, Essaim +2",
+      attaqueStandard: "Coup de bec et griffes : mêlée, 2d6+2 mag",
+      experience: "Nuée +2, Voler +2",
       aptitudes: [
         {
-          nom: "Horde (1d6+1)",
+          nom: "Horde (1d4+1)",
           tag: "passive",
           texte:
-            "Quand la Nuée a marqué la moitié ou plus de ses PB, son attaque standard inflige 1d6+1 dégâts magiques à la place.",
+            "Lorsque la Volée a coché au moins la moitié de ses PB, son attaque standard n'inflige plus que 1d6+1 dégâts physiques.",
         },
         {
-          nom: "Cacophonie démente",
+          nom: "Cacophonie insupportable",
           tag: "action",
           texte:
-            "Marquez un Stress pour forcer chaque PJ à très courte portée à faire un jet de réaction d'Instinct. Les cibles qui échouent doivent dépenser un Espoir ou devenir Vulnérables jusqu'à ce qu'elles infligent des dégâts à la Nuée ou que la Nuée soit vaincue.",
+            "Cochez un Stress pour obliger chacun des PJ jusqu'à Très courte portée à effectuer un jet de réaction d'Instinct. Les cibles qui échouent doivent dépenser un Espoir ou devenir Vulnérables jusqu'à ce qu'elles infligent des dégâts à la Volée ou que celle-ci soit vaincue.",
         },
       ],
     },
@@ -8866,10 +8873,10 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Cogneur",
       categorie: "Bête",
-      nom: "Ours-oie",
-      description: "Un grizzly au pelage de plumes et à la tête d'oie géante.",
+      nom: "Ours à plumes",
+      description: "Un grizzli au pelage duveteux et à la tête d'oie géante.",
       motivation:
-        "Pousser les proies dans une embuscade, se battre jusqu'à la mort, chasser en couple",
+        "chasser en duo, conduire les proies vers une embuscade, se battre jusqu'à la mort",
       difficulte: 15,
       seuilMineur: 14,
       seuilMajeur: 28,
@@ -8878,25 +8885,25 @@ const BESTIAIRE_DATA = {
       modAttaque: 3,
       attaqueStandard:
         "Dents d'oie et griffes d'ours : très courte, 2d12+2 phy",
-      experience: "Sens aiguisés +3, Étangs +3",
+      experience: "Points d'eau +3, Sens affûtés +3",
       aptitudes: [
         {
           nom: "Impitoyable (2)",
           tag: "passive",
           texte:
-            "L'Ours-oie peut être mis en avant jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "L'Ours à plumes peut être mis en avant jusqu'à deux fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Double frappe",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire deux attaques standard. Si les deux attaques réussissent contre la même cible, additionnez les dégâts.",
+            "Cochez un Stress pour effectuer deux attaques standard. Si les deux attaques touchent une même cible, leurs dégâts s'additionnent.",
         },
         {
-          nom: "Cri terrifiant",
+          nom: "Cacardement effroyable",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que l'Ours-oie lance un terrifiant cri d'oie à vous percer les tympans. Chaque PJ à courte portée doit faire un jet de réaction de Présence. Les cibles qui échouent doivent marquer un Stress, s'éloigner de l'Ours-oie jusqu'à longue portée et devenir Vulnérables jusqu'à ce que l'Ours-oie leur inflige des dégâts. Les cibles qui réussissent doivent marquer un Stress ou s'éloigner de l'Ours-oie jusqu'à longue portée.",
+            "Dépensez une Peur pour que l'Ours à plumes émette un cacardement terrifiant et assourdissant. Tous les PJ jusqu'à Courte portée doivent faire un jet de réaction de Présence. Les cibles qui échouent doivent cocher un Stress, s'éloigner de l'Ours à plumes jusqu'à Longue portée et deviennent Vulnérables jusqu'à ce que l'Ours à plumes leur inflige des dégâts. Les cibles qui réussissent cochent un Stress ou s'éloignent à Longue portée de l'Ours à plumes.",
         },
       ],
     },
@@ -8906,11 +8913,11 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Cogneur",
       categorie: "Bête",
-      nom: "Pangolin sinistre",
+      nom: "Pangolati effroyable",
       description:
-        "Un hybride pangolin-coati de la taille d'un carrosse, couvert de plaques d'armure. Il se sert de sa queue en lame pour projeter des écailles tranchantes comme des rasoirs.",
+        "Un hybride entre un pangolin et un coati de la taille d'une calèche, recouvert d'une carapace. Il a une queue tranchante qu'il utilise pour projeter des écailles acérées comme des lames de rasoir.",
       motivation:
-        "S'enfuir avec un repas, trancher et hacher, foncer dans le danger",
+        "s'enfuir avec un repas, découper et hacher, s'exposer au danger",
       difficulte: 14,
       seuilMineur: 14,
       seuilMajeur: 28,
@@ -8924,25 +8931,25 @@ const BESTIAIRE_DATA = {
           nom: "Mangeur d'armure",
           tag: "passive",
           texte:
-            "Quand le Pangolin sinistre réussit une attaque contre un PJ, ce PJ doit marquer un emplacement d'Armure supplémentaire pour réduire la gravité des dégâts.",
+            "Lorsqu'un Pangolati réussit une attaque contre un PJ, ce dernier doit cocher un Emplacement d'armure supplémentaire pour réduire la gravité des dégâts.",
         },
         {
-          nom: "Toupie tranchante",
+          nom: "Rotation tranchante",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Pangolin sinistre tournoie rapidement sur lui-même. Chaque cible à très courte portée doit réussir un jet de réaction d'Agilité ou subir 2d8 dégâts physiques.",
+            "Dépensez une Peur pour que le Pangolati effectue rapidement une rotation sur lui-même. Toutes les cibles à Très courte portée doivent réussir un jet de réaction d'Agilité ou subir 2d8 dégâts physiques.",
         },
         {
-          nom: "Jet de lame",
+          nom: "Projection de lame",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Pangolin sinistre fasse claquer sa queue et projette une plaque d'armure tranchante comme un rasoir. Faites une attaque contre une cible à longue portée. En cas de succès, l'attaque inflige 2d6+10 dégâts physiques.",
+            "Cochez un Stress pour que le Pangolati détende sa queue pour projeter une écaille de son armure tranchante comme un rasoir. Effectuez une attaque contre une cible jusqu'à Longue portée. Sur un succès, l'attaque inflige 2d6+10 dégâts physiques.",
         },
         {
           nom: "Écailles de kératine",
           tag: "réaction",
           texte:
-            "Quand le Pangolin sinistre devrait marquer des PB à cause d'une attaque, vous pouvez marquer un Stress pour réduire de 1 le nombre de PB qu'il marque.",
+            "Lorsque le Pangolati devrait cocher des PB à la suite d'une attaque, vous pouvez cocher un Stress pour qu'il en coche un de moins.",
         },
       ],
     },
@@ -8954,41 +8961,41 @@ const BESTIAIRE_DATA = {
       categorie: "Aquatique",
       nom: "Pieuvre géante",
       description:
-        "Un invertébré aquatique monstrueux aux huit bras garnis de ventouses et à la mâchoire dure en forme de bec.",
+        "Un mollusque aquatique monstrueux, doté de huit bras munis de ventouses et d'une mâchoire dure en forme de bec.",
       motivation:
-        "Écraser et mordre, agripper, harceler les navires, chasser des proies",
+        "chasser des proies, écraser et mordre, empoigner, harceler les voiliers",
       difficulte: 14,
       seuilMineur: 13,
       seuilMajeur: 26,
       blessure: 10,
       stress: 5,
       modAttaque: 3,
-      attaqueStandard: "Fouet : courte, 2d10 phy",
-      experience: "Intelligente +3",
+      attaqueStandard: "Flagellation tentaculaire : courte, 2d10 phy",
+      experience: "Intelligent +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "La Pieuvre peut être mise en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour la mettre en avant.",
+            "La Pieuvre peut être mise en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Armée et dangereuse",
           tag: "passive",
           texte:
-            "Quand la Pieuvre apparaît pour la première fois, placez un d8 sur ce bloc de stats avec la valeur 8 vers le haut. Quand la Pieuvre réussit une attaque standard contre un PJ, vous pouvez ajouter la valeur du dé aux dégâts infligés. Après avoir ajouté sa valeur à un jet, diminuez la valeur du dé de 1.",
+            "Lorsque la Pieuvre apparaît pour la première fois, placez un d8 sur ce bloc de stats avec la face 8 visible. Lorsque la Pieuvre réussit une attaque standard contre un PJ, vous pouvez ajouter la valeur du dé aux dégâts infligés. Une fois que vous avez ajouté sa valeur à un jet, vous réduisez de 1 la valeur du dé.",
         },
         {
-          nom: "Agripper",
+          nom: "Empoigner",
           tag: "action",
           texte:
-            "Quand la Pieuvre réussit une attaque standard, vous pouvez dépenser une Peur pour qu'elle Agrippe la cible. Tant qu'elle est Agrippée, la cible est Bloquée et Vulnérable jusqu'à ce qu'elle se libère avec un jet de Force ou de Finesse réussi.",
+            "Lorsque la Pieuvre réussit une attaque standard, vous pouvez dépenser une Peur pour qu'elle Empoigne la cible. Tant qu'elle est Empoignée, la cible est Bloquée et Vulnérable jusqu'à ce qu'elle parvienne à se libérer en réussissant un jet de Force ou de Finesse.",
         },
         {
-          nom: "Écraser",
+          nom: "Broyer",
           tag: "action",
           texte:
-            "Marquez un Stress pour infliger 3d8 dégâts physiques directs à une cible Agrippée par la Pieuvre.",
+            "Cochez un Stress pour infliger 3d8 dégâts physiques directs à une cible Empoignée par la Pieuvre.",
         },
       ],
     },
@@ -8999,34 +9006,34 @@ const BESTIAIRE_DATA = {
       type: "Cogneur",
       categorie: "Monstre",
       nom: "Requin terrestre",
-      description: "Un requin quadrupède qui nage à travers le sol.",
-      motivation: "Creuser, jaillir du sol, tourner autour de ses proies",
+      description: "Un requin quadrupède qui « nage » sous terre.",
+      motivation: "creuser, jaillir du sol, tourner autour de la proie",
       difficulte: 14,
       seuilMineur: 14,
       seuilMajeur: 25,
       blessure: 7,
       stress: 3,
       modAttaque: 2,
-      attaqueStandard: "Morsure : très courte, 2d10+2 phy",
-      experience: "Souterrain +3, Assoiffé de sang +2",
+      attaqueStandard: "Gueule de dents acérées : très courte, 2d10+2 phy",
+      experience: "Sous terre +3, Sanguinaire +2",
       aptitudes: [
         {
-          nom: "Fouisseur",
+          nom: "Fouissage",
           tag: "passive",
           texte:
-            "Le Requin terrestre peut se déplacer dans le sol aussi facilement qu'à la surface. Quand il se déplace, il peut choisir de s'enfouir ou de remonter à la surface. Tant qu'il est sous terre, le Requin terrestre a une résistance à tous les dégâts mais ne peut pas attaquer.",
+            "Le Requin terrestre peut se déplacer sous terre aussi facilement que sur la terre ferme. Lorsqu'il se déplace, il peut choisir de s'enfouir ou de remonter à la surface. Lorsqu'il est sous terre, le Requin terrestre est immunisé contre tous les dégâts, mais il ne peut pas attaquer.",
         },
         {
           nom: "Peau épaisse",
           tag: "passive",
           texte:
-            "Quand le Requin terrestre serait forcé de marquer un nombre quelconque de PB, vous pouvez marquer un nombre égal de Stress à la place.",
+            "Lorsque le Requin terrestre serait contraint de cocher des PB, vous pouvez à la place cocher un nombre équivalent de Stress.",
         },
         {
           nom: "Morsure déchirante",
           tag: "réaction",
           texte:
-            "Quand le Requin terrestre réussit une attaque contre un PJ au Corps à corps, vous pouvez dépenser une Peur pour forcer la cible à marquer un emplacement d'Armure sans en recevoir les bénéfices (elle peut tout de même utiliser son armure pour réduire les dégâts).",
+            "Lorsque le Requin terrestre réussit une attaque contre un PJ en Mêlée, vous pouvez dépenser une Peur pour forcer ce dernier à cocher un Emplacement d'armure sans en recevoir les bénéfices (il peut tout de même cocher un autre Emplacement pour réduire les dégâts).",
         },
       ],
     },
@@ -9036,11 +9043,10 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Horde",
       categorie: "Momie",
-      nom: "Scarabées sous-cutanés Momie (5/PB)",
-      description:
-        "Des scarabées mangeurs de chair qui s'enfouissent sous la peau.",
+      nom: "Inhumé (scarabées écorcheurs) (5/PB)",
+      description: "Des scarabées carnivores qui se faufilent sous la peau.",
       motivation:
-        "Recouvrir le sol, consommer les vivants, ramper sous les vêtements",
+        "dévorer les êtres vivants, recouvrir le sol, se glisser sous les vêtements",
       difficulte: 14,
       seuilMineur: 10,
       seuilMajeur: 20,
@@ -9051,22 +9057,22 @@ const BESTIAIRE_DATA = {
       experience: "Tombes +3",
       aptitudes: [
         {
+          nom: "Élan",
+          tag: "passive",
+          texte:
+            "Quand le Scarabée réussit une attaque contre un PJ, vous gagnez une Peur.",
+        },
+        {
           nom: "Horde (2d4+1)",
           tag: "passive",
           texte:
-            "Quand les Scarabées ont marqué la moitié ou plus de leurs PB, leur attaque standard inflige 2d4+1 dégâts physiques à la place.",
+            "Lorsque les Scarabées ont coché au moins la moitié de leurs PB, leur attaque standard n'inflige plus que 2d4+1 dégâts physiques.",
         },
         {
           nom: "Omophage",
           tag: "action",
           texte:
-            "Marquez un PB pour que 5 Scarabées s'enfouissent sous la peau d'un PJ au Corps à corps, le forçant à marquer un Stress et l'Infectant. Tant qu'elle est Infectée, la cible subit 6 dégâts physiques directs chaque fois qu'elle fait un jet avec Peur. Cet état est levé quand le PJ efface un PB ou un Stress.",
-        },
-        {
-          nom: "Élan",
-          tag: "réaction",
-          texte:
-            "Quand les Scarabées réussissent une attaque contre un PJ, vous gagnez une Peur.",
+            "Cochez un PB pour que 5 Scarabées s'enfouissent sous la peau d'un PJ en Mêlée, le forçant ainsi à cocher un Stress. Le PJ est alors Infecté. Tant qu'elle est Infectée, la cible subit 6 dégâts physiques directs chaque fois qu'elle effectue un jet avec Peur. Le PJ se débarrasse de cet état quand il efface un PB ou un Stress.",
         },
       ],
     },
@@ -9076,10 +9082,10 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Meneur",
       categorie: "Guahalan",
-      nom: "Seigneur croc guahalan",
+      nom: "Guahalan (seigneur-croc)",
       description:
-        "Un seigneur de guerre métamorphe qui mène un groupe de guerriers au combat.",
-      motivation: "Galvaniser ses alliés, mener la meute, rallier les troupes",
+        "Un seigneur de guerre métamorphe, qui mène un groupe de guerriers au combat.",
+      motivation: "mener la meute, rallier les troupes, soutenir les alliés",
       difficulte: 16,
       seuilMineur: 12,
       seuilMajeur: 24,
@@ -9087,31 +9093,31 @@ const BESTIAIRE_DATA = {
       stress: 5,
       modAttaque: 2,
       attaqueStandard: "Lance : très courte, 2d8+4 phy",
-      experience: "Savoir ancien +2, Chasseur +2",
+      experience: "Chasseur +2, Connaissances antiques +2",
       aptitudes: [
         {
-          nom: "Alpha de la meute",
+          nom: "Meute alpha",
           tag: "passive",
           texte:
-            "Réserve. Quand le Seigneur croc réussit une attaque, ajoutez un jeton à la Réserve guahalan. Quand un allié guahalan à courte portée fait une attaque, vous pouvez dépenser un jeton de la Réserve guahalan pour lui donner l'avantage au jet.",
+            "Réserve. Quand le Seigneur-croc réussit une attaque, ajoutez un jeton à sa réserve guahalane. Quand un allié Guahalan jusqu'à Courte portée effectue une attaque, vous pouvez dépenser un jeton de la réserve guahalane pour qu'il ait l'avantage pour son jet.",
         },
         {
           nom: "Libérer la bête",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Seigneur croc adopte une forme plus bestiale. Sous cette forme, il gagne un bonus aux jets d'attaque et de dégâts égal au nombre de Stress il a marqués. De plus, il peut se déplacer jusqu'à longue portée au lieu de courte portée avant d'agir.",
+            "Dépensez une Peur pour que le Seigneur-croc prenne une forme bestiale. Sous cette forme, il bénéficie d'un bonus aux jets d'attaque et de dégâts égal au nombre de Stress qu'il a coché. De plus, il peut se déplacer jusqu'à Longue portée au lieu de Courte portée avant d'effectuer une action.",
         },
         {
-          nom: "Appel des Guahala",
+          nom: "Appel du guahala",
           tag: "action",
           texte:
-            "Dépensez 2 Peur pour mettre en avant tous les Métamorphes guahalan à courte portée. Chacun fait une attaque standard contre une cible à portée. Si des attaques réussissent contre la même cible, additionnez leurs dégâts.",
+            "Dépensez 2 Peurs pour mettre en avant tous les Changeurs guahalans à Courte portée. Chacun d'eux effectue une attaque standard contre une cible à portée. Si plusieurs attaques touchent une même cible, leurs dégâts s'additionnent.",
         },
         {
           nom: "Forme sauvage (Changement de phase)",
           tag: "réaction",
           texte:
-            "Quand le Seigneur croc marque son dernier PB, remplacez-le par l'Alebrujo guahalan et mettez-le immédiatement en avant.",
+            "Quand le Seigneur-croc coche son dernier PB, remplacez-le par un Alébrujo guahalan et mettez-le immédiatement en avant.",
         },
       ],
     },
@@ -9121,36 +9127,36 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Sbire",
       categorie: "Plante",
-      nom: "Sporelet Spongieux",
+      nom: "Champisponge sporelin",
       description:
-        "Une créature champignon de la taille d'un halfelin qui se défend contre ses assaillants avec de minuscules bouffées de spores neurotoxiques.",
-      motivation: "Éviter la violence, asperger ses assaillants",
+        "Une créature fongique de la taille d'un halfelin qui se défend contre ses agresseurs en projetant de petites bouffées de spores neurotoxiques.",
+      motivation: "aspergez les agresseurs, éviter la violence",
       difficulte: 13,
       seuilMineur: null,
       seuilMajeur: null,
       blessure: 1,
       stress: 1,
       modAttaque: -1,
-      attaqueStandard: "Neurospore : très courte, 4 mag",
-      experience: "Obscurité +3",
+      attaqueStandard: "Neuro-spore : très courte, 4 mag",
+      experience: "Ténèbres +3",
       aptitudes: [
         {
           nom: "Sbire (6)",
           tag: "passive",
           texte:
-            "Le Sporelet est vaincu dès que il subit des dégâts. Pour chaque tranche de 6 dégâts qu'un PJ inflige au Sporelet, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "Le Sporelin est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 6 dégâts infligés au Sporelin, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Sporelets fungispunj à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 4 dégâts magiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Champisponges sporelins à Courte portée de cette dernière. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 4 dégâts magiques. Combinez ces dégâts.",
         },
         {
-          nom: "Se rassembler",
+          nom: "Formation",
           tag: "action",
           texte:
-            "Dépensez une Peur pour combiner trois Sporelets dans une zone à courte portée et les remplacer par un Sporophore fungispunj.",
+            "Dépensez une Peur pour regrouper trois Sporelins jusqu'à Courte portée les uns des autres et les remplacer par un Champisponge sporophore.",
         },
       ],
     },
@@ -9160,11 +9166,11 @@ const BESTIAIRE_DATA = {
       palier: 2,
       type: "Meneur",
       categorie: "Plante",
-      nom: "Sporophore Spongieux",
+      nom: "Champisponge sporophore",
       description:
-        "Une créature champignon géante capable de commander les morts.",
+        "Une créature fongique géante capable de commander les morts.",
       motivation:
-        "Éveiller les défunts, défendre la colonie, répandre les spores",
+        "défendre la colonie, répandre des spores, réveiller ceux qui sont tombés",
       difficulte: 16,
       seuilMineur: 12,
       seuilMajeur: 24,
@@ -9172,31 +9178,31 @@ const BESTIAIRE_DATA = {
       stress: 5,
       modAttaque: 2,
       attaqueStandard: "Poing spongieux : très courte, 2d8+4 phy",
-      experience: "Commandant +5, Gardien +4",
+      experience: "Commandant +5, Garde +4",
       aptitudes: [
         {
           nom: "Nuage de spores neurotoxiques",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Sporophore asperge d'un nuage de spores toutes les cibles à courte portée. Chaque PJ doit réussir un jet de réaction d'Agilité ou devenir Empoisonné jusqu'à ce qu'il dépense un Espoir pour lever l'état. Tant qu'elle est Empoisonnée, la cible doit lancer un d6 avant de faire un jet d'action. Sur un résultat de 4 ou moins, elle doit marquer un Stress.",
+            "Cochez un Stress pour que le Sporophore projette un nuage de spores sur toutes les cibles situées jusqu'à Courte portée. Chaque PJ doit réussir un jet de réaction d'Agilité ou être Empoisonné jusqu'à ce qu'il dépense un Espoir pour se débarrasser de cet état. Tant qu'elle est Empoisonnée, une cible doit lancer un d6 avant d'effectuer un jet d'action. Sur un résultat inférieur ou égal à 4, elle doit cocher un Stress.",
         },
         {
           nom: "Réanimateur",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Sporophore asperge un cadavre à très courte portée d'un nuage de spores psychiques. Le cadavre efface tous ses PB et son Stress, puis se réanime sous le contrôle psychique du Sporophore. Quand le Sporophore est mis en avant, vous pouvez aussi mettre en avant tous les cadavres qu'il contrôle.",
+            "Dépensez une Peur pour que le Sporophore asperge un cadavre situé jusqu'à Très courte portée d'un nuage de spores psychiques. Le cadavre efface ses PB et son Stress, puis est réanimé sous le contrôle psychique du Sporophore. Lorsque le Sporophore est mis en avant, vous pouvez également mettre en avant tous les cadavres qu'il contrôle.",
         },
         {
           nom: "Colonie",
           tag: "action",
           texte:
-            "Marquez n'importe quel nombre de Stress pour que le Sporophore invoque un nombre égal de Sporelets fungispunj à courte portée.",
+            "Cochez autant de Stress que vous le souhaitez pour que le Sporophore invoque un nombre équivalent de Champisponges sporelins jusqu'à Courte portée.",
         },
         {
-          nom: "Fusion des esprits",
+          nom: "Fusion mentale",
           tag: "réaction",
           texte:
-            "Tous les Fungispunj peuvent communiquer par télépathie. Quand le Sporophore serait forcé de marquer du Stress à cause d'une attaque, il peut faire marquer ce Stress à la place à des alliés Fungispunj de la scène, réparti entre eux comme il le souhaite.",
+            "Tous les Champisponges peuvent communiquer par télépathie entre eux. Lorsque le Sporophore est contraint de cocher du Stress à cause d'une attaque, il peut faire en sorte que les alliés Champisponges de la scène cochent ce Stress à sa place, en les répartissant entre ses alliés comme il l'entend.",
         },
       ],
     },
@@ -9208,9 +9214,9 @@ const BESTIAIRE_DATA = {
       categorie: "Géant",
       nom: "Titan de pierre",
       description:
-        "Un colosse à la peau grise qui vit sous terre et se spécialise dans la fabrication d'objets puissants incrustés de runes magiques.",
+        "Un colosse à la peau grise qui vit sous terre et qui est spécialisé dans la fabrication d'objets puissants incrustés de runes magiques.",
       motivation:
-        "Se fondre dans les rochers, fabriquer et contempler, poursuivre prophétie et solitude",
+        "créer et contempler, rechercher la prophétie et la solitude, se fondre dans la roche",
       difficulte: 17,
       seuilMineur: 17,
       seuilMajeur: 32,
@@ -9224,25 +9230,25 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Titan peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Titan peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Frappe habile",
           tag: "passive",
           texte:
-            "Avant que le Titan ne fasse une attaque, vous pouvez marquer un Stress et lancer un d6. Sur un résultat de 3 ou plus, l'Esquive de la cible est réduite de moitié contre cette attaque.",
+            "Avant que le Titan n'attaque, vous pouvez cocher un Stress et lancer un d6. Sur un résultat supérieur ou égal à 3, l'Esquive de la cible est divisée par deux contre cette attaque.",
         },
         {
-          nom: "Mal du soleil",
+          nom: "Maladie du soleil",
           tag: "passive",
           texte:
-            "Quand le Titan apparaît pour la première fois à la surface, lancez un d4. Marquez un nombre de Stress égal au résultat. Le Titan gagne un bonus à ses jets d'attaque et de dégâts égal au nombre de Stress marqués.",
+            "Lorsque le Titan se retrouve pour la première fois à la surface, lancez un d4. Cochez un nombre de Stress égal au résultat. Le Titan bénéficie d'un bonus à ses jets d'attaque et de dégâts égal au nombre de Stress cochés.",
         },
         {
-          nom: "Fracas de marteau",
+          nom: "Fracassement au marteau",
           tag: "action",
           texte:
-            "Quand un PJ marque des PB à cause de l'attaque standard du Titan, vous pouvez dépenser une Peur pour forcer la cible à marquer un emplacement d'Armure sans en recevoir les bénéfices (elle peut tout de même utiliser son armure pour réduire les dégâts).",
+            "Lorsqu'un PJ coche des PB à cause de l'attaque standard du Titan, vous pouvez dépenser une Peur pour forcer la cible à cocher un Emplacement d'armure sans en recevoir les bénéfices (il peut tout de même cocher un autre Emplacement pour réduire les dégâts).",
         },
       ],
     },
@@ -9255,7 +9261,7 @@ const BESTIAIRE_DATA = {
       nom: "Titan des collines",
       description:
         "Un colosse vêtu de peaux d'animaux et entouré d'un essaim d'insectes.",
-      motivation: "Manger, faire du désordre, patrouiller sur son territoire",
+      motivation: "manger, mettre le bazar, patrouiller sur son territoire",
       difficulte: 14,
       seuilMineur: 13,
       seuilMajeur: 26,
@@ -9263,36 +9269,37 @@ const BESTIAIRE_DATA = {
       stress: 5,
       modAttaque: 3,
       attaqueStandard: "Souche d'arbre : très courte, 2d10+4 phy",
-      experience: "Survie +3, Rancunier +3",
+      experience: "Revanchard +3, Survie +3",
       aptitudes: [
+        {
+          nom: "Élan",
+          tag: "passive",
+          texte:
+            "Quand le Titan réussit une attaque contre un PJ, vous gagnez une Peur.",
+        },
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Titan peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Titan peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
-          nom: "Crédule",
+          nom: "Naïf",
           tag: "passive",
           texte:
-            "Les PJ ont l'avantage aux jets d'action pour duper le Titan ou le manipuler émotionnellement.",
+            "Les PJ ont l'avantage pour les jets d'action visant à tromper ou à manipuler émotionnellement le Titan.",
         },
         {
           nom: "Essaim d'insectes",
           tag: "passive",
-          texte: "Les PJ sont Vulnérables à très courte portée.",
+          texte:
+            "Les PJ sont Vulnérables lorsqu'ils se trouvent à Très courte portée.",
         },
         {
-          nom: "Balayage puissant",
+          nom: "Frappe puissante",
           tag: "action",
           texte:
-            "Dépensez une Peur pour faire une attaque standard contre toutes les cibles à très courte portée.",
-        },
-        {
-          nom: "Élan",
-          tag: "réaction",
-          texte:
-            "Quand le Titan réussit une attaque contre un PJ, vous gagnez une Peur.",
+            "Dépensez une Peur pour effectuer une attaque standard contre toutes les cibles à Très courte portée.",
         },
       ],
     },
@@ -9304,9 +9311,9 @@ const BESTIAIRE_DATA = {
       categorie: "Bête",
       nom: "Tricératops",
       description:
-        "Un grand dinosaure à la collerette cuirassée et aux trois cornes.",
+        "Un grand dinosaure doté d'une collerette blindée et de trois cornes.",
       motivation:
-        "Manger des fougères, se déplacer en troupeau pour se protéger, patrouiller au point d'eau",
+        "manger des fougères, se déplacer en troupeaux pour se protéger, surveiller le point d'eau",
       difficulte: 15,
       seuilMineur: 14,
       seuilMajeur: 28,
@@ -9317,22 +9324,22 @@ const BESTIAIRE_DATA = {
       experience: "Défenseur +3",
       aptitudes: [
         {
-          nom: "Cuir épais",
+          nom: "Peau coriace",
           tag: "passive",
           texte:
-            "Quand le Tricératops serait forcé de marquer des PB, vous pouvez marquer n'importe quel nombre de Stress au lieu d'un nombre égal de PB.",
+            "Lorsque le Tricératops doit cocher des PB, vous pouvez cocher autant de Stress que vous le souhaitez à la place d'un nombre équivalent de PB.",
         },
         {
-          nom: "Coup de queue",
+          nom: "Balayage de queue",
           tag: "action",
           texte:
-            "Marquez un Stress pour choisir jusqu'à trois cibles à très courte portée. Chaque cible doit faire un jet de réaction d'Agilité. Celles qui échouent subissent 5d6 dégâts physiques. Celles qui réussissent subissent la moitié des dégâts.",
+            "Cochez un Stress pour choisir jusqu'à trois cibles situées à Très courte portée. Chaque cible doit faire un jet de réaction d'Agilité. Celles qui échouent subissent 5d6 dégâts physiques. Celles qui réussissent subissent seulement la moitié des dégâts.",
         },
         {
-          nom: "Charge",
+          nom: "Ruée du taureau",
           tag: "action",
           texte:
-            "Marquez un Stress pour choisir une cible à courte portée. Le Tricératops se déplace au Corps à corps de la cible et fait une attaque. En cas de succès, infligez 3d10 dégâts physiques directs.",
+            "Cochez un Stress pour choisir une cible à Courte portée. Le Tricératops se déplace en Mêlée avec la cible et effectue une attaque. Sur un succès, infligez 3d10 dégâts physiques directs.",
         },
       ],
     },
@@ -9343,35 +9350,35 @@ const BESTIAIRE_DATA = {
       type: "Cogneur",
       categorie: "Bête",
       nom: "Tyrannosaure",
-      description: "Un immense dinosaure carnivore qui marche sur deux pattes.",
+      description: "Un énorme dinosaure carnivore qui marche sur deux pattes.",
       motivation:
-        "Traverser la lisière de la forêt, manger, piétiner les environs",
+        "jaillir de la lisière de la forêt, manger, piétiner tout sur son passage",
       difficulte: 15,
       seuilMineur: 14,
       seuilMajeur: 28,
       blessure: 7,
       stress: 5,
       modAttaque: 2,
-      attaqueStandard: "Puissantes Morsure : très courte, 2d10+4 phy",
+      attaqueStandard: "Puissantes mâchoires : très courte, 2d10+4 phy",
       experience: "Prédateur +3",
       aptitudes: [
         {
           nom: "Rugissement qui fait trembler la terre",
           tag: "action",
           texte:
-            "Dépensez une Peur pour forcer chaque PJ à courte portée à faire un jet de réaction de Présence. En cas d'échec, il doit choisir de perdre un Espoir ou de marquer 1d4 Stress.",
+            "Dépensez une Peur pour forcer chaque PJ à Courte portée à effectuer un jet de réaction de Présence. En cas d'échec, chacun d'eux doit choisir entre perde un Espoir ou cocher 1d4 Stress.",
         },
         {
           nom: "Piétinement",
           tag: "action",
           texte:
-            "Marquez un Stress pour attaquer une cible au Corps à corps. En cas de succès, la cible subit 3d12 dégâts physiques directs.",
+            "Cochez un Stress pour attaquer une cible en Mêlée. Sur un succès, la cible subit 3d12 dégâts physiques directs.",
         },
         {
           nom: "Morsure écrasante",
           tag: "réaction",
           texte:
-            "Quand le Tyrannosaure réussit une attaque standard, vous pouvez dépenser une Peur pour forcer la cible à marquer 1 PB supplémentaire.",
+            "Lorsque le Tyrannosaure réussit une attaque standard, vous pouvez dépenser une Peur pour forcer la cible à cocher un PB de plus.",
         },
       ],
     },
@@ -9383,40 +9390,40 @@ const BESTIAIRE_DATA = {
       categorie: "Esprit",
       nom: "Urco",
       description:
-        "Un chien au pelage noir venu d'au-delà du voile de la mort, qui présage la mort et se nourrit de peur.",
-      motivation: "Se nourrir, effrayer, chasser",
+        "Un chien au pelage noir venu d'au-delà du voile de la mort, qui présage la mort et se nourrit de la peur.",
+      motivation: "chasser, épouvanter, se nourrir",
       difficulte: 15,
       seuilMineur: 9,
       seuilMajeur: 18,
       blessure: 4,
       stress: 3,
       modAttaque: 1,
-      attaqueStandard: "Croc noir : mêlée, 2d8+4 mag",
-      experience: "Présages +3, Discrétion +3",
+      attaqueStandard: "Crocs noirs : mêlée, 2d8+4 mag",
+      experience: "Augures +3, Discrétion +3",
       aptitudes: [
         {
           nom: "Semeur de peur",
           tag: "passive",
           texte:
-            "Quand un PJ à très courte portée échoue avec Espoir, vous gagnez une Peur.",
+            "Lorsqu'un PJ à Très courte portée rate un jet avec Espoir, vous gagnez une Peur.",
         },
         {
-          nom: "Alimenté par la terreur",
+          nom: "Stimulé par la terreur",
           tag: "passive",
           texte:
-            "L'Urco gagne un bonus aux jets d'attaque et de dégâts égal au nombre de Peur que vous avez.",
+            "L'Urco bénéficie d'un bonus aux jets d'attaque et de dégâts égal au nombre de Peurs que vous possédez.",
         },
         {
           nom: "Mangeur de peur",
           tag: "action",
           texte:
-            "Dépensez n'importe quel nombre de Peur pour effacer le même nombre de Stress. Si l'Urco n'a aucun Stress marqué, vous pouvez dépenser n'importe quel nombre de Peur pour effacer le même nombre de PB.",
+            "Dépensez autant de Peur que vous le souhaitez pour effacer le même nombre de Stress. Si l'Urco n'a coché aucun Stress, vous pouvez dépenser autant de Peurs que vous le souhaitez pour effacer le même nombre de PB.",
         },
         {
           nom: "Regard funeste",
           tag: "réaction",
           texte:
-            "Quand l'Urco subit des dégâts d'une attaque, vous pouvez dépenser une Peur pour infliger aux seuils de dégâts de l'attaquant une pénalité de -1 jusqu'à la fin de la scène. Cet effet se cumule.",
+            "Lorsque l'Urco subit des dégâts à la suite d'une attaque, vous pouvez dépenser une Peur pour que les seuils de dégâts de l'attaquant subissent un malus de −1 jusqu'à la fin de la scène. Cet état est cumulable.",
         },
       ],
     },
@@ -9428,40 +9435,40 @@ const BESTIAIRE_DATA = {
       categorie: "Fée",
       nom: "Valdenhax",
       description:
-        "Une sorcière malveillante des forêts, aux longs cheveux moussus, qui vole dans les airs sur un mortier et un pilon surdimensionnés.",
-      motivation: "Collecter des âmes, voler, tourmenter les intrus",
+        "Une mégère des bois malveillante aux longs cheveux couverts de mousse, qui vole dans les airs avec un mortier et un pilon surdimensionnés.",
+      motivation: "collecter des âmes, voler, harceler les intrus",
       difficulte: 16,
       seuilMineur: 12,
       seuilMajeur: 24,
       blessure: 6,
       stress: 4,
       modAttaque: 2,
-      attaqueStandard: "Pilon de pierre géant : mêlée, 2d8+2 phy",
+      attaqueStandard: "Pilon géant en pierre : mêlée, 2d8+2 phy",
       experience: "Sorcellerie +3",
       aptitudes: [
         {
-          nom: "À moi, mes jolis",
+          nom: "Venez à moi, mes beautés",
           tag: "action",
           texte:
-            "Une fois par scène, invoquez 2d4 Hordes de palier 2, qui apparaissent à longue portée. Vous gagnez une Peur pour chaque Horde ainsi invoquée.",
+            "Une fois par scène, invoquez 2d4 Hordes de palier 2, qui apparaissent à Longue portée. Pour chaque Horde invoquée de cette manière, gagnez une Peur.",
         },
         {
-          nom: "Étrangleuse d'ombre",
+          nom: "Étrangleuse de l'ombre",
           tag: "action",
           texte:
-            "Marquez un Stress pour attaquer une cible à longue portée. En cas de succès, l'ombre de la main de la Valdenhax s'étire sur le sol jusqu'à saisir l'ombre de la cible et en drainer l'essence. La cible marque 1d4 Stress et vous gagnez autant de Peur.",
+            "Cochez un Stress pour attaquer une cible jusqu'à Longue portée. Sur un succès, l'ombre de la main de la Valdenhax s'étend sur le sol jusqu'à saisir l'ombre de la cible pour lui voler son essence. La cible coche 1d4 Stress et vous gagnez autant de Peur.",
         },
         {
-          nom: "Chuchoteuse de cadavres",
+          nom: "Celle qui murmure à l'oreille des cadavres",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que la Valdenhax appelle l'esprit persistant d'un allié tombé à courte portée. Lancez un d6. Sur un résultat pair, la Valdenhax ressuscite l'allié avec la moitié de ses PB effacés. Sur un résultat impair, la Valdenhax absorbe les restes de sa force vitale et efface un Stress.",
+            "Dépensez une Peur pour que la Valdenhax appelle l'esprit errant d'un allié vaincu à Courte portée. Lancez un d6. Sur un résultat pair, la Valdenhax ressuscite l'allié en effaçant la moitié de ses PB. Sur un résultat impair, la Valdenhax absorbe les derniers restes de sa force vitale et efface un Stress.",
         },
         {
-          nom: "Mot irritant",
+          nom: "Propos agaçants",
           tag: "réaction",
           texte:
-            "Après qu'un PJ a fait un jet, vous pouvez marquer un Stress pour le forcer à le relancer. Cette aptitude ne peut pas être utilisée si le PJ réussit de manière critique.",
+            "Lorsqu'un PJ effectue un jet, vous pouvez cocher un Stress pour le forcer à relancer le dé. Cette aptitude ne peut pas être utilisée si le PJ a obtenu un succès critique.",
         },
       ],
     },
@@ -9473,46 +9480,46 @@ const BESTIAIRE_DATA = {
       categorie: "Royaume",
       nom: "Archimage",
       description:
-        "Un chercheur de savoirs secrets, caché dans une tour remplie de tomes.",
-      motivation: "Corrompre, détruire, écraser par un pouvoir maléfique",
+        "Un chercheur de connaissances secrètes, reclus dans une tour remplie de grimoires.",
+      motivation: "corrompre, détruire, submerger de pouvoir maléfique",
       difficulte: 18,
       seuilMineur: 24,
       seuilMajeur: 45,
       blessure: 5,
       stress: 8,
       modAttaque: 5,
-      attaqueStandard: "Grand bâton de l'Archimage : longue, 3d10 mag",
-      experience: "Ésotérisme +4",
+      attaqueStandard: "Grand bâton d'archimage : longue, 3d10 mag",
+      experience: "Objets ésotériques +4",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "L'Archimage peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "L'Archimage peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Égide orbitale",
           tag: "passive",
           texte:
-            "Quand l'Archimage apparaît, il conjure six disques d'énergie magique qui orbitent autour de lui. Placez un dé d6 d'Égide sur ce bloc de stats avec la valeur 6 vers le haut. Quand un PJ réussit une attaque contre l'Archimage, lancez un d6. Si le résultat est inférieur ou égal à la valeur du dé d'Égide, faites baisser le dé d'Égide d'un cran et ignorez les dégâts. Un PJ peut faire un jet de Connaissance pour faire baisser le dé d'Égide de 1 en cas de succès ou de 2 en cas de succès avec Espoir.",
+            "Lorsque l'Archimage apparaît, il invoque six disques d'énergie magique qui gravitent autour de lui. Placez un dé d'Égide (d6) sur ce bloc de stats avec la face 6 visible Quand un PJ réussit une attaque contre l'Archimage, lancez un d6. Si le résultat est inférieur ou égal à la valeur du dé d'Égide, réduisez de 1 la valeur de ce dernier et ignorez les dégâts. Un PJ peut effectuer un jet de Savoir pour réduire de 1 la valeur du dé d'Égide en cas de succès, ou de 2 en cas de succès avec Espoir.",
         },
         {
           nom: "Salve de force",
           tag: "action",
           texte:
-            "Dépensez n'importe quel nombre de Peur et lancez autant de d4. L'Archimage déchaîne un nombre de projectiles de force magiques à tête chercheuse égal au résultat total. Pour chaque projectile, une créature à longue portée marque un PB. La même créature peut être ciblée par jusqu'à trois projectiles de force.",
+            "Dépensez autant de Peurs que vous le souhaitez et lancez autant de d4. L'Archimage lance un nombre de projectiles de force magiques infaillibles égal au résultat total. Pour chaque projectile de force, une créature jusqu'à Longue portée coche un PB. Une même créature peut être ciblée par un maximum de trois projectiles.",
         },
         {
           nom: "Boule de feu",
           tag: "action",
           texte:
-            "Marquez n'importe quel nombre de Stress pour cibler le même nombre de PJ à longue portée. Chaque cible doit réussir un jet de réaction d'Agilité ou subir 4d10 dégâts magiques.",
+            "Cochez autant de Stress que vous le souhaitez pour cibler le même nombre de PJ jusqu'à Longue portée. Toutes les cibles doivent réussir un jet de réaction d'Agilité ou subir 4d10 dégâts magiques.",
         },
         {
           nom: "Contresort",
           tag: "réaction",
           texte:
-            "Quand un PJ réussit un jet d'incantation, vous pouvez dépenser une Peur pour que l'Archimage fasse un jet de réaction avec une Difficulté égale au résultat du jet d'incantation. En cas de succès, le jet d'incantation du PJ échoue à la place, et vous placez un jeton sur ce bloc de stats. Réutiliser cette aptitude coûte un nombre de Peur supplémentaire égal au nombre de jetons sur ce bloc de stats. Vous ne pouvez pas contrer un succès critique.",
+            "Lorsqu'un PJ réussit un jet d'Incantation, vous pouvez dépenser une Peur pour que l'Archimage effectue un jet de réaction avec une Difficulté égale au résultat du jet d'Incantation. Sur un succès, le jet d'Incantation du PJ est un échec et vous placez un jeton sur ce bloc de stats. Utiliser à nouveau cette aptitude coûte un nombre de Peurs supplémentaires égal au nombre de jetons sur ce bloc de stats. Vous ne pouvez pas contrer un succès critique.",
         },
       ],
     },
@@ -9522,37 +9529,37 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Traqueur",
       categorie: "Aquatique",
-      nom: "Baudroie géante",
+      nom: "Charme-lanterne",
       description:
-        "Une immense créature aquatique qui attire les proies imprudentes à portée de ses mâchoires avec sa tige frontale pendante et métamorphe.",
+        "Une énorme créature aquatique qui attire ses proies imprudentes grâce à son pédoncule céphalique capable de changer de forme.",
       motivation:
-        "Appâter avec des savoirs secrets, refermer le piège, parler par une tige frontale transformée",
+        "parler par l'intermédiaire d'une tige céphalique métamorphosée, refermer le piège d'un coup, séduire grâce à un savoir secret",
       difficulte: 16,
       seuilMineur: 16,
       seuilMajeur: 32,
       blessure: 6,
       stress: 5,
       modAttaque: 3,
-      attaqueStandard: "Morsure : mêlée, 3d8+2 phy",
-      experience: "Charme +3, Secrets +3",
+      attaqueStandard: "Mâchoires : mêlée, 3d8+2 phy",
+      experience: "Charmer +3, Secrets +3",
       aptitudes: [
         {
-          nom: "Appât-sosie",
+          nom: "Pédoncule métamorphe",
           tag: "action",
           texte:
-            "La grappe membraneuse au bout de la tige frontale du Berneur peut prendre n'importe quelle forme humanoïde. Marquez un Stress pour choisir un PJ à courte portée. Son joueur doit vous dire qui son PJ trouverait le plus digne de confiance. La tige frontale du Berneur se transforme en cette personne et acquiert la capacité de parler avec sa voix.",
+            "La masse membraneuse située à l'extrémité du pédoncule du Charme-lanterne peut prendre n'importe quelle forme humanoïde. Cochez un Stress pour choisir un PJ jusqu'à Courte portée. Son joueur doit vous indiquer qui son PJ trouve le plus digne de confiance. Le pédoncule céphalique du Charme-lanterne prend l'apparence de cette personne et acquiert la capacité de parler avec sa voix.",
         },
         {
-          nom: "Appâter",
+          nom: "Attirer",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Berneur fasse une proposition séduisante à un PJ à courte portée. Le PJ doit réussir un jet de réaction de Présence (18) ou se déplacer au Corps à corps du Berneur. Si la tige frontale du Berneur est transformée en une personne que le PJ trouverait digne de confiance, il a le désavantage au jet de réaction.",
+            "Dépensez une Peur pour que le Charme-lanterne tente d'attirer un PJ jusqu'à Courte portée. Le PJ doit réussir un jet de réaction de Présence (18) ou se déplacer à portée de Mêlée du Charme-lanterne. Si le pédoncule du Charme-lanterne a pris la forme d'une personne en qui le PJ a confiance, ce dernier a un désavantage au jet de réaction.",
         },
         {
-          nom: "Engloutir",
+          nom: "Gulp",
           tag: "réaction",
           texte:
-            "Quand un PJ se déplace au Corps à corps, vous pouvez dépenser une Peur pour faire un jet d'attaque contre lui. En cas de succès, la cible subit 3d6 dégâts physiques et est Avalée. Tant qu'elle est Avalée, la cible est Bloquée et subit 3d6 dégâts physiques quand le Berneur prend la mise en avant. Le Berneur recrache toutes les créatures Avalées quand il subit des dégâts Majeurs ou Grave.",
+            "Lorsqu'un PJ se déplace en Mêlée, vous pouvez dépenser une Peur pour effectuer un jet d'attaque contre lui. Si l'attaque réussit, la cible subit 3d6 dégâts physiques et elle est Avalée. Tant qu'elle est Avalée, la cible est Bloquée et subit 3d6 dégâts physiques quand le Charme-lanterne est mis en avant. Le Charme-lanterne régurgite toutes les créatures Avalées quand il subit des dégâts Majeurs ou Graves.",
         },
       ],
     },
@@ -9562,10 +9569,10 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Social",
       categorie: "Mort-vivant",
-      nom: "Dandy",
+      nom: "Catrin",
       description:
-        "Un squelette somptueusement paré, doté d'un appétit sans fin pour l'or.",
-      motivation: "Dominer la conversation, chercher l'attention, tout voler",
+        "Un squelette richement paré, doté d'un appétit insatiable pour l'or.",
+      motivation: "attirer l'attention, dominer la conversation, tout dérober",
       difficulte: 17,
       seuilMineur: 20,
       seuilMajeur: 32,
@@ -9573,25 +9580,25 @@ const BESTIAIRE_DATA = {
       stress: 6,
       modAttaque: 3,
       attaqueStandard: "Flamme spirituelle : longue, 3d8+5 mag",
-      experience: "Opulence +2, Conteur +2",
+      experience: "Conteur +2, Opulence +2",
       aptitudes: [
         {
-          nom: "Attirée par la richesse",
+          nom: "Attiré par la richesse",
           tag: "passive",
           texte:
-            "Les PJ qui transportent au moins un sac d'or ont l'avantage aux jets de Présence faits pour influencer la Catrin.",
+            "Les PJ qui ont sur eux au moins un sac d'or ont l'avantage lors des jets de Présence visant à influencer le Catrin.",
         },
         {
           nom: "Le poids de l'opulence",
           tag: "action",
           texte:
-            "Dépensez une Peur pour tourner le regard de la Catrin vers le PJ qui porte le plus d'or. La cible doit réussir un jet de réaction d'Instinct ou perdre un Espoir pour chaque sac d'or qu'elle porte. Si le PJ perd son dernier Espoir ou n'a pas d'Espoir à perdre, il marque du Stress à la place.",
+            "Dépensez une Peur pour que le Catrin tourne son regard vers le PJ qui porte le plus d'or. La cible doit réussir un jet de réaction d'Instinct ou perdre un Espoir pour chaque sac d'or qu'elle transporte. Si le PJ perd son dernier Espoir ou s'il n'a plus d'Espoir à perdre, à la place il coche un Stress.",
         },
         {
           nom: "Échec coûteux",
           tag: "réaction",
           texte:
-            "Quand un PJ au Corps à corps échoue à un jet d'action, vous pouvez marquer un Stress pour que la Catrin lui dérobe sans vergogne une poignée d'or.",
+            "Lorsqu'un PJ en Mêlée rate un jet d'action, vous pouvez cocher un Stress pour que le Catrin lui vole effrontément une poignée d'or. X 5 À 7)",
         },
       ],
     },
@@ -9603,9 +9610,9 @@ const BESTIAIRE_DATA = {
       categorie: "Monstre",
       nom: "Chimère",
       description:
-        "Un monstre gigantesque cracheur de feu, à la tête de lion, au corps de chèvre et à la queue de serpent.",
+        "Un monstre géant cracheur de feu, doté d'une tête de lion, d'un corps de chèvre et d'une queue de serpent.",
       motivation:
-        "Jouer avec sa nourriture, patrouiller son territoire, massacrer le bétail",
+        "arpenter son territoire, jouer avec la nourriture, tuer du bétail",
       difficulte: 17,
       seuilMineur: 22,
       seuilMajeur: 40,
@@ -9616,28 +9623,28 @@ const BESTIAIRE_DATA = {
       experience: "Prédateur +3",
       aptitudes: [
         {
-          nom: "Mâchoires déchirantes",
+          nom: "Mâchoires déchiqueteuses",
           tag: "passive",
           texte:
-            "Quand la Chimère réussit une attaque contre un PJ, la cible doit marquer 2 emplacements d'Armure pour réduire la gravité d'un seuil.",
+            "Lorsque la Chimère réussit une attaque contre un PJ, la cible doit cocher 2 Emplacements d'armure pour réduire la gravité d'un seuil.",
         },
         {
-          nom: "Double griffe",
+          nom: "Double coup de griffes",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire deux attaques standard. Si les deux attaques réussissent contre la même cible, additionnez les dégâts.",
+            "Cochez un Stress pour effectuer deux attaques standard. Si les deux attaques touchent une même cible, leurs dégâts s'additionnent.",
         },
         {
           nom: "Souffle de feu",
           tag: "action",
           texte:
-            "Dépensez une Peur pour cibler jusqu'à trois PJ devant la Chimère à courte portée. Chaque cible doit faire un jet de réaction d'Agilité (20). Les cibles qui échouent subissent 3d12 dégâts magiques. Celles qui réussissent doivent choisir de marquer soit un emplacement d'Armure, soit un Stress.",
+            "Dépensez une Peur pour cibler jusqu'à trois PJ situés devant la Chimère à Courte portée. Chaque cible doit faire un jet de réaction d'Agilité (20). Celles qui échouent subissent 3d12 dégâts magiques. Celles qui réussissent doivent choisir entre cocher un Emplacement d'armure ou un Stress.",
         },
         {
-          nom: "Coup de serpent",
+          nom: "Frappe du serpent",
           tag: "réaction",
           texte:
-            "Quand un PJ à courte portée cible la Chimère avec une attaque, vous pouvez marquer un Stress pour attaquer le PJ en premier. En cas de succès, infligez 4d4+10 dégâts physiques et Empoisonnez-le jusqu'à son prochain repos ou jusqu'à ce qu'il réussisse un jet de Connaissance (20). Tant qu'il est Empoisonné, la cible doit lancer un d6 avant de faire un jet d'action. Sur un résultat de 3 ou moins, elle doit marquer un Stress.",
+            "Lorsqu'un PJ à Courte portée cible la Chimère avec une attaque, vous pouvez cocher un Stress pour attaquer ce PJ en premier. Sur un succès, infligez 4d4+10 dégâts physiques et le PJ est Empoisonné jusqu'à son prochain repos ou jusqu'à ce qu'il réussisse un jet de Savoir (20). Tant qu'elle est Empoisonnée, une cible doit lancer un d6 avant d'effectuer un jet d'action. Sur un résultat inférieur ou égal à 3, elle doit cocher un Stress.",
         },
       ],
     },
@@ -9647,11 +9654,11 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Traqueur",
       categorie: "Monstre",
-      nom: "Cryptimoth",
+      nom: "Cryptipyrale",
       description:
-        "Une grande créature phalène aux yeux rouges qui marche debout et présage des événements mystérieux ou maléfiques.",
+        "Une grande créature ressemblant à un papillon de nuit aux yeux rouges, qui marche debout et annonce des événements mystérieux ou maléfiques.",
       motivation:
-        "Faire de l'écholocalisation, voler silencieusement, se fondre dans l'ombre",
+        "écholocaliser, voler silencieusement, se fondre dans les ombres",
       difficulte: 14,
       seuilMineur: 16,
       seuilMajeur: 30,
@@ -9659,31 +9666,31 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 2,
       attaqueStandard: "Griffes : mêlée, 3d8+5 phy",
-      experience: "Sombres présages +3",
+      experience: "Sombres augures +3",
       aptitudes: [
         {
           nom: "Terrifiant",
           tag: "passive",
           texte:
-            "Quand le Cryptimoth réussit une attaque, tous les PJ à courte portée perdent un Espoir et vous gagnez une Peur.",
+            "Lorsque le Cryptipyrale réussit une attaque, tous les PJ à Courte portée perdent un Espoir et vous gagnez une Peur.",
         },
         {
-          nom: "Cri psychique",
+          nom: "Crissement psychique",
           tag: "action",
           texte:
-            "Dépensez 2 Peur pour que le Cryptimoth libère une explosion d'énergie psychique qui fait subir à chaque PJ à longue portée des visions de son effroyable destin. Chaque cible doit faire un jet de réaction de Perspicacité (16). Les cibles qui échouent subissent 3d8 dégâts magiques directs et deviennent Vulnérables jusqu'à leur prochain repos. Les cibles qui réussissent doivent marquer un Stress ou subir la moitié des dégâts.",
+            "Dépensez 2 Peurs pour que le Cryptipyrale libère une déflagration d'énergie psychique. Chaque PJ jusqu'à Longue portée a des visions du terrifiant destin qui le guette. Chaque cible doit faire un jet de réaction d'Instinct (16). Les cibles qui échouent subissent 3d8 dégâts magiques directs et sont Vulnérables jusqu'à leur prochain repos. Les cibles qui réussissent doivent cocher un Stress ou subir la moitié des dégâts.",
         },
         {
           nom: "Essaim d'ombres",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Cryptimoth conjure un essaim de créatures d'ombre semblables à des phalènes à longue portée. L'essaim remplit une zone à courte portée et bloque la ligne de vue. Les créatures qui ne sont pas des Cryptimoths sont Vulnérables à l'intérieur de cette zone et doivent marquer un Stress pour la traverser. Un PJ peut dissiper l'essaim avec un jet d'incantation (12) réussi.",
+            "Dépensez une Peur pour que la Cryptipyrale fasse apparaître un essaim de créatures d'ombre ressemblant à des papillons de nuit jusqu'à Longue portée. L'essaim occupe une zone à Courte portée et bloque le champ de vision. Les créatures qui ne sont pas des Cryptipyrales sont Vulnérables dans cette zone et doivent cocher un Stress pour la traverser. Un PJ peut dissiper l'essaim en réussissant un jet d'Incantation (12).",
         },
         {
-          nom: "Regard paranoïaque",
+          nom: "Regard de paranoïa",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Cryptimoth plonge son regard dans les yeux d'un PJ à courte portée et le rende Paranoïaque. Tant qu'il est Paranoïaque, le PJ se méfie des autres PJ et ne peut pas Aider un allié ni participer aux jets d'équipe. Pour lever cet état, le PJ doit réussir un jet de Perspicacité (16) ou participer à l'action de temps mort Préparer avec un ou plusieurs membres de son groupe pendant un repos.",
+            "Dépensez une Peur pour que le Cryptipyrale fixe du regard un PJ situé jusqu'à Courte portée et le rende Paranoïaque. Tant qu'il est Paranoïaque, la victime se méfie des autres PJ et ne peut Aider un allié ou participer à des jets d'Équipe. Pour effacer cet état, le PJ doit réussir un jet d'Instinct (16) ou, pendant un repos, participer à l'acte de pause Se préparer avec au moins un autre membre du groupe.",
         },
       ],
     },
@@ -9693,11 +9700,10 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Social",
       categorie: "Déchu",
-      nom: "Démon métamorphe",
+      nom: "Fiélon métamorphe",
       description:
-        "Une entité maléfique qui usurpe l'identité d'une personne de confiance.",
-      motivation:
-        "Usurper l'identité, semer la discorde, pousser à la trahison",
+        "Une entité maléfique qui se fait passer pour une personne de confiance.",
+      motivation: "inciter à la trahison, semer la zizanie, usurper l'identité",
       difficulte: 17,
       seuilMineur: 20,
       seuilMajeur: 32,
@@ -9705,37 +9711,37 @@ const BESTIAIRE_DATA = {
       stress: 8,
       modAttaque: 3,
       attaqueStandard: "Lame cachée : mêlée, 3d8+3 phy",
-      experience: "Manipuler +3, Imiter +2",
+      experience: "Manipulation +3, Imitateur +2",
       aptitudes: [
         {
-          nom: "Nature démoniaque",
+          nom: "Nature fiélonique",
           tag: "passive",
           texte:
-            "Le Démon a une résistance aux dégâts magiques et ne peut pas être dupé par des illusions magiques.",
+            "Le Fiélon est résistant aux dégâts magiques et ne peut pas être trompé par des illusions magiques.",
         },
         {
-          nom: "Usurper",
+          nom: "Usurpation d'identité",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Démon se transforme magiquement en un humanoïde avec lequel il a déjà interagi. Un PJ qui cible le Démon alors qu'il a l'apparence d'une personne que le PJ aime doit réussir un jet de réaction d'Instinct, sinon l'attaque échoue et le PJ doit marquer un Stress.",
+            "Dépensez une Peur pour que le Fiélon se transforme par magie en un humanoïde avec lequel il a déjà interagi. Un PJ qui cible le Fiélon alors que celui-ci a pris l'apparence d'une personne qui lui est chère doit réussir un jet de réaction d'Instinct ou l'attaque échoue et le PJ doit cocher un Stress.",
         },
         {
           nom: "Devenir invisible",
           tag: "action",
           texte:
-            "Marquez un Stress pour rendre le Démon Caché jusqu'à ce qu'il fasse un jet d'action ou subisse des dégâts.",
+            "Cochez un Stress pour que le Fiélon soit Caché jusqu'à ce qu'il effectue un jet d'action ou subisse des dégâts.",
         },
         {
-          nom: "Conseil perfide",
+          nom: "Conseil sournois",
           tag: "réaction",
           texte:
-            "Quand un PJ fait un jet d'action alors que le Démon est dans la scène, vous pouvez marquer un Stress pour ajouter 1d6 au résultat de son dé de Peur.",
+            "Lorsqu'un PJ effectue un jet d'action alors que le Fiélon est présent dans la scène, vous pouvez cocher un Stress afin d'ajouter 1d6 au résultat de son dé de Peur.",
         },
         {
           nom: "Démasqué ! (Changement de phase)",
           tag: "réaction",
           texte:
-            "Quand le Démon est vaincu ou que les PJ découvrent sa véritable identité, remplacez le Démon par le Démon métamorphe dévoilé et mettez-le immédiatement en avant.",
+            "Lorsque le Fiélon est vaincu ou que les PJ découvrent sa véritable identité, remplacez le Fiélon par un Fiélon métamorphe révélé et mettez-le immédiatement en avant.",
         },
       ],
     },
@@ -9745,11 +9751,11 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Solo",
       categorie: "Déchu",
-      nom: "Démon métamorphe Démasqué",
+      nom: "Fiélon métamorphe révélé",
       description:
-        "Un humanoïde gigantesque à la tête d'insecte et à plusieurs paires d'yeux rouges lumineux.",
+        "Un humanoïde imposant, doté d'une tête d'insecte et de plusieurs paires d'yeux rouges brillants.",
       motivation:
-        "Réclamer des âmes, semer la confusion et la tromperie, s'échapper vers les Cercles inférieurs, se téléporter",
+        "réclamer des âmes, semer la confusion et égarer, s'échapper vers les Cercles inférieurs, se téléporter",
       difficulte: 17,
       seuilMineur: 20,
       seuilMajeur: 32,
@@ -9763,37 +9769,37 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Démon peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Fiélon peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
-          nom: "Résistance démoniaque",
+          nom: "Résistance fiélonique",
           tag: "passive",
           texte:
-            "Le Démon a une résistance aux dégâts magiques et ne peut pas être dupé par des illusions magiques.",
+            "Le Fiélon est résistant aux dégâts magiques et ne peut pas être trompé par des illusions magiques.",
         },
         {
           nom: "Rage démoniaque",
           tag: "action",
           texte:
-            "Dépensez une Peur pour faire une attaque standard avec un bonus au jet d'attaque égal au Stress que le Démon a marqué. En cas de succès, l'attaque inflige des dégâts directs.",
+            "Dépensez une Peur pour effectuer une attaque standard avec un bonus au jet d'attaque égal au nombre de Stress que le Fiélon a cochés. Sur un succès, l'attaque inflige des dégâts directs.",
         },
         {
-          nom: "Salle des miroirs",
+          nom: "Galerie des miroirs",
           tag: "action",
           texte:
-            "Marquez 2 Stress pour que le Démon invoque quatre doubles illusoires et active un compte à rebours de Duplicata (4). Quand le Démon est ciblé par une attaque, il gagne un bonus à sa Difficulté égal à la valeur actuelle du dé du compte à rebours. Le compte à rebours avance quand un PJ échoue à une attaque contre le Démon. Quand il arrive à terme, les doubles disparaissent.",
+            "Cochez 2 Stress pour que le Fiélon invoque quatre doubles illusoires et active un compte à rebours de doubles (4). Quand le Fiélon est ciblé par une attaque, il bénéficie d'un bonus à sa Difficulté égal à la valeur actuelle du dé de compte à rebours. Le compte à rebours diminue quand un PJ rate une attaque contre le Fiélon. Quand il arrive à terme, les doubles disparaissent",
         },
         {
-          nom: "Griffe éclair",
+          nom: "Griffe fulgurante",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Démon libère un arc d'énergie magique. Faites un jet d'attaque contre toutes les cibles à courte portée. Les cibles contre lesquelles l'attaque réussit subissent 3d20 dégâts magiques.",
+            "Dépensez une Peur pour que le Fiélon libère un arc d'énergie magique. Effectuez une attaque contre toutes les cibles à Courte portée. Celles qui sont touchées subissent 3d20 dégâts magiques.",
         },
         {
-          nom: "Jeux de l'esprit",
+          nom: "Jeux d'esprit",
           tag: "réaction",
           texte:
-            "Quand une attaque ciblant le Démon depuis une distance supérieure à très courte portée réussit avec Peur, vous pouvez marquer un Stress pour que le Démon échange instantanément sa place avec un PJ à très courte portée. Le PJ subit les dégâts à la place.",
+            "Lorsqu'une attaque visant le Fiélon depuis une portée supérieure à Très courte réussit avec Peur, vous pouvez cocher un Stress pour que le Fiélon échange instantanément sa place avec un PJ situé à Très courte portée. Ce PJ subit les dégâts à sa place.",
         },
       ],
     },
@@ -9805,29 +9811,29 @@ const BESTIAIRE_DATA = {
       categorie: "Draconien",
       nom: "Drake",
       description:
-        "Un quadrupède griffu au corps serpentin recouvert d'écailles, qui se met volontiers au service de ses cousins, les dragons.",
+        "Un quadrupède griffu au corps écailleux et serpentiforme, qui se met volontiers au service de ses cousins, les dragons.",
       motivation:
-        "Enrouler et écraser, protéger son maître, se faufiler dans les antres et les ruines, frapper en premier",
+        "frapper le premier, protéger le maître, s'enrouler et écraser, se faufiler dans les repaires et les ruines",
       difficulte: 14,
       seuilMineur: 16,
       seuilMajeur: 30,
       blessure: 5,
       stress: 3,
       modAttaque: 4,
-      attaqueStandard: "Griffes et dents : mêlée, 3d8+5 phy",
+      attaqueStandard: "Griffes & dents : mêlée, 3d8+5 phy",
       experience: "Vicieux +3",
       aptitudes: [
         {
           nom: "Impitoyable (2)",
           tag: "passive",
           texte:
-            "Le Drake peut être mis en avant jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Drake peut être mis en avant jusqu'à deux fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Chien de garde",
           tag: "réaction",
           texte:
-            "Quand un PJ s'apprête à infliger des dégâts à une créature à courte portée, vous pouvez marquer un Stress pour que le Drake se déplace afin d'intercepter l'attaque et subisse les dégâts à la place. Si l'attaquant est au Corps à corps de la nouvelle position du Drake, vous pouvez mettre immédiatement le Drake en avant sans dépenser de Peur.",
+            "Lorsqu'un PJ inflige des dégâts à une créature à Courte portée, vous pouvez cocher un Stress pour que le Drake se déplace afin d'intercepter l'attaque et en subir les dégâts à sa place. Si l'attaquant se trouve en Mêlée par rapport à la nouvelle positiod du Drake, vous pouvez immédiatement le mettre en avant sans dépenser de Peur.",
         },
       ],
     },
@@ -9839,41 +9845,41 @@ const BESTIAIRE_DATA = {
       categorie: "Mort-vivant",
       nom: "Dullahan",
       description:
-        "Un spectre à cheval tenant sa propre tête tranchée dans une main et brandissant dans l'autre un fouet fait d'une colonne vertébrale humaine.",
+        "Un spectre à cheval tenant sa propre tête coupée dans une main et brandissant un fouet fabriqué à partir d'une colonne vertébrale humaine dans l'autre.",
       motivation:
-        "Condamner d'un regard, galoper sur l'eau, donner de lourds coups de sabots",
+        "condamner d'un seul regard, donner de puissants coups de sabots, galoper sur l'eau",
       difficulte: 17,
       seuilMineur: 22,
       seuilMajeur: 40,
       blessure: 7,
       stress: 4,
       modAttaque: 3,
-      attaqueStandard: "Fouet d'épine dorsale : très courte, 3d10+1 mag",
+      attaqueStandard: "Fouet vertébral : très courte, 3d10+1 mag",
       experience: "Nocturne +3",
       aptitudes: [
         {
-          nom: "Spectre",
+          nom: "Ectoplasme",
           tag: "passive",
           texte:
-            "Le Dullahan a une résistance aux dégâts physiques. Marquez un Stress pour vous déplacer jusqu'à courte portée à travers des objets solides.",
+            "Le Dullahan est résistant aux dégâts physiques. Cochez un Stress pour avancer à Courte portée à travers des objets solides.",
         },
         {
           nom: "Monture spectrale",
           tag: "passive",
           texte:
-            "Tant qu'il est en selle, le Dullahan peut se déplacer jusqu'à longue portée au lieu de courte portée avant d'agir. Si le Dullahan est désarçonné, sa monture disparaît jusqu'à ce que vous marquiez un Stress pour la convoquer de nouveau. Le Dullahan est Vulnérable tant qu'il n'est pas sur son cheval.",
+            "Tant qu'il chevauche sa monture, le Dullahan peut se déplacer jusqu'à Longue portée au lieu de Courte portée avant de faire une action. Si le Dullahan est désarçonné, sa monture disparaît jusqu'à ce que vous cochiez un Stress pour l'invoquer à nouveau. Le Dullahan est Vulnérable tant qu'il ne chevauche pas sa monture.",
         },
         {
-          nom: "Frappe du fouet d'os",
+          nom: "Frappe de fouet d'os",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre une cible au Corps à corps. En cas de succès, la cible subit 4d4+10 dégâts physiques directs et est Vulnérable jusqu'à ce qu'elle efface un PB.",
+            "Cochez un Stress pour porter une attaque contre une cible en Mêlée. Sur un succès, la cible subit 4d4+10 dégâts physiques directs et elle est Vulnérable jusqu'à ce qu'elle efface un PB.",
         },
         {
-          nom: "Regard de la mort",
+          nom: "Regard mortel",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir un PJ à longue portée. La cible doit faire un jet de réaction de Présence (19). En cas de succès, elle marque un Stress. En cas d'échec, elle marque un PB et active un compte à rebours de Destin funeste (4). Il avance quand le Dullahan est mis en avant. Quand il arrive à terme, la cible fait une action de mort. Si le Dullahan est vaincu ou que les PJ prennent un repos, tous les comptes à rebours de Destin funeste prennent fin.",
+            "Dépensez une Peur pour choisir un PJ jusqu'à Longue portée. La cible doit faire un jet de réaction de Présence (19). Sur un succès, elle coche un Stress. En cas d'échec, elle coche un PB et active un compte à rebours funeste (4). Il diminue quand le Dullahan est mis en avant. Quand il arrive à terme, la cible doit faire un acte de mort. Si le Dullahan est vaincu ou que les PJ se reposent, tous les comptes à rebours funestes cessent.",
         },
       ],
     },
@@ -9883,37 +9889,37 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Horde",
       categorie: "Monstre",
-      nom: "Enfants de la nuit (2/PB)",
+      nom: "Enfant de la nuit (2/PB)",
       description:
-        "Un assortiment grouillant de démons nocturnes sous l'emprise d'un mal ancien.",
+        "Une multitude de créatures nocturnes maléfiques sous l'emprise d'un mal ancestral.",
       motivation:
-        "Ramener les victimes au maître, envahir les colonies, ramper dans l'ombre",
+        "infester des communautés, ramener des victimes au maître, se faufiler dans l'ombre",
       difficulte: 16,
       seuilMineur: 17,
       seuilMajeur: 32,
       blessure: 7,
       stress: 4,
       modAttaque: 1,
-      attaqueStandard: "Crocs et griffes : mêlée, 3d6+8 phy",
+      attaqueStandard: "Crocs & griffes : mêlée, 3d6+8 phy",
       experience: "Terroriser +3",
       aptitudes: [
         {
           nom: "Horde (2d6+2)",
           tag: "passive",
           texte:
-            "Quand les Enfants de la nuit ont marqué la moitié ou plus de leurs PB, leur attaque standard inflige 2d6+2 dégâts physiques à la place.",
+            "Lorsque les Enfants de la nuit ont coché au moins la moitié de leurs PB, leur attaque standard n'inflige plus que 2d6+2 dégâts physiques.",
         },
         {
-          nom: "Gonfler les rangs",
+          nom: "Grossir les rangs",
           tag: "action",
           texte:
-            "Une fois par scène, marquez n'importe quel nombre de Stress pour que les Enfants de la nuit ouvrent un portail qui déverse des renforts et regarnit les rangs de la Horde. Effacez un nombre de PB égal au nombre de Stress marqués.",
+            "Une fois par scène, cochez autant de Stress que vous le souhaitez pour que les Enfants de la nuit ouvrent un portail d'où jaillissent des renforts qui viennent grossir les rangs de la Horde. Effacez un nombre de PB égal au nombre de Stress cochés.",
         },
         {
           nom: "Submerger",
           tag: "réaction",
           texte:
-            "Quand les Enfants de la nuit marquent des PB à cause d'une attaque au Corps à corps, vous pouvez marquer un Stress pour faire une attaque standard contre l'attaquant.",
+            "Quand les Enfants de la nuit cochent des PB à la suite d'une attaque en Mêlée, vous pouvez cocher un Stress pour effectuer une attaque standard contre leur assaillant.",
         },
       ],
     },
@@ -9923,43 +9929,43 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Meneur",
       categorie: "Aquatique",
-      nom: "Habitant des profondeurs",
+      nom: "Guetteur des profondeurs",
       description:
-        "Une immense lamproie psychique aux yeux noir de jais et aux tentacules toxiques.",
+        "Une énorme lamproie psychique aux yeux d'un noir d'encre et dotée de tentacules toxiques.",
       motivation:
-        "Abuser de son pouvoir, chercher l'adoration, traquer les ruines englouties",
+        "abuser de son pouvoir, explorer des ruines englouties, rechercher l'adoration",
       difficulte: 17,
       seuilMineur: 22,
       seuilMajeur: 42,
       blessure: 6,
       stress: 6,
       modAttaque: 5,
-      attaqueStandard: "Dents et tentacules : courte, 3d10+4 phy",
-      experience: "Mystères anciens +2, Eaux sombres +2",
+      attaqueStandard: "Dents & tentacules : courte, 3d10+4 phy",
+      experience: "Anciens mystères +2, Eaux sombres +2",
       aptitudes: [
         {
-          nom: "Explosion psychique",
+          nom: "Déflagration psychique",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir jusqu'à trois cibles à courte portée et les forcer à faire un jet de réaction d'Instinct ou de Connaissance. Les cibles qui réussissent marquent un Stress. Les cibles qui échouent subissent 3d10+4 dégâts magiques directs et sont Vulnérables jusqu'à ce qu'elles prennent la mise en avant.",
+            "Dépensez une Peur pour choisir jusqu'à trois cibles à Courte portée et les forcer à effectuer un jet de réaction d'Instinct ou de Savoir. Celles qui réussissent cochent un Stress. Celles qui ratent subissent 3d10+4 dégâts magiques directs et sont Vulnérables jusqu'à ce qu'elles soient mises en avant.",
         },
         {
-          nom: "Drain cérébral",
+          nom: "Mort cérébrale",
           tag: "action",
           texte:
-            "Marquez un Stress pour choisir un PJ Vulnérable à très courte portée. La cible marque 1d4 Stress et l'Habitant des profondeurs efface un nombre égal de PB.",
+            "Cochez un Stress pour choisir un PJ Vulnérable à Très courte portée. La cible coche 1d4 Stress et le Guetteur des profondeurs efface le même nombre de PB.",
         },
         {
           nom: "Appel des profondeurs",
           tag: "action",
           texte:
-            "Dépensez 2 Peur pour invoquer 1d4 Ondins maudits, qui apparaissent à longue portée et prennent immédiatement la mise en avant.",
+            "Dépensez 2 Peurs pour invoquer 1d4 Ondins maudits qui apparaissent à Longue portée et sont immédiatement mis en avant.",
         },
         {
-          nom: "Contamination muqueuse",
+          nom: "Contamination des muqueuses",
           tag: "action",
           texte:
-            "Faites un jet d'attaque contre un PJ à très courte portée. En cas de succès, l'Habitant des profondeurs immobilise la cible avec ses tentacules et la recouvre d'une vase toxique. La cible est Bloquée jusqu'à ce qu'elle se libère ou se dégage avec un jet de Force ou de Finesse réussi. Chaque fois que l'Habitant des profondeurs est mis en avant, tous les PJ ainsi Bloqués subissent 3d8 dégâts physiques directs. L'Habitant des profondeurs libère toutes les créatures qu'il a Bloquées quand il est vaincu ou subit des dégâts Grave.",
+            "Effectuez un jet d'attaque contre un PJ à Très courte portée. Sur un succès, le Guetteur des profondeurs utilise ses tentacules pour immobiliser la cible et la couvrir d'un limon toxique. La cible est Bloquée jusqu'à ce qu'elle se libère ou s'échappe en réussissant un jet de Force ou de Finesse. Chaque fois que le Guetteur des profondeurs est mis en avant, tous les PJ Bloqués de cette manière subissent 3d8 dégâts physiques directs. Le Guetteur des profondeurs libère toutes les créatures Bloquées par lui quand il est vaincu ou subit des dégâts Graves.",
         },
       ],
     },
@@ -9971,53 +9977,53 @@ const BESTIAIRE_DATA = {
       categorie: "Draconien",
       nom: "Jeune dragon de feu",
       description:
-        "Un dragon cramoisi aux quatre membres puissants et aux ailes fumantes.",
+        "Un dragon pourpre doté de quatre membres puissants et d'ailes fumantes.",
       motivation:
-        "Brûler, défendre son antre, entrer en éruption, voler, déchiqueter, prendre",
+        "déchiqueter, défendre son repaire, incendier, prendre, surgir, voler",
       difficulte: 18,
       seuilMineur: 21,
       seuilMajeur: 34,
       blessure: 10,
       stress: 6,
       modAttaque: 7,
-      attaqueStandard: "Morsure et griffes : courte, 4d10 phy",
-      experience: "Rage ardente +3",
+      attaqueStandard: "Morsure & griffes : courte, 4d10 phy",
+      experience: "Rage incandescente +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Dragon peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Dragon peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Intimidant",
           tag: "passive",
           texte:
-            "Quand vous dépensez une Peur pour mettre le Dragon en avant, tous les PJ à courte portée doivent marquer un Stress ou perdre un Espoir.",
+            "Quand vous dépensez une Peur pour mettre en avant le Dragon, tous les PJ jusqu'à Courte portée doivent cocher un Stress ou perdre un Espoir.",
         },
         {
           nom: "Souffle de flammes",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Dragon déchaîne un souffle de flammes sur toutes les cibles devant lui à courte portée. Chaque cible doit faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 4d8+3 dégâts magiques. Les cibles qui réussissent doivent marquer un Stress ou subir la moitié des dégâts. Une cible qui marque des PB à cause de cette attaque devient aussi Vulnérable jusqu'à ce qu'elle efface un PB.",
+            "Dépensez une Peur pour que le Dragon lance une déflagration de flammes contre toutes les cibles situées devant lui à Courte portée. Chaque cible doit faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 4d8+3 dégâts magiques. Les cibles qui réussissent doivent cocher un Stress ou subir la moitié des dégâts. Les cibles qui cochent des PB à cause de cette attaque sont Vulnérables jusqu'à ce qu'elles effacent un PB.",
         },
         {
           nom: "Éruption",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Dragon fende la terre d'un coup de queue, déclenchant une explosion de lave. Choisissez un point à longue portée. Chaque PJ sur la ligne entre le Dragon et le point choisi doit réussir un jet de réaction d'Agilité ou être brûlé et devenir Vulnérable jusqu'à son prochain repos. Vous gagnez une Peur pour chaque PJ qui échoue.",
+            "Dépensez une Peur pour que le Dragon fende le sol de sa queue, déclenchant ainsi une explosion de lave. Choisissez un point jusqu'à Longue portée. Chaque PJ sur la ligne entre le Dragon et le point choisi doit réussir un jet de réaction d'Agilité ou être brûlé et devenir Vulnérable jusqu'à son prochain repos. Vous gagnez une Peur pour chaque PJ ayant échoué.",
         },
         {
           nom: "Écailles ardentes",
           tag: "réaction",
           texte:
-            "Quand une créature à très courte portée attaque le Dragon, l'attaquant doit marquer un Stress.",
+            "Lorsqu'une créature jusqu'à Très courte portée attaque le Dragon, l'attaquant doit cocher un Stress.",
         },
         {
-          nom: "Taillade et brûlure",
+          nom: "Lacérer et brûler",
           tag: "réaction",
           texte:
-            "Quand le Dragon réussit une attaque standard, vous gagnez une Peur et pouvez marquer un Stress pour que l'attaque inflige 10 dégâts magiques supplémentaires.",
+            "Lorsque le Dragon réussit une attaque standard, vous gagnez une Peur et pouvez cocher un Stress pour que l'attaque inflige 10 dégâts magiques supplémentaires.",
         },
       ],
     },
@@ -10029,35 +10035,35 @@ const BESTIAIRE_DATA = {
       categorie: "Monstre",
       nom: "Lamie",
       description:
-        "Un monstre humanoïde à queue de serpent qui rôde la nuit pour absorber l'énergie vitale des dormeurs.",
+        "Un monstre humanoïde à queue de serpent qui rôde la nuit pour absorber l'énergie vitale des personnes endormies.",
       motivation:
-        "Attaquer les imprudents, éviter la lumière du soleil, drainer la force vitale, endormir, se faufiler dans les hautes herbes",
+        "absorber la force vitale, attaquer ceux qui ne se doutent de rien, endormir, éviter la lumière du soleil, se faufiler dans les hautes herbes",
       difficulte: 17,
       seuilMineur: 18,
       seuilMajeur: 35,
       blessure: 6,
       stress: 5,
       modAttaque: 3,
-      attaqueStandard: "Dague courbe : mêlée, 3d8+4 phy",
-      experience: "Serpentine +3",
+      attaqueStandard: "Dague incurvée : mêlée, 3d8+4 phy",
+      experience: "Sournois +3",
       aptitudes: [
         {
           nom: "Constriction",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Lamie enroule sa queue autour d'un PJ au Corps à corps et serre. La cible doit réussir un jet de réaction de Finesse ou devenir Étreinte jusqu'à ce que la Lamie se déplace ou subisse des dégâts Majeurs ou supérieurs. Tant qu'elle est Étreinte, la cible est Bloquée et doit marquer un Stress quand la Lamie prend la mise en avant.",
+            "Cochez un Stress pour que la Lamie enroule sa queue autour d'un PJ en Mêlée et le broie. La cible doit réussir un jet de réaction de Finesse ou être Étreinte jusqu'à ce que la Lamie se déplace ou subisse des dégâts Majeurs ou supérieurs. Tant qu'elle est Étreinte, la cible est Bloquée et doit cocher un Stress lorsque la Lamie est mise en avant.",
         },
         {
-          nom: "Drain de vie",
+          nom: "Absorption de vie",
           tag: "action",
           texte:
-            "Marquez un Stress pour forcer une cible Vulnérable ou Bloquée au Corps à corps à marquer 1d4-1 PB. La Lamie efface alors un nombre égal de PB.",
+            "Cochez un Stress pour forcer une cible Vulnérable ou Bloquée en Mêlée à cocher 1d4-1 PB. Puis la Lamie efface un nombre égal de PB.",
         },
         {
-          nom: "Toxine soporifique",
+          nom: "Toxine du sommeil",
           tag: "réaction",
           texte:
-            "Quand la Lamie réussit une attaque standard contre un PJ, vous pouvez dépenser une Peur pour le rendre Vulnérable jusqu'à ce qu'il réussisse un jet d'Instinct (19).",
+            "Lorsque la Lamie réussit une attaque standard contre un PJ, vous pouvez dépenser une Peur pour le rendre Vulnérable jusqu'à ce qu'il réussisse un jet d'Instinct (19).",
         },
       ],
     },
@@ -10067,9 +10073,9 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Solo",
       categorie: "Bête",
-      nom: "Lapin cramoisi",
-      description: "Un lapin aux yeux rouges qui ne pense qu'au meurtre.",
-      motivation: "Être mignon, viser la gorge, sautiller",
+      nom: "Lièvre pourpre",
+      description: "Un lapin aux yeux rouges qui ne pense qu'à tuer.",
+      motivation: "être mignon, sautiller partout, viser la gorge",
       difficulte: 18,
       seuilMineur: 20,
       seuilMajeur: 35,
@@ -10083,37 +10089,37 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Lapin peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Lièvre peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
-          nom: "« Aww... »",
+          nom: "« Ohhh… »",
           tag: "passive",
           texte:
-            "Quand le Lapin apparaît pour la première fois, il est Trop mignon. Pour attaquer une créature Trop mignonne, un PJ doit réussir un jet de réaction d'Instinct (20). Levez l'état Trop mignon si un PJ inflige des dégâts au Lapin ou si le Lapin attaque un PJ.",
+            "Quand le Lièvre apparaît pour la première fois, il est Trop mignon. Pour attaquer une créature Trop mignonne, un PJ doit réussir un jet de réaction d'Instinct (20). Effacez l'état Trop mignon si un PJ inflige des dégâts au Lièvre ou si ce dernier attaque un PJ.",
         },
         {
           nom: "Terrifiant",
           tag: "passive",
           texte:
-            "Quand le Lapin réussit une attaque, tous les PJ à courte portée perdent un Espoir et vous gagnez une Peur.",
+            "Lorsque le Lièvre réussit une attaque, tous les PJ à Courte portée perdent un Espoir et vous gagnez une Peur.",
         },
         {
-          nom: "Frappe jugulaire bondissante",
+          nom: "Frappe bondissante à la jugulaire",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Lapin bondisse au Corps à corps d'une cible à longue portée et fasse une attaque contre elle. En cas de succès, infligez 3d20 dégâts physiques directs. Si la cible marque des PB à cause de cette attaque, elle devient Vulnérable jusqu'à ce qu'elle efface un PB.",
+            "Dépensez une Peur pour que le Lièvre bondisse à portée de Mêlée d'une cible située jusqu'à Longue portée et effectue une attaque contre elle. Sur un succès, infligez 3d20 dégâts physiques directs. Si la cible coche des PB à cause de cette attaque, elle est Vulnérable jusqu'à ce qu'elle efface un PB.",
         },
         {
-          nom: "Esquive",
+          nom: "Évasif",
           tag: "réaction",
           texte:
-            "Quand le Lapin devrait subir des dégâts, lancez un d6. Sur un 4 ou plus, divisez les dégâts par deux. Si les dégâts avaient déjà été divisés par deux, le Lapin ne subit aucun dégât.",
+            "Lorsque le Lièvre subit des dégâts, lancez un d6. Sur un résultat supérieur ou égal à 4, réduisez les dégâts de moitié. Si les dégâts étaient déjà réduits de moitié, le Lièvre n'en subit aucun.",
         },
         {
           nom: "« Fuyez ! »",
           tag: "réaction",
           texte:
-            "Quand un PJ sans Espoir prend la mise en avant à très longue portée du Lapin, il doit réussir un jet de réaction de Présence ou utiliser son action pour fuir le champ de bataille jusqu'à ce qu'il dépense un Espoir pour revenir.",
+            "Lorsqu'un PJ sans Espoir est mis en avant jusqu'à Très longue portée du Lièvre, il doit réussir un jet de réaction de Présence ou utiliser son action pour fuir le champ de bataille jusqu'à ce qu'il dépense un Espoir pour y revenir.",
         },
       ],
     },
@@ -10125,16 +10131,16 @@ const BESTIAIRE_DATA = {
       categorie: "Divin",
       nom: "Licorne",
       description:
-        "Un avatar céleste de la bonté sous la forme d'un cheval d'une beauté surnaturelle, au front orné d'une longue corne spiralée.",
+        "Un avatar céleste de la bonté, prenant la forme d'un cheval d'une beauté surnaturelle avec une longue corne en spirale jaillissant de sa tête.",
       motivation:
-        "Tenir le mal à distance, protéger le sacré, percevoir les émotions et les intentions",
+        "déjouer le mal, percevoir les émotions et les intentions, protéger ce qui est sacré",
       difficulte: 17,
       seuilMineur: 19,
       seuilMajeur: 36,
       blessure: 7,
       stress: 5,
       modAttaque: 3,
-      attaqueStandard: "Sabot et corne : mêlée, 3d10+3 mag",
+      attaqueStandard: "Sabot & corne : mêlée, 3d10+3 mag",
       experience: "Magie +3, Nature +3",
       aptitudes: [
         {
@@ -10147,19 +10153,19 @@ const BESTIAIRE_DATA = {
           nom: "Toucher guérisseur",
           tag: "action",
           texte:
-            "La Licorne touche un allié au Corps à corps de sa corne et lui transmet une énergie guérisseuse. Marquez n'importe quel nombre de Stress pour effacer un nombre égal de PB de l'allié.",
+            "La Licorne touche de sa corne un allié en Mêlée et canalise en lui une énergie curative. Cochez autant de Stress que vous le souhaitez pour effacer autant de PB.",
         },
         {
           nom: "Aura protectrice",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Licorne conjure une aura magique étincelante. Tant que l'aura est active, les jets d'attaque faits contre la Licorne ou un allié à très courte portée sont faits avec désavantage. Cet effet dure jusqu'à ce que la Licorne subisse des dégâts.",
+            "Cochez un Stress pour que la Licorne crée une aura magique étincelante. Tant que l'aura est active, les jets d'attaque contre la licorne ou un allié jusqu'à Très courte portée ont un désavantage. Cet effet dure jusqu'à ce que la Licorne subisse des dégâts.",
         },
         {
           nom: "Téléportation",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Licorne se téléporte jusqu'à très longue portée. La Licorne peut emmener avec elle jusqu'à trois alliés à très courte portée.",
+            "Cochez un Stress pour que la Licorne se téléporte jusqu'à Très longue portée. La Licorne peut transporter jusqu'à trois alliés situés à Très courte portée d'elle.",
         },
       ],
     },
@@ -10171,53 +10177,53 @@ const BESTIAIRE_DATA = {
       categorie: "Monstre",
       nom: "Manticore",
       description:
-        "Une bête légendaire au visage humain, au corps de lion, à la queue de scorpion et aux ailes de dragon.",
+        "Une créature légendaire dotée d'un visage humain, d'un corps de lion, d'une queue de scorpion et d'ailes de dragon.",
       motivation:
-        "Mordre, griffer, bondir, poser des énigmes, lacérer, fondre en piqué, tromper",
+        "attaquer en piqué, balayer, bondir, griffer, mordre, poser des énigmes, tromper",
       difficulte: 17,
       seuilMineur: 20,
       seuilMajeur: 35,
       blessure: 12,
       stress: 6,
       modAttaque: 6,
-      attaqueStandard: "Crocs et griffes : très courte, 3d12+6 phy",
-      experience: "Végétation luxuriante +3, Énigmes +3",
+      attaqueStandard: "Dents & griffes : très courte, 3d12+6 phy",
+      experience: "Énigmes +3, Proliférer +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "La Manticore peut être mise en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour la mettre en avant.",
+            "La Manticore peut être mise en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
-          nom: "Dis-moi une devinette",
+          nom: "Devinette",
           tag: "passive",
           texte:
-            "La Manticore est obsédée par les énigmes et peut être distraite par des casse-tête, des jeux de mots ou d'autres divertissements semi-intellectuels.",
+            "La Manticore est obsédée par les énigmes et peut être distraite par des casse-têtes, des jeux de mots ou d'autres divertissements semi-intellectuels.",
         },
         {
           nom: "Ailée",
           tag: "passive",
           texte:
-            "En vol, la Manticore gagne un bonus de +2 à sa Difficulté et à ses jets d'attaque.",
+            "Lorsqu'elle est en vol, la Manticore bénéficie d'un bonus de +2 à sa Difficulté et à ses jets d'attaque.",
         },
         {
-          nom: "Attaque bondissante",
+          nom: "Assaut bondissant",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que la Manticore bondisse au Corps à corps d'une cible à longue portée et fasse une attaque contre elle. En cas de succès, infligez 3d20+6 dégâts physiques, et la cible devient Tremblante jusqu'à ce qu'elle dépense un Espoir. Tant qu'elle est Tremblante, la cible fait ses jets d'attaque avec désavantage.",
+            "Dépensez une Peur pour que la Manticore bondisse à portée de Mêlée d'une cible située jusqu'à Longue portée et effectue une attaque contre elle. Sur un succès, infligez 3d20+6 dégâts physiques et la cible est Chancelante jusqu'à ce qu'elle dépense un Espoir. Tant qu'elle est Chancelante, la cible a un désavantage à ses jets d'attaque.",
         },
         {
-          nom: "Pointe de queue paralysante",
+          nom: "Pointes caudales paralysantes",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire un jet d'attaque contre une cible à courte portée. En cas de succès, la cible subit 3d8 dégâts physiques et devient Bloquée jusqu'à ce qu'elle vainque la toxine avec un jet de Force réussi.",
+            "Cochez un Stress pour effectuer un jet d'attaque contre une cible à Courte portée. Sur un succès, la cible subit 3d8 dégâts physiques et est Bloquée jusqu'à ce qu'elle parvienne à surmonter les effets de la toxine en réussissant un jet de Force.",
         },
         {
           nom: "Mâchoires verrouillées",
           tag: "réaction",
           texte:
-            "Quand la Manticore réussit une attaque standard contre une cible au Corps à corps, vous pouvez marquer un Stress pour verrouiller ses mâchoires sur la cible, la rendant Bloquée et Vulnérable jusqu'à ce qu'elle s'échappe avec un jet de Force (19) réussi.",
+            "Lorsque la Manticore réussit une attaque standard contre une cible en Mêlée, vous pouvez cocher un Stress pour verrouiller ses mâchoires. La cible est alors Bloquée et Vulnérable jusqu'à ce qu'elle parvienne à s'échapper en réussissant un jet de Force (19).",
         },
       ],
     },
@@ -10227,9 +10233,9 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Horde",
       categorie: "Bête",
-      nom: "Nuée de chauves-souris vampires (5/PB)",
-      description: "Un nuage de chauves-souris suceuses de sang.",
-      motivation: "Obscurcir la lune, murmurer, propager la maladie",
+      nom: "Vampire (nuée de chauves-souris) (5/PB)",
+      description: "Une nuée de chauves-souris buveuses de sang.",
+      motivation: "murmurer, occulter la lune, répandre la maladie",
       difficulte: 15,
       seuilMineur: 16,
       seuilMajeur: 30,
@@ -10243,19 +10249,19 @@ const BESTIAIRE_DATA = {
           nom: "Horde (2d6)",
           tag: "passive",
           texte:
-            "Quand la Nuée a marqué la moitié ou plus de ses PB, son attaque standard inflige 2d6 dégâts physiques à la place.",
+            "Lorsque la Nuée a coché au moins la moitié de ses PB, son attaque standard n'inflige plus que 2d6 dégâts physiques.",
         },
         {
           nom: "Multitude aveuglante",
           tag: "passive",
           texte:
-            "La Nuée est si dense qu'elle bloque la vue de tous ceux avec qui elle interagit. Les créatures au Corps à corps ont le désavantage aux attaques faites contre des adversaires autres que la Nuée.",
+            "La Nuée est si dense qu'elle bloque la vision de toute personne avec laquelle elle entre en contact. Les créatures en Mêlée ont un désavantage pour effectuer des attaques contre des adversaires autres que la Nuée.",
         },
         {
-          nom: "Suceuses de sang",
+          nom: "Suceurs de sang",
           tag: "réaction",
           texte:
-            "Quand la Nuée inflige des dégâts à une cible, vous pouvez marquer un Stress pour que la Nuée se nourrisse. La cible marque 1 PB supplémentaire et la Nuée efface un PB.",
+            "Lorsque la Nuée inflige des dégâts à une cible, vous pouvez cocher un Stress pour qu'elle s'en nourrisse. La cible coche un PB supplémentaire et la Nuée efface un PB.",
         },
       ],
     },
@@ -10265,18 +10271,18 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Standard",
       categorie: "Aquatique",
-      nom: "Ondine maudite",
+      nom: "Ondin maudit",
       description:
-        "Une créature mi-poisson, mi-humaine, psychiquement liée au service des Habitants des profondeurs.",
+        "Une créature mi-poisson, mi-humaine, liée par un lien psychique aux Guetteurs des profondeurs.",
       motivation:
-        "Séparer les ennemis, frapper depuis l'ombre, tirer parti du milieu aquatique",
+        "frapper depuis les ombres, séparer les ennemis, tirer parti de l'environnement aquatique",
       difficulte: 16,
       seuilMineur: 18,
       seuilMajeur: 35,
       blessure: 5,
       stress: 4,
       modAttaque: 3,
-      attaqueStandard: "Trident enchaîné : longue, 3d6 phy",
+      attaqueStandard: "Trident à chaîne : longue, 3d6 phy",
       experience: "Aquatique +3",
       aptitudes: [
         {
@@ -10288,13 +10294,13 @@ const BESTIAIRE_DATA = {
           nom: "Se liguer",
           tag: "passive",
           texte:
-            "L'Ondin gagne un bonus de +2 aux jets d'attaque contre les cibles au Corps à corps d'un ou plusieurs alliés.",
+            "L'Ondin bénéficie d'un bonus de +2 aux jets d'attaque contre les cibles en Mêlée avec un ou plusieurs alliés.",
         },
         {
-          nom: "« Viens ici ! »",
+          nom: "« Venez par ici ! »",
           tag: "réaction",
           texte:
-            "Quand l'Ondin réussit une attaque standard contre une cible au-delà du Corps à corps, vous pouvez marquer un Stress pour l'attirer au Corps à corps. Si vous le faites, vous pouvez dépenser une Peur pour faire une attaque standard avec avantage contre la cible.",
+            "Lorsque l'Ondin réussit une attaque standard contre une cible située à une portée supérieure à Mêlée, vous pouvez cocher un Stress pour la rapprocher en Mêlée. Si vous le faites, vous pouvez dépenser une Peur pour effectuer une attaque standard avec un avantage contre la cible.",
         },
       ],
     },
@@ -10306,9 +10312,9 @@ const BESTIAIRE_DATA = {
       categorie: "Bête",
       nom: "Phénix",
       description:
-        "Un immense aigle fait de flammes magiques, impossible à tuer, chassé pour son plumage guérisseur.",
+        "Un aigle gigantesque, fait de flammes magiques, impossible à tuer, et recherché pour son plumage aux vertus curatives.",
       motivation:
-        "Fuir ses poursuivants, vivre avec éclat, s'élever dans les cieux, manier la lumière et la flamme",
+        "échapper aux poursuivants, manier la lumière et les flammes, vivre intensément, voler à travers les cieux",
       difficulte: 18,
       seuilMineur: 19,
       seuilMajeur: 30,
@@ -10322,19 +10328,19 @@ const BESTIAIRE_DATA = {
           nom: "Aura purificatrice",
           tag: "passive",
           texte:
-            "Tout PJ qui agit au Corps à corps du Phénix peut dépenser un Espoir pour se purifier dans sa chaleur guérisseuse, effaçant un PB ou un Stress ainsi que toutes les conditions.",
+            "Tout PJ qui effectue une action à portée de Mêlée du Phénix peut dépenser un Espoir pour se purifier dans sa chaleur apaisante, effaçant ainsi un PB ou un Stress ainsi que tous ses états.",
         },
         {
-          nom: "Graine de feu",
+          nom: "Semence de feu",
           tag: "réaction",
           texte:
-            "Le Phénix saigne du feu magique. Quand le Phénix marque un PB, invoquez un Élémentaire de feu mineur à très courte portée.",
+            "Le Phénix saigne un feu magique. Lorsque le Phénix coche un PB, invoquez un Élémentaire de feu mineur à Très courte portée.",
         },
         {
           nom: "Résurrection",
           tag: "évolution",
           texte:
-            "Quand le Phénix est vaincu, il devient un nuage de cendres qui s'envole pour révéler un Œuf fumant. L'Œuf est immunisé contre tous les dégâts et possède une aura de chaleur qui inflige 3d4 dégâts magiques directs à quiconque le touche. L'Œuf éclot en un nouveau Phénix, avec tous ses PB et son Stress effacés, au bout de 7 jours.",
+            "Lorsque le Phénix est vaincu, il se transforme en un nuage de cendres qui, quand il se disperse, dévoile un œuf fumant. L'œuf est immunisé contre tous les dégâts, et dégage une aura de chaleur qui inflige 3d4 dégâts magiques directs à quiconque le touche. Au bout de 7 jours, l'œuf éclot pour donner naissance à un nouveau Phénix avec tous ses PB et son Stress effacés.",
         },
       ],
     },
@@ -10346,8 +10352,9 @@ const BESTIAIRE_DATA = {
       categorie: "Aquatique",
       nom: "Plésiosaure",
       description:
-        "Un lézard marin long comme un canoë, au long cou et aux quatre nageoires.",
-      motivation: "Plonger plus profond, manger du poisson, nager paisiblement",
+        "Un lézard marin de la taille d'une petite embarcation, doté d'un long cou et de quatre nageoires.",
+      motivation:
+        "manger des poissons, nager paisiblement, plonger plus profondément",
       difficulte: 16,
       seuilMineur: 18,
       seuilMajeur: 35,
@@ -10358,16 +10365,16 @@ const BESTIAIRE_DATA = {
       experience: "Lochs +3",
       aptitudes: [
         {
-          nom: "Simple rumeur",
+          nom: "Ce n'est qu'une rumeur",
           tag: "passive",
           texte:
-            "Quand il est en eau profonde, le Plésiosaure ne peut être ni localisé ni ciblé.",
+            "Lorsqu'il est profondément enfoncé dans l'eau, le plésiosaure ne peut être ni localisé ni pris pour cible.",
         },
         {
           nom: "Mur d'eau",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Plésiosaure émerge et retombe, envoyant un mur d'eau depuis un côté de son corps. Chaque PJ à longue portée de ce côté du Plésiosaure doit réussir un jet de réaction d'Agilité (18) ou subir 3d10 dégâts physiques et être repoussé à longue portée.",
+            "Cochez un Stress pour que le plésiosaure jaillisse de l'eau et retombe à sa surface, projetant un mur d'eau d'un côté de son corps. Chaque PJ jusqu'à Longue portée de ce côté du plésiosaure doit réussir un jet de réaction d'Agilité (18) ou subir 3d10 dégâts physiques et être repoussé à Longue portée.",
         },
       ],
     },
@@ -10379,9 +10386,9 @@ const BESTIAIRE_DATA = {
       categorie: "Royaume extérieurs",
       nom: "Prêtre de la douleur",
       description:
-        "Un membre d'un ordre religieux d'une autre dimension, consacré à l'exploration des limites de la souffrance et de l'extase mortelles.",
+        "Un membre d'un ordre religieux issu d'une autre dimension, voué à l'exploration des limites de la souffrance et de l'extase humaines.",
       motivation:
-        "Se nourrir d'émotions, repérer les innocents ou les curieux, les tenter avec leurs désirs les plus profonds",
+        "les tenter avec leurs désirs les plus profonds, repérer les innocents ou les curieux, se nourrir d'émotions",
       difficulte: 16,
       seuilMineur: 16,
       seuilMajeur: 32,
@@ -10392,16 +10399,16 @@ const BESTIAIRE_DATA = {
       experience: "Expérimentation +4",
       aptitudes: [
         {
-          nom: "Marcher entre les mondes",
+          nom: "Voyage entre les mondes",
           tag: "action",
           texte:
-            "Marquez un Stress pour placer le Prêtre n'importe où à très longue portée et le mettre immédiatement en avant de nouveau.",
+            "Cochez un Stress pour placer le prêtre n'importe où jusqu'à Longue portée et le mettre immédiatement à nouveau en avant.",
         },
         {
           nom: "Plaisir et douleur",
           tag: "réaction",
           texte:
-            "Quand un PJ à courte portée du Prêtre gagne un Espoir ou marque des PB, lancez un d8. Sur un résultat de 8, le Prêtre ouvre un portail vers sa dimension d'origine et s'y enfuit avec le membre du groupe le plus proche. Vous gagnez 1d6 Peur. Le portail reste ouvert jusqu'à ce que le Prêtre soit vaincu ou de nouveau mis en avant.",
+            "Lorsqu'un PJ se trouvant à Courte portée du Prêtre gagne un Espoir ou coche des PB, lancez un d8. Sur un 8, le Prêtre ouvre un portail vers sa dimension d'origine et s'y enfuit avec le membre du groupe le plus proche. Vous gagnez 1d6 Peurs. Le portail reste ouvert jusqu'à ce que le Prêtre soit vaincu ou à nouveau mis en avant.",
         },
       ],
     },
@@ -10413,59 +10420,59 @@ const BESTIAIRE_DATA = {
       categorie: "Bête",
       nom: "Roc",
       description:
-        "Un faucon géant qui niche dans les montagnes et déchaîne les tempêtes.",
+        "Un faucon géant qui niche dans les montagnes et déclenche des tempêtes.",
       motivation:
-        "Souffler la foudre et parler en tonnerre, protéger ses œufs, lacérer de ses serres, épier de loin",
+        "cracher la foudre et faire retentir le tonnerre, lacérer de ses serres, observer de loin, protéger les œufs",
       difficulte: 18,
       seuilMineur: 20,
       seuilMajeur: 35,
       blessure: 12,
       stress: 6,
       modAttaque: 3,
-      attaqueStandard: "Bec et serres : très courte, 3d12+8 phy",
-      experience: "Pics escarpés +3",
+      attaqueStandard: "Bec & serres : très courte, 3d12+8 phy",
+      experience: "Sommets escarpés +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Roc peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Roc peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Oiseau de proie",
           tag: "passive",
           texte:
-            "Une fois par tour du MJ, le Roc peut se déplacer jusqu'à très longue portée avant ou après avoir agi.",
+            "Une fois par tour de MJ, le Roc peut se déplacer jusqu'à Longue portée avant ou après avoir effectué une action.",
         },
         {
-          nom: "Voici le grondement",
+          nom: "Ça va secouer",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Roc déchaîne une tempête d'éclairs et de tonnerre. Faites un jet d'attaque contre 1d4+1 cibles à longue portée. Les cibles contre lesquelles le Roc réussit subissent 3d12 dégâts magiques. Ensuite, chaque cible à longue portée du Roc doit faire un jet de réaction d'Agilité (20). Les cibles qui échouent subissent 3d8 dégâts physiques et sont repoussées à courte portée. Les cibles qui réussissent doivent marquer un Stress.",
+            "Dépensez une Peur pour que le Roc déclenche une tempête de foudre et de tonnerre. Effectuez un jet d'attaque contre 1d4+1 cibles jusqu'à Longue portée. Celles qui sont touchées subissent 3d12 dégâts magiques. Puis chaque cible jusqu'à Longue portée du Roc doit effectuer un jet de réaction d'Agilité (20). Celles qui échouent subissent 3d8 dégâts physiques et sont repoussées à Courte portée. Les cibles qui réussissent doivent cocher un Stress.",
         },
         {
           nom: "Étreinte écrasante",
           tag: "réaction",
           texte:
-            "Quand le Roc réussit une attaque standard, vous pouvez marquer un Stress pour que le Roc écrase la cible dans ses serres, la forçant à marquer 1d4 Stress et l'Entravant jusqu'à ce qu'elle réussisse un jet de Force (20).",
+            "Lorsque le Roc réussit une attaque standard, vous pouvez cocher un Stress pour qu'il écrase la cible avec ses serres, la forçant à cocher 1d4 Stress et la Bloquant jusqu'à ce qu'elle réussisse un jet de Force (20).",
         },
         {
           nom: "Gardien du nid",
           tag: "évolution",
           texte:
-            "Quand les œufs du Roc sont menacés, il gagne les aptitudes suivantes :",
+            "Lorsque les œufs du Roc sont menacés, celui-ci acquiert les aptitudes suivantes :",
         },
         {
-          nom: "Furieux",
+          nom: "Colérique",
           tag: "passive",
           texte:
-            "Le Roc gagne un bonus de +2 à sa Difficulté et un bonus aux jets de dégâts égal au nombre de Stress qu'il a marqués.",
+            "Le Roc bénéficie d'un bonus de +2 à sa Difficulté et d'un bonus aux jets de dégâts égal au nombre Stress qu'il a cochés.",
         },
         {
-          nom: "Aura électrisante",
+          nom: "Aura électrique",
           tag: "passive",
           texte:
-            "Le Roc a une résistance aux dégâts magiques. Les PJ qui échouent à un jet à très courte portée doivent dépenser un Espoir ou marquer 1d4 Stress.",
+            "Le Roc bénéficie d'une résistance aux dégâts magiques. Les PJ qui ratent un jet jusqu'à Très courte portée doivent dépenser un Espoir ou cocher 1d4 Stress.",
         },
       ],
     },
@@ -10475,49 +10482,49 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Soutien",
       categorie: "Esprit",
-      nom: "Roi des Ombres Chevauchant",
+      nom: "Roi d'ombre sur sa sinistre monture",
       description:
-        "L'ombre d'un souverain oublié, condamné à patrouiller dans les cieux sur une anguille ailée, au service d'un mal plus grand encore.",
+        "L'ombre d'un souverain oublié, condamné à sillonner les cieux sur le dos d'une anguille ailée au service d'un mal encore plus grand.",
       motivation:
-        "Trouver des objets magiques, inspirer la peur, patrouiller dans les cieux",
+        "inspirer la terreur, surveiller les cieux, trouver des objets magiques",
       difficulte: 15,
       seuilMineur: 24,
       seuilMajeur: 38,
       blessure: 8,
       stress: 5,
       modAttaque: 4,
-      attaqueStandard: "Lance maudite : courte, 3d10+6 mag",
-      experience: "Chercheur +3",
+      attaqueStandard: "Lance d'arçon maudite : courte, 3d10+6 mag",
+      experience: "Guetteur +3",
       aptitudes: [
         {
-          nom: "Monture funeste",
+          nom: "Sinistre monture",
           tag: "passive",
           texte:
-            "Tant que le Roi des ombres est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand le Roi des ombres subit des dégâts Grave, il est désarçonné. Si le Roi des ombres est à pied, sa monture disparaît jusqu'à ce que vous marquiez un Stress pour la convoquer de nouveau.",
+            "Tant que le Roi d'ombre est sur sa monture, il bénéficie d'un bonus de +2 à sa Difficulté. Lorsque le Roi d'ombre subit des dégâts Graves, il est désarçonné de sa monture. Si le Roi d'ombre est désarçonné, sa monture disparaît jusqu'à ce que vous cochiez un Stress pour l'invoquer à nouveau.",
         },
         {
           nom: "Lumière et ombre",
           tag: "passive",
           texte:
-            "Le Roi des ombres a l'avantage aux jets d'attaque dans l'ombre ou l'obscurité et le désavantage aux jets d'attaque en pleine lumière.",
+            "Le Roi d'ombre a un avantage sur les jets d'attaque lorsqu'il se trouve dans l'ombre ou dans les ténèbres, mais un désavantage lorsqu'il se trouve en pleine lumière.",
         },
         {
           nom: "Chasseur de reliques",
           tag: "passive",
           texte:
-            "Le Roi des ombres a l'avantage aux jets d'attaque contre les PJ qui ont des armes ou armures magiques équipées.",
+            "Le Roi d'ombre a un avantage sur les jets d'attaque contre les PJ équipés d'armes ou d'armures magiques.",
         },
         {
           nom: "Chant infernal",
           tag: "action",
           texte:
-            "Dépensez 2 Peur pour que la monture du Roi des ombres pousse un cri glaçant qui résonne sur le champ de bataille. Chaque PJ à longue portée doit faire un jet de réaction de Présence (18). Les cibles qui réussissent doivent marquer un Stress. Celles qui échouent doivent marquer un Stress et perdre un Espoir. Si un PJ ne peut pas perdre d'Espoir, vous gagnez 2 Peur.",
+            "Dépensez 2 Peurs pour que la monture du Roi d'ombre pousse un cri à glacer le sang qui résonne sur tout le champ de bataille. Tous les PJ jusqu'à Longue portée doivent faire un jet de réaction de Présence (18). Les cibles qui réussissent doivent cocher un Stress. Les cibles qui échouent cochent un Stress et perdent un Espoir. Si un PJ ne peut pas perdre d'Espoir, vous gagnez 2 Peurs.",
         },
         {
-          nom: "Appui aérien",
+          nom: "Soutien aérien",
           tag: "réaction",
           texte:
-            "Trois fois par scène, vous pouvez dépenser une Peur pour qu'un allié à longue portée relance une attaque ratée avec avantage.",
+            "Trois fois par scène, vous pouvez dépenser une Peur pour qu'un allié jusqu'à Longue portée relance une attaque ratée avec un avantage.",
         },
       ],
     },
@@ -10527,10 +10534,10 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Solo",
       categorie: "Mort-vivant",
-      nom: "Seigneur vampire",
+      nom: "Vampire (seigneur)",
       description:
-        "Un cruel seigneur vampire d'un âge révolu, maudit par l'immortalité.",
-      motivation: "Corrompre, détruire, écraser par un pouvoir maléfique",
+        "Un seigneur vampire cruel issu d'une époque révolue depuis longtemps, condamné à l'immortalité.",
+      motivation: "corrompre, détruire, submerger de pouvoir maléfique",
       difficulte: 18,
       seuilMineur: 24,
       seuilMajeur: 45,
@@ -10544,43 +10551,55 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Seigneur vampire peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Seigneur vampire peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Cœur de minuit",
           tag: "passive",
           texte:
-            "Compte à rebours à long terme (6). Le Seigneur vampire garde son cœur caché en lieu sûr. S'il est détruit, le Seigneur vampire meurt. Sinon, quand le Seigneur vampire est vaincu, activez le compte à rebours. Il avance chaque fois que les PJ terminent un repos long. Quand il arrive à terme, le Seigneur vampire revient à la vie à courte portée du cœur, avec tous ses PB et son Stress effacés.",
+            "Compte à rebours sur le long terme (6). Le Seigneur vampire conserve son cœur caché dans un endroit sûr. S'il est détruit, le Seigneur vampire meurt. Sinon, quand le Seigneur vampire est vaincu, activez le compte à rebours. Il diminue chaque fois que les PJ terminent un long repos. Quand il arrive à terme, le Seigneur vampire renaît à Courte portée du cœur, avec tous ses PB et son Stress effacés.",
         },
         {
           nom: "Terrifiant",
           tag: "passive",
           texte:
-            "Quand le Seigneur vampire réussit un jet d'attaque, tous les PJ à courte portée perdent un Espoir et vous gagnez une Peur.",
+            "Lorsque le Seigneur vampire réussit un jet d'attaque, tous les PJ à Courte portée perdent un Espoir et vous gagnez une Peur.",
         },
         {
-          nom: "Libérer le feu infernal",
+          nom: "Déchaîner le feu de l'enfer",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Seigneur vampire conjure un instant 1d4 explosions de feu infernal à longue portée. Chaque explosion inflige 3d6 dégâts magiques à chaque cible à très courte portée. Si une cible subit des dégâts de plusieurs explosions, additionnez les dégâts.",
+            "Cochez un Stress pour que le Seigneur vampire invoque momentanément 1d4 rafales de feu de l'Enfer jusqu'à Longue portée. Chaque rafale inflige 3d6 dégâts magiques à chaque cible jusqu'à Très courte portée. Si une cible subit des dégâts provenant de plusieurs salves, additionnez ces dégâts.",
         },
         {
-          nom: "Regain",
+          nom: "Résurgence",
           tag: "réaction",
           texte:
-            "Quand un PJ à très courte portée fait un jet avec Espoir, vous pouvez dépenser une Peur pour effacer un PB ou un Stress.",
+            "Lorsqu'un PJ à Très courte portée effectue un jet avec Espoir, vous pouvez dépenser une Peur pour effacer un PB ou un Stress.",
         },
         {
           nom: "Se fondre dans l'ombre",
           tag: "réaction",
           texte:
-            "Quand un PJ s'apprête à infliger des dégâts au Seigneur vampire, vous pouvez dépenser une Peur pour lancer un d6. Sur un résultat de 5 ou plus, annulez les dégâts, puis téléportez le Seigneur vampire à un point à longue portée.",
+            "Lorsqu'un PJ inflige des dégâts au Seigneur vampire, vous pouvez dépenser une Peur pour lancer un d6. Sur un résultat supérieur ou égal à 5, annulez les dégâts, puis téléportez le Seigneur vampire vers un point situé jusqu'à Longue portée.",
         },
         {
-          nom: "Aile d'enfer",
+          nom: "Aile de l'enfer",
           tag: "évolution",
           texte:
-            "Quand le Seigneur vampire marque la moitié de ses PB, il se transforme en Aile d'enfer : une chauve-souris démoniaque colossale. Il gagne les aptitudes « Sur des ailes cramoisies » et « Bain de sang » et remplace son attaque standard par l'attaque standard suivante : Griffes : courte, 3d12+6 phy. Sur des ailes cramoisies (passive) : En vol, l'Aile d'enfer gagne un bonus de +1 à sa Difficulté. Bain de sang (réaction) : Quand l'Aile d'enfer subit des dégâts Majeurs ou supérieurs, le sol à très courte portée est couvert de sang, infligeant 3d10 dégâts magiques à toutes les autres créatures de la zone. Quand l'Aile d'enfer prend la mise en avant lors des tours du MJ suivants, toutes les autres créatures de cette zone subissent 3d6 dégâts magiques.",
+            "Lorsque le Seigneur vampire coche la moitié de ses PB, il se transforme en Aile de l'enfer, une créature démoniaque gigantesque ressemblant à une chauve-souris. Il gagne les aptitudes « Sur des ailes écarlates » et « Bain de sang » et remplace son attaque standard par l'attaque standard suivante : Griffes : Courte | 3d12+6 phy.",
+        },
+        {
+          nom: "Sur des ailes écarlates",
+          tag: "passive",
+          texte:
+            "En vol, l'Aile de l'enfer gagne un bonus de +1 à sa Difficulté.",
+        },
+        {
+          nom: "Bain de sang",
+          tag: "réaction",
+          texte:
+            "Lorsque l'Aile de l'enfer subit des dégâts Majeurs ou supérieurs, le sol jusqu'à Très courte portée se couvre de sang, infligeant 3d10 dégâts magiques à toutes les autres créatures présentes dans la zone. Quand l'Aile de l'enfer est mise en avant lors des tours de MJ suivants, toutes les autres créatures présentes dans cette zone subissent 3d6 dégâts magiques.",
         },
       ],
     },
@@ -10590,37 +10609,37 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Traqueur",
       categorie: "Esprit",
-      nom: "Spectre chuchotant",
+      nom: "Spectre-murmure",
       description:
-        "Les échos de promesses brisées et de rêves inaccomplis, qui se manifestent sous la forme d'un linceul flottant et translucide de velours noir en lambeaux, vaguement humanoïde.",
+        "Les échos des promesses non tenues et des rêves inassouvis se matérialisent sous la forme d'un linceul flottant et translucide, fait de velours noir en lambeaux, aux contours vaguement humanoïdes.",
       motivation:
-        "Lier les membres, se laisser tomber de très haut, soulever du sol, tournoyer dans les airs, s'enrouler autour des têtes",
+        "attacher les membres, faire tomber d'une grande hauteur, s'enrouler autour des têtes, soulever du sol, virevolter dans les airs",
       difficulte: 16,
       seuilMineur: 20,
       seuilMajeur: 32,
       blessure: 6,
       stress: 6,
       modAttaque: 4,
-      attaqueStandard: "Toucher d'ombre : mêlée, 3d8+4 mag",
+      attaqueStandard: "Contact d'ombre : mêlée, 3d8+4 mag",
       experience: "Rêves +4",
       aptitudes: [
         {
-          nom: "Spectre supérieur",
+          nom: "Ectoplasme supérieur",
           tag: "passive",
           texte:
-            "Le Spectre a une résistance aux dégâts physiques et peut traverser les objets solides.",
+            "Le Spectre est résistant aux dégâts physiques et peut traverser les objets solides.",
         },
         {
-          nom: "Sinistre",
+          nom: "Lugubre",
           tag: "passive",
           texte:
-            "Quand le Spectre réussit une attaque, tous les PJ à courte portée doivent marquer un Stress et vous gagnez une Peur.",
+            "Lorsque le Spectre réussit une attaque, tous les PJ à Courte portée cochent un Stress et vous gagnez une Peur.",
         },
         {
-          nom: "Linceul de cauchemar",
+          nom: "Linceul cauchemardesque",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Spectre s'enroule autour d'un PJ au Corps à corps, l'Enveloppant jusqu'à ce qu'il réussisse un jet de Force pour déloger le Spectre ou que le Spectre subisse des dégâts Majeurs ou supérieurs. Tant qu'elle est Enveloppée, la cible a le désavantage aux jets d'attaque et marque un Stress quand elle fait un jet avec Peur. De plus, les dégâts que le Spectre devrait subir sont répartis à parts égales entre le Spectre et la cible Enveloppée.",
+            "Dépensez une Peur pour que le Spectre s'enroule autour d'un PJ en Mêlée, Enveloppant ainsi la cible jusqu'à ce que celle-ci réussisse un jet de Force pour se débarrasser du Spectre ou que ce dernier subisse des dégâts Majeurs ou supérieurs. Tant qu'elle est Enveloppée, la cible a un désavantage pour ses jets d'attaque et coche un Stress lorsqu'elle effectue un jet avec Peur. De plus, les dégâts qui seraient infligés au Spectre sont répartis à parts égales entre ce dernier et la cible Enveloppée.",
         },
       ],
     },
@@ -10630,10 +10649,10 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Traqueur",
       categorie: "Déchu",
-      nom: "Suceur d'entrailles",
+      nom: "Traîne-entrailles",
       description:
-        "Un démon vampirique dont le haut du corps se détache au crépuscule pour voler à travers les villages voisins en quête de victimes. Il a un buste ailé aux entrailles pendantes.",
-      motivation: "S'agripper à sa proie, sucer le sang, déchirer en deux",
+        "Un démon vampirique dont le haut du corps se détache au coucher du soleil pour survoler les villages voisins à la recherche de victimes. Il possède un torse ailé d'où pendent les entrailles.",
+      motivation: "déchirer en deux, s'agripper à une proie, sucer le sang",
       difficulte: 14,
       seuilMineur: 16,
       seuilMajeur: 30,
@@ -10641,25 +10660,25 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 2,
       attaqueStandard: "Longs ongles : mêlée, 2d6+7 phy",
-      experience: "Vol +3",
+      experience: "Volant +3",
       aptitudes: [
         {
-          nom: "S'unir ou mourir",
+          nom: "Rassembler ou mourir",
           tag: "passive",
           texte:
-            "Le Suceur d'entrailles meurt s'il n'a pas rattaché ses moitiés supérieure et inférieure avant l'aube.",
+            "Le Traîne-entrailles meurt s'il n'a pas réussi à rassembler les deux moitiés de son corps avant l'aube.",
         },
         {
-          nom: "Entrailles enchevêtrantes",
+          nom: "Viscères enchevêtrantes",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Suceur d'entrailles s'accroche à une cible à très courte portée, l'Entravant jusqu'à ce qu'elle s'échappe avec un jet de Force (16) réussi.",
+            "Dépensez une Peur pour que le Traîne-entrailles s'accroche à une cible jusqu'à Très courte portée. La victime est Bloquée jusqu'à ce qu'elle parvienne à s'échapper en réussissant un jet de Force (16).",
         },
         {
-          nom: "Succion de vie",
+          nom: "Succion de la vie",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Suceur d'entrailles boive le sang d'une cible Bloquée au Corps à corps. La cible marque un PB et le Suceur d'entrailles efface un PB.",
+            "Cochez un Stress pour que le Traîne-entrailles boive le sang d'une cible Bloquée en Mêlée. La cible coche un PB et le Traîne-entrailles efface un PB.",
         },
       ],
     },
@@ -10671,28 +10690,29 @@ const BESTIAIRE_DATA = {
       categorie: "Géant",
       nom: "Titan de feu",
       description:
-        "Un colosse en armure à la peau gris cendre et à la chevelure de feu, qui brandit une épée à deux mains de maître forgée dans sa propre forge.",
-      motivation: "Agir avec vaillance, faire la guerre, penser tactiquement",
+        "Un colosse en armure, à la peau gris cendré et aux cheveux flamboyants. Il manie une grande épée qu'il a magistralement créée dans sa propre forge.",
+      motivation:
+        "agir avec courage, faire la guerre, réfléchir de manière tactique",
       difficulte: 18,
       seuilMineur: 19,
       seuilMajeur: 35,
       blessure: 10,
       stress: 5,
       modAttaque: 3,
-      attaqueStandard: "Épée à deux mains : courte, 3d12+4 phy",
+      attaqueStandard: "Grande épée : courte, 3d12+4 phy",
       experience: "Forge +5, Tactique +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Titan peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Titan peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
-          nom: "Armure de maître",
+          nom: "Armure magistrale",
           tag: "passive",
           texte:
-            "Compte à rebours (3). Quand le Titan apparaît pour la première fois, activez le compte à rebours. Il avance quand le Titan subit des dégâts Majeurs ou Grave. Tant que le compte à rebours n'est pas arrivé à terme, réduisez les dégâts reçus de 1d12. Quand il arrive à terme, le Titan gagne un bonus de +1 à sa Difficulté et à ses jets d'attaque.",
+            "Compte à rebours (3). Quand le Titan apparaît pour la première fois, activez le compte à rebours. Il diminue quand le Titan subit des dégâts Majeurs ou Graves. Jusqu'à ce que le compte à rebours arrive à son terme, réduisez les dégâts imminents de 1d12. Quand il arrive à terme, le Titan gagne un bonus de +1 à sa Difficulté et à ses jets d'attaque.",
         },
         {
           nom: "Élan",
@@ -10701,22 +10721,22 @@ const BESTIAIRE_DATA = {
             "Quand le Titan réussit une attaque contre un PJ, vous gagnez une Peur.",
         },
         {
-          nom: "Jet de rocher",
+          nom: "Lancer de rocher",
           tag: "action",
           texte:
-            "Marquez un Stress pour choisir un point à longue portée, puis faites une attaque contre toutes les cibles entre le Titan et ce point. Les cibles contre lesquelles le Titan réussit subissent 3d12 dégâts physiques.",
+            "Cochez un Stress pour choisir un point situé jusqu'à Longue portée, puis effectuez une attaque contre toutes les cibles se trouvant entre le Titan et ce point. Celles qui sont touchées subissent 3d12 dégâts physiques.",
         },
         {
-          nom: "Fendeur de crânes",
+          nom: "Briseur de crâne",
           tag: "action",
           texte:
-            "Marquez un Stress pour placer un jeton sur ce bloc de stats. La prochaine fois que le Titan est mis en avant, vous devez dépenser le jeton de ce bloc de stats et faire une attaque contre un PJ à courte portée. En cas de succès, infligez 3d20+5 dégâts physiques directs. En cas d'échec, la cible marque un Stress.",
+            "Cochez un Stress pour placer un jeton sur ce bloc de stats. La prochaine fois que le Titan est mis en avant, vous devez dépenser le jeton de ce bloc de stats et effectuer une attaque contre un PJ jusqu'à Courte portée. Sur un succès, infligez 3d20+5 dégâts physiques directs. Sur un échec, la cible doit cocher un Stress.",
         },
         {
-          nom: "Cœur flamboyant",
+          nom: "Cœur ardent",
           tag: "réaction",
           texte:
-            "Quand le Titan marque la moitié ou plus de ses PB, vous pouvez dépenser une Peur et marquer n'importe quel nombre de Stress pour effacer un nombre de PB égal au nombre de Stress marqués.",
+            "Lorsque le Titan coche au moins la moitié de ses PB, vous pouvez dépenser une Peur et cocher autant de Stress que vous le souhaitez pour effacer le même nombre de PB.",
         },
       ],
     },
@@ -10726,49 +10746,49 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Cogneur",
       categorie: "Géant",
-      nom: "Titan de givre",
+      nom: "Titan du givre",
       description:
-        "Un colosse à la peau bleue et aux cheveux givrés, qui porte des trophées de batailles passées.",
+        "Un colosse à la peau bleue, aux cheveux givrés et qui porte sur lui les trophées de ses batailles passées.",
       motivation:
-        "Réclamer des trophées, piller et ravager, éprouver la valeur de ses adversaires",
+        "accumuler les trophées, mener des raids et piller, mettre à l'épreuve",
       difficulte: 17,
       seuilMineur: 22,
       seuilMajeur: 40,
       blessure: 10,
       stress: 4,
       modAttaque: 7,
-      attaqueStandard: "Haches jumelles : très courte, 3d10+2 phy",
+      attaqueStandard: "Doubles haches : très courte, 3d10+2 phy",
       experience: "Froid +3, Guerre +3",
       aptitudes: [
         {
           nom: "Impitoyable (2)",
           tag: "passive",
           texte:
-            "Le Titan peut être mis en avant jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Titan peut être mis en avant jusqu'à deux fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Cor de guerre",
           tag: "action",
           texte:
-            "Marquez un Stress pour forcer chaque PJ à longue portée à réussir un jet de réaction de Présence ou à marquer un Stress et devenir Vulnérable jusqu'après la prochaine attaque contre lui.",
+            "Cochez un Stress pour obliger chaque PJ jusqu'à Longue portée à réussir un jet de réaction de Présence ou devoir cocher un Stress et être Vulnérable jusqu'après la prochaine attaque contre lui.",
         },
         {
-          nom: "Charge de taureau",
+          nom: "Ruée du taureau",
           tag: "action",
           texte:
-            "Marquez un Stress pour vous déplacer jusqu'à courte portée et faire un jet d'attaque contre une cible au Corps à corps. En cas de succès, infligez 4d10+2 dégâts physiques et repoussez la cible à courte portée.",
+            "Cochez un Stress pour avancer à Courte portée et effectuer un jet d'attaque contre une cible en Mêlée. Sur un succès, infligez 4d10+2 dégâts physiques et repoussez la cible à Courte portée.",
         },
         {
           nom: "Frappe fendante",
           tag: "réaction",
           texte:
-            "Quand un PJ marque des PB à cause de l'attaque standard du Titan, vous pouvez marquer un Stress pour forcer un autre PJ à très courte portée contre lequel l'attaque aurait réussi à marquer le même nombre de PB.",
+            "Lorsqu'un PJ coche des PB à cause de l'attaque standard du Titan, vous pouvez cocher un Stress pour forcer un autre PJ à Très courte portée, contre lequel l'attaque aurait réussi, à cocher le même nombre de PB.",
         },
         {
           nom: "Chasseur de trophées",
           tag: "réaction",
           texte:
-            "Quand le Titan vainc un PJ, il prend la possession la plus précieuse du PJ en guise de trophée.",
+            "Lorsque le Titan vainc un PJ, il s'empare de l'objet le plus précieux de ce dernier pour en faire un trophée.",
         },
       ],
     },
@@ -10778,10 +10798,10 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Solo",
       categorie: "Géant",
-      nom: "Titan de la tempête",
+      nom: "Titan des tempêtes",
       description:
-        "Un colosse ancien, sage et colérique, dont les cheveux sont faits de brume et dont la peau crépite d'électricité.",
-      motivation: "Entrer en éruption violente, attendre, observer",
+        "Un colosse ancestral, sage et capricieux, dont les cheveux sont faits de brume et dont la peau crépite d'électricité.",
+      motivation: "attendre, exploser de rage, observer",
       difficulte: 20,
       seuilMineur: 35,
       seuilMajeur: 70,
@@ -10795,7 +10815,7 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Titan peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Titan peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Élan",
@@ -10804,22 +10824,22 @@ const BESTIAIRE_DATA = {
             "Quand le Titan réussit une attaque contre un PJ, vous gagnez une Peur.",
         },
         {
-          nom: "Foudre globulaire",
+          nom: "Sphères de foudre",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Titan conjure 1d4 sphères d'énergie électrique à courte portée. Quand le Titan est mis en avant, il peut déplacer chaque sphère jusqu'à courte portée. Quand une sphère se déplace à très courte portée d'un PJ, le PJ subit 4d6 dégâts magiques et la sphère disparaît. Chaque sphère a la même Difficulté que le Titan et disparaît si une créature lui inflige des dégâts magiques.",
+            "Dépensez une Peur pour que le Titan fasse apparaître 1d4 sphères d'énergie électrique à Courte portée. Quand le Titan est mis en avant, il peut déplacer chaque sphère jusqu'à Courte portée. Lorsqu'une sphère se déplace à Très courte portée d'un PJ, celui-ci subit 4d6 dégâts magiques, puis la sphère disparaît. Chaque sphère a la même Difficulté que le Titan et disparaît si une créature lui inflige des dégâts magiques.",
         },
         {
-          nom: "Porteur de tempête",
+          nom: "Faiseur de tempête",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Titan conjure une tempête déchaînée. Chaque PJ à courte portée du Titan doit faire un jet de réaction de Force. Les cibles qui échouent subissent 3d12 dégâts magiques et sont Vulnérables jusqu'à ce qu'elles prennent la mise en avant. Les cibles qui réussissent subissent la moitié des dégâts.",
+            "Cochez un Stress pour que le Titan invoque une tempête. Tous les PJ jusqu'à Courte portée du Titan doivent faire un jet de réaction de Force. Les cibles qui ratent subissent 3d12 dégâts magiques et sont Vulnérables jusqu'à ce qu'elles soient mises en avant. Celles qui réussissent subissent seulement la moitié des dégâts.",
         },
         {
           nom: "Coup de tonnerre",
           tag: "action",
           texte:
-            "Dépensez une Peur pour cibler jusqu'à trois PJ devant le Titan à courte portée. Chaque cible marque un Stress et devient Vulnérable jusqu'à ce qu'elle fasse un jet avec Espoir.",
+            "Dépensez une Peur pour cibler jusqu'à trois PJ situés devant la Titan à Courte portée. Chaque cible coche un Stress et est Vulnérable jusqu'à ce qu'elle effectue un jet avec Espoir.",
         },
       ],
     },
@@ -10829,49 +10849,49 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Solo",
       categorie: "Aquatique",
-      nom: "Tortue de mer titanesse",
+      nom: "Tortue de mer gargantuesque",
       description:
-        "Une tortue de mer monstrueuse à la carapace et au bec d'adamantium.",
+        "Une tortue de mer gigantesque dotée d'une carapace et d'un bec aussi durs que l'adamantine.",
       motivation:
-        "Acquérir des richesses, faire chavirer les navires marchands, attendre à l'affût, utiliser les vagues comme couvert",
+        "accumuler les richesses, couler des navires marchands, guetter, utiliser les vagues comme abri",
       difficulte: 18,
       seuilMineur: 21,
       seuilMajeur: 41,
       blessure: 10,
       stress: 6,
       modAttaque: 7,
-      attaqueStandard: "Morsure écrasantes : très courte, 3d12+7 phy",
+      attaqueStandard: "Mâchoires broyeuses : très courte, 3d12+7 phy",
       experience: "Haute mer +5",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "La Tortue peut être mise en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour la mettre en avant.",
+            "La Tortue peut être mise en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Morsure perforante",
           tag: "passive",
           texte:
-            "Quand la Tortue réussit une attaque standard contre un PJ, le PJ doit soit marquer un emplacement d'Armure sans en recevoir le bénéfice, soit subir le double des dégâts.",
+            "Lorsque la Tortue réussit une attaque standard contre un PJ, celui-ci doit soit cocher un Emplacement d'armure sans en recevoir les bénéfices, soit subir le double de dégâts.",
         },
         {
-          nom: "Coup de queue",
+          nom: "Frappe caudale",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard contre tous les PJ derrière la Tortue à très courte portée. En cas de succès, une cible subit 1d12 dégâts physiques supplémentaires et est repoussée jusqu'à courte portée de la Tortue.",
+            "Cochez un Stress pour effectuer une attaque standard contre tous les PJ jusqu'à Très courte portée. Sur un succès, chaque cible subit 1d12 dégâts physiques supplémentaires et est repoussée de la Tortue jusqu'à Courte portée.",
         },
         {
-          nom: "Éclaboussure gigatonne",
+          nom: "Aspersion gigatonique",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que la Tortue utilise son poids pour déchaîner un mur d'eau irrésistible qui cible toutes les créatures à longue portée. Chaque PJ doit faire un jet de réaction de Force pour résister à la marée. Les cibles qui échouent sont repoussées jusqu'à courte portée de la Tortue, subissent 4d8 dégâts physiques et deviennent temporairement Vulnérables. Les cibles qui réussissent doivent marquer un Stress. Pour chaque cible qui a échoué, vous gagnez une Peur.",
+            "Dépensez une Peur pour que la Tortue utilise son poids afin de produire un mur d'eau inarrêtable qui cible toutes les créatures jusqu'à Longue portée. Chaque PJ doit effectuer un jet de réaction de Force. Les cibles qui échouent sont repoussées de la Tortue à Courte portée, subissent 4d8 dégâts physiques et sont temporairement Vulnérables. Les cibles qui réussissent doivent cocher un Stress. Pour chaque cible qui échoue, vous gagnez une Peur.",
         },
         {
           nom: "Souffle de vapeur",
           tag: "action",
           texte:
-            "Dépensez 2 Peur pour que la Tortue libère un jet de vapeur surchauffée ciblant tous les PJ devant elle à courte portée. Chaque cible doit faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 4d8 dégâts magiques et deviennent temporairement Vulnérables. Les cibles qui réussissent doivent choisir de marquer un Stress ou de subir la moitié des dégâts.",
+            "Dépensez 2 Peurs pour que la Tortue projette un jet de vapeur surchauffée visant tous les PJ situés devant elle à Courte portée. Chaque cible doit faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 4d8 dégâts magiques et sont temporairement Vulnérables. Les cibles qui réussissent doivent cocher un Stress ou subir la moitié des dégâts.",
         },
       ],
     },
@@ -10881,11 +10901,11 @@ const BESTIAIRE_DATA = {
       palier: 3,
       type: "Cogneur",
       categorie: "Monstre",
-      nom: "Ver des sables",
+      nom: "Wyrm des sables",
       description:
-        "Un ver fouisseur gigantesque à la carapace de plaques et aux mâchoires grinçantes. Ce chasseur intelligent et opportuniste nage dans le sable aussi vite qu'un guépard court sur terre.",
+        "Un gigantesque ver fouisseur doté d'une carapace et de mâchoires redoutables. Ce chasseur intelligent et opportuniste peut « nager » dans le sable aussi vite qu'un guépard court sur la terre ferme.",
       motivation:
-        "Tendre une embuscade par en dessous, manger et partir, creuser et jaillir, utiliser les deux extrémités",
+        "creuser un tunnel et jaillir, manger et s'enfuir, prendre en embuscade par en dessous, utiliser les deux extrémités",
       difficulte: 17,
       seuilMineur: 21,
       seuilMajeur: 40,
@@ -10893,25 +10913,25 @@ const BESTIAIRE_DATA = {
       stress: 3,
       modAttaque: 1,
       attaqueStandard: "Morsure : très courte, 3d8+4 phy",
-      experience: "Sens des vibrations +4",
+      experience: "Perception des vibrations +4",
       aptitudes: [
         {
-          nom: "Dard venimeux",
+          nom: "Dard caudal venimeux",
           tag: "action",
           texte:
-            "Marquez un Stress pour attaquer une cible à courte portée. En cas de succès, la cible subit 3d10+2 dégâts physiques et doit réussir un jet de réaction de Force ou devenir Bloquée et Vulnérable jusqu'à ce qu'elle fasse un jet avec Espoir.",
+            "Cochez un Stress pour attaquer une cible à Courte portée. Sur un succès, la cible subit 3d10+2 dégâts physiques et doit réussir un jet de réaction de Force ou être Bloquée et Vulnérable jusqu'à ce qu'elle effectue un jet avec Espoir.",
         },
         {
           nom: "Dévorer",
           tag: "action",
           texte:
-            "Faites une attaque contre une cible au Corps à corps. En cas de succès, le Ver des sables Avale la cible. Tant qu'elle est Avalée, la cible est Bloquée et marque un PB quand le Ver des sables est mis en avant. Le Ver des sables recrache toutes les créatures Avalées quand il subit des dégâts Majeurs ou supérieurs.",
+            "Effectuez une attaque contre une cible en Mêlée. Sur un succès, le Wyrm Avale sa cible. Tant qu'elle est Avalée, la cible est Bloquée et coche un PB quand le Wyrm est mis en avant. Le Wyrm régurgite toutes les créatures Avalées quand il subit des dégâts Majeurs ou Graves.",
         },
         {
-          nom: "Affamé, pas stupide",
+          nom: "Affamé, mais pas stupide",
           tag: "réaction",
           texte:
-            "Quand le Ver des sables marque la moitié de ses PB ou Avale une créature, lancez un d6. Sur un résultat de 3 ou moins, le Ver des sables se retire en lieu sûr.",
+            "Lorsque le Wyrm perd la moitié de ses PB ou Avale une créature, lancez un d6. Sur un résultat inférieur ou égal à 3, le Wyrm se retire en lieu sûr.",
         },
       ],
     },
@@ -10923,35 +10943,35 @@ const BESTIAIRE_DATA = {
       categorie: "Draconien",
       nom: "Vouivre",
       description:
-        "Un dragon bipède qui s'envole de son aire de montagne pour dévorer le bétail.",
+        "Un dragon à deux pattes qui s'envole de son nid perché au sommet d'une montagne pour dévorer le bétail.",
       motivation:
-        "Projeter une longue ombre, saisir et emporter, tournoyer dans les airs",
+        "attraper et saisir, projeter une longue ombre, tourbillonner dans les airs",
       difficulte: 16,
       seuilMineur: 18,
       seuilMajeur: 35,
       blessure: 7,
       stress: 5,
       modAttaque: 2,
-      attaqueStandard: "Dents et griffes : très courte, 3d8+5 phy",
-      experience: "Mort venue du ciel +4",
+      attaqueStandard: "Dents & griffes : très courte, 3d8+5 phy",
+      experience: "Menace aérienne +4",
       aptitudes: [
         {
           nom: "Double frappe",
           tag: "action",
           texte:
-            "Marquez un Stress pour que la Vouivre fasse deux attaques standard. Si les deux attaques réussissent contre la même cible, additionnez les dégâts.",
+            "Cochez un Stress pour que la Vouivre effectue deux attaques standard. Si les deux attaques touchent une même cible, leurs dégâts s'additionnent.",
         },
         {
-          nom: "Cri terrifiant",
+          nom: "Hurlement terrifiant",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que la Vouivre pousse un cri glaçant. Toutes les créatures à longue portée sont Terrifiées jusqu'à ce qu'elles réussissent un jet de Présence (18) pour lever l'état ou que la Vouivre soit vaincue. Tant qu'il est Terrifié, un PJ ne gagne pas d'Espoir quand il fait un jet avec Espoir.",
+            "Dépensez une Peur pour que la Vouivre pousse un hurlement à glacer le sang. Tous les PJ jusqu'à Longue portée sont Terrifiés jusqu'à ce qu'ils réussissent un jet de Présence (18) pour se débarrasser de cet état, ou jusqu'à ce que la Vouivre soit vaincue. Tant qu'un PJ est Terrifié, il ne gagne pas d'Espoir quand il effectue un jet avec Espoir.",
         },
         {
-          nom: "Saisie",
+          nom: "Serrer",
           tag: "réaction",
           texte:
-            "Quand la Vouivre réussit une attaque contre un PJ, vous pouvez dépenser une Peur pour que la Vouivre Entrave la cible dans ses serres jusqu'à ce que le PJ réussisse un jet de Force (18) ou que la Vouivre subisse des dégâts Majeurs ou supérieurs. Tant qu'il est Bloqué ainsi, le PJ a le désavantage aux jets d'attaque.",
+            "Lorsque la Vouivre réussit une attaque contre un PJ, vous pouvez dépenser une Peur pour qu'elle le Bloque dans ses griffes jusqu'à ce que le PJ réussisse un jet de Force (18) ou que la Vouivre subisse des dégâts Majeurs ou supérieurs. Tant qu'il est ainsi Bloqué, la PJ a un désavantage pour ses jets d'attaque.",
         },
       ],
     },
@@ -10961,49 +10981,49 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Cogneur",
       categorie: "céphilith",
-      nom: "Abomination céphilith",
+      nom: "Céphilith (abomination)",
       description:
-        "Une bête-grenouille balourde née dans les marais, dont la peau translucide laisse voir des sangsues semblables à des têtards qui s'y tortillent.",
+        "Une créature batracienne bestiale et massive issue des marais. Sous sa peau translucide, on peut discerner des sangsues ressemblant à des têtards qui se tortillent.",
       motivation:
-        "Faire le gros du travail, bondir de façon menaçante, se déplacer étonnamment vite, saisir et frapper",
+        "bondir de manière menaçante, fracasser et agripper, se déplacer avec une rapidité surprenante, soulever des charges lourdes",
       difficulte: 19,
       seuilMineur: 35,
       seuilMajeur: 70,
       blessure: 7,
       stress: 5,
       modAttaque: 4,
-      attaqueStandard: "Poings charnus : mêlée, 4d10+10 phy",
+      attaqueStandard: "Poings brumeux : mêlée, 4d10+10 phy",
       experience: "Brute +3",
       aptitudes: [
         {
           nom: "Peau toxique",
           tag: "passive",
           texte:
-            "Un PJ qui entre en contact physique avec l'Abomination doit lancer un d6. Sur un résultat de 3 ou moins, le PJ doit marquer un emplacement d'Armure ou 2 PB.",
+            "Un PJ qui entre en contact physique avec l'Abomination doit lancer un d6. Sur un résultat inférieur ou égal à 3, le PJ doit cocher un Emplacement d'armure ou perdre 2 PB.",
         },
         {
           nom: "Étreinte d'ours",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard contre une cible au Corps à corps. En cas de succès, la cible subit les dégâts standard et est Agrippée jusqu'à ce qu'elle s'échappe avec un jet de Force réussi. Tant qu'elle est Agrippée, la cible est Vulnérable et Bloquée.",
+            "Cochez un stress pour effectuer une attaque standard contre une cible en Mêlée. Sur un succès, la cible subit des dégâts standard et elle est Empoignée jusqu'à ce qu'elle parvienne à s'échapper en réussissant un jet de Force. Tant qu'elle est Empoignée, la cible est Vulnérable et Bloquée.",
         },
         {
-          nom: "Écrasement !",
+          nom: "Crunch !",
           tag: "action",
           texte:
-            "Dépensez une Peur pour infliger 4d12 dégâts physiques directs à une créature Agrippée par l'Abomination.",
+            "Dépensez une Peur pour infliger 4d12 dégâts physiques directs à une créature Empoignée par l'Abomination.",
         },
         {
           nom: "Attaque de langue",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que l'Abomination attire une cible à longue portée au Corps à corps, puis mettez immédiatement l'Abomination en avant de nouveau.",
+            "Dépensez une Peur pour que l'Abomination attire en Mêlée une cible située jusqu'à Longue portée, puis mettez immédiatement l'Abomination à nouveau en avant.",
         },
         {
           nom: "Sangsues fouisseuses",
           tag: "réaction",
           texte:
-            "Quand l'Abomination subit des dégâts Majeurs ou supérieurs, sa peau explose en une gerbe de vers sous-cutanés. Chaque PJ à courte portée doit faire un jet de réaction d'Agilité. Les cibles qui échouent sont couvertes de 2d4 sangsues, qui s'enfouissent sous leur peau. Tant que les sangsues n'ont pas été extraites avec un jet de Finesse (21) réussi, les dégâts subis par la cible reçoivent un bonus de +1 par sangsue sous sa peau.",
+            "Lorsque l'Abomination subit des dégâts Majeurs ou supérieurs, sa peau éclate, libérant une nuée de larves sous-cutanées. Tous les PJ à Courte portée doivent faire un jet de réaction d'Agilité. Les cibles qui échouent sont couvertes de 2d4 sangsues qui s'enfouissent sous leur peau. Tant que les sangsues n'ont pas été délogées en réussissant un jet de Finesse (21), les dégâts subis par la cible sont augmentés de +1 pour chaque sangsue sous sa peau.",
         },
       ],
     },
@@ -11015,34 +11035,34 @@ const BESTIAIRE_DATA = {
       categorie: "Divin",
       nom: "Chœur sacré (6/PB)",
       description:
-        "Une armée céleste d'humanoïdes ailés dont le chant fait jaillir des larmes d'effroi religieux.",
-      motivation: "Étouffer l'incrédulité, élever les voix",
+        "Une légion céleste d'humanoïdes ailés dont le chant provoque des larmes de recueillement religieux.",
+      motivation: "faire entendre ses voix, faire taire l'incrédulité",
       difficulte: 17,
       seuilMineur: 24,
       seuilMajeur: 48,
       blessure: 7,
       stress: 6,
       modAttaque: 2,
-      attaqueStandard: "Explosion chorale : longue, 4d10 mag",
+      attaqueStandard: "Déflagration vocale : longue, 4d10 mag",
       experience: "Musique +2",
       aptitudes: [
         {
           nom: "Horde (2d10)",
           tag: "passive",
           texte:
-            "Quand le Chœur a marqué la moitié ou plus de ses PB, son attaque standard inflige 2d10 dégâts magiques à la place.",
+            "Lorsque le Chœur a coché au moins la moitié de ses PB, son attaque standard n'inflige plus que 2d10 dégâts magiques.",
         },
         {
           nom: "Coda céleste",
           tag: "passive",
           texte:
-            "Compte à rebours (Boucle 3). Le chant divin du Chœur s'amplifie à chaque refrain. Quand le Chœur apparaît pour la première fois, activez le compte à rebours. Il avance quand un PJ gagne un Espoir. Quand il arrive à terme, placez un jeton sur ce bloc de stats. Le Chœur gagne un bonus à ses jets de dégâts égal au nombre de jetons sur ce bloc de stats.",
+            "Compte à rebours (Boucle 3). Le chant divin du Chœur s'amplifie à chaque refrain. Quand le Chœur apparaît pour la première fois, activez le compte à rebours. Il diminue chaque fois qu'un PJ gagne un Espoir. Quand il arrive à terme, placez un jeton sur ce bloc de stats. Le Chœur gagne un bonus à ses jets de dégâts égal au nombre de jetons sur ce bloc de stats.",
         },
         {
-          nom: "Assaut vocal",
+          nom: "Assaut sonore",
           tag: "action",
           texte:
-            "Le Chœur libère son énergie divine accumulée en une seule explosion, retirant tous les jetons de ce bloc de stats. Infligez 1d12 dégâts magiques directs à chaque ennemi à courte portée pour chaque jeton retiré.",
+            "Le Chœur libère d'un seul coup toute l'énergie divine qu'il a accumulée en retirant tous les jetons sur ce bloc de stats. Pour chaque jeton retiré, infligez 1d12 dégâts magiques directs à chaque ennemi à Courte portée.",
         },
       ],
     },
@@ -11054,8 +11074,8 @@ const BESTIAIRE_DATA = {
       categorie: "Monstre",
       nom: "Cipactli",
       description:
-        "Un crocodile gigantesque au corps recouvert d'un patchwork d'écailles de poisson, de peau de crapaud et de dizaines de bouches affamées.",
-      motivation: "Consumer, remodeler la terre, piétiner",
+        "Un crocodile gigantesque dont le corps est recouvert d'un patchwork d'écailles de poisson, de peau de crapaud et de dizaines de bouches affamées.",
+      motivation: "dévorer, transformer les terres, piétiner",
       difficulte: 20,
       seuilMineur: 35,
       seuilMajeur: 60,
@@ -11069,37 +11089,37 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Cipactli peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Cipactli peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
-          nom: "Nombreuses bouches",
+          nom: "Beaucoup trop de bouches",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard contre toutes les cibles à très courte portée. Les cibles contre lesquelles le Cipactli réussit doivent aussi marquer un Stress.",
+            "Cochez un Stress pour effectuer une attaque standard contre toutes les cibles à Très courte portée. Les cibles touchées par le Cipactli doivent aussi cocher un Stress.",
         },
         {
-          nom: "Festin frénétique",
+          nom: "Alimentation frénétique",
           tag: "action",
           texte:
-            "Dépensez une Peur pour forcer tous les PJ à courte portée à réussir un jet de réaction d'Instinct ou à subir 4d6 dégâts physiques directs. Le Cipactli efface un PB pour chaque créature qui a subi des dégâts Grave de cette attaque.",
+            "Dépensez une Peur pour forcer tous les PJ jusqu'à Courte portée à réussir un jet de réaction d'Instinct ou subir 4d6 dégâts physiques directs. Le Cipactli efface un PB pour chaque créature ayant subi des dégâts Graves lors de cette attaque.",
         },
         {
-          nom: "Pas qui font trembler la terre",
+          nom: "Foulée sismique",
           tag: "action",
           texte:
-            "Marquez un Stress pour forcer chaque PJ à longue portée à faire un jet de réaction d'Agilité. Les cibles qui échouent doivent marquer 2 Stress et sont Vulnérables jusqu'à ce qu'elles subissent des dégâts. Les cibles qui réussissent doivent marquer un Stress.",
+            "Cochez un Stress pour obliger chacun des PJ jusqu'à Longue portée à effectuer un jet de réaction d'Agilité. Les cibles qui ratent cochent 2 Stress et sont Vulnérables jusqu'à ce qu'elles subissent des dégâts. Les cibles qui réussissent doivent cocher un Stress.",
         },
         {
-          nom: "Sang vivifiant",
+          nom: "Sang de vie",
           tag: "réaction",
           texte:
-            "Quand le Cipactli subit des dégâts Grave, son sang éclabousse le sol et y fait instantanément jaillir une jungle. Toutes les créatures à courte portée sont temporairement Bloquées.",
+            "Lorsque le Cipactli subit des dégâts Graves, son sang gicle au sol et se transforme instantanément en jungle. Toutes les créatures jusqu'à Courte portée sont temporairement Bloquées.",
         },
         {
-          nom: "Explosion de verdure",
+          nom: "Explosion verdoyante",
           tag: "réaction",
           texte:
-            "Quand le Cipactli marque son dernier PB, son corps explose en une végétation dense qui envahit le paysage.",
+            "Lorsque le Cipactli coche son dernier PB, de son corps jaillit une végétation dense qui se répand sur le paysage.",
         },
       ],
     },
@@ -11109,11 +11129,11 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Solo",
       categorie: "Divin",
-      nom: "Suprême Démiurge Adonix",
+      nom: "Démiurge suprême Adonix",
       description:
-        "L'ange à quatre visages des Hauts-Lieux qui se manifeste dans le Royaume mortel sous la forme d'un tétraèdre flottant aux innombrables yeux et à plusieurs paires d'ailes de plumes métalliques.",
+        "L'ange à quatre visages issu des Saintes Hauteurs qui se manifeste dans le Royaume mortel sous la forme d'un tétraèdre flottant doté de nombreux yeux et de plusieurs paires d'ailes métalliques recouvertes de plumes.",
       motivation:
-        "Établir sa domination, exiler de la réalité, flotter au-dessus de tout, parler pour faire exister",
+        "donner vie par la parole, établir sa domination, s'exiler de la réalité, planer au-dessus de tout",
       difficulte: 20,
       seuilMineur: 35,
       seuilMajeur: 70,
@@ -11127,31 +11147,31 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (4)",
           tag: "passive",
           texte:
-            "Adonix peut être mis en avant jusqu'à quatre fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Adonix peut être mis en avant jusqu'à quatre fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Archonte élémentaire",
           tag: "action",
           texte:
-            "Marquez un Stress pour lancer un d4. Adonix active l'effet correspondant : 1. Rayon de feu. Adonix manifeste un rayon de feu élémentaire de la largeur de très courte portée, de lui-même jusqu'au bord du champ de bataille. Chaque cible sur le trajet du rayon doit faire un jet de réaction d'Agilité. Les cibles qui échouent subissent des dégâts Grave. Les cibles qui réussissent subissent des dégâts Mineurs. 2. Coup de tonnerre. Toutes les créatures à longue portée doivent marquer un Stress et deviennent Vulnérables jusqu'à ce qu'elles réussissent un jet d'attaque ou que le Démiurge soit vaincu. 3. Éclair. Faites une attaque contre une cible à très longue portée, infligeant 4d8 dégâts magiques en cas de succès. Si tous les résultats sont pairs, faites la même attaque contre une cible différente, en répétant le cycle jusqu'à obtenir un résultat impair ou manquer de cibles. 4. Tempête de glace. Chaque PJ à courte portée doit réussir un jet de réaction de Force ou marquer 1d4 Stress et devenir Bloqué jusqu'à ce qu'il dépense un Espoir pour s'échapper.",
+            "Cochez un Stress pour lancer un d4. Adonix active l'effet correspondant : 1. Rayon de feu. Adonix manifeste un rayon de feu élémentaire dont la largeur est Très courte. Le rayon s'étend à partir d'Adonix jusqu'à l'autre extrémité du champ de bataille. Toutes les cibles sur la trajectoire du rayon doivent faire un jet de réaction d'Agilité. Celles qui échouent subissent des dégâts Graves. Celles qui réussissent subissent des dégâts Mineurs. 2. Coup de tonnerre. Toutes les créatures jusqu'à Longue portée cochent un Stress et sont Vulnérables jusqu'à ce qu'elles réussissent un jet d'attaque ou que le Démiurge soit vaincu. 3. Éclair. Effectuez une attaque contre une cible jusqu'à Très longue portée. Si elle réussit, elle inflige 4d8 dégâts magiques. Si tous les résultats sont pairs, effectuez la même attaque contre une autre cible, en répétant le cycle jusqu'à ce que vous obteniez un résultat impair ou que vous n'ayez plus de cibles. 4. Tempête de glace. Chaque PJ jusqu'à Courte portée doit réussir un jet de réaction de Force ou cocher 1d4 Stress et être Bloqué jusqu'à ce qu'il dépense un Espoir pour s'échapper.",
         },
         {
-          nom: "De l'alpha à l'oméga",
+          nom: "De l'Alpha à l'Oméga",
           tag: "évolution",
           texte:
-            "Quand Adonix est vaincu, il ressuscite sous sa forme Oméga avec tous ses PB et son Stress effacés. Chaque PJ à très longue portée doit réussir un jet de réaction de Présence ou perdre un Espoir. Vous gagnez une Peur pour chaque Espoir ainsi perdu. Sous cette forme, Adonix gagne les aptitudes suivantes :",
+            "Lorsqu'Adonix est vaincu, il renaît sous sa forme Oméga et efface tous ses PB et son Stress. Chaque PJ jusqu'à Très longue portée doit réussir un jet de réaction de Présence ou perdre un Espoir. Pour chaque Espoir ainsi perdu, gagnez une Peur. Sous cette forme, Adonix gagne les aptitudes suivantes :",
         },
         {
-          nom: "Délaissé",
+          nom: "Condamnation",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir un PJ et activer un compte à rebours de Délaissement (1d8) pour lui. Il avance quand Adonix est mis en avant. Quand il arrive à terme, le PJ doit marquer tous ses PB. Le compte à rebours prend fin si Adonix subit des dégâts Grave. Vous ne pouvez avoir qu'un seul compte à rebours de Délaissement actif à la fois.",
+            "Dépensez une Peur pour choisir un PJ et activer un compte à rebours de condamnation (1d8) pour celui-ci. Il diminue quand Adonix est mis en avant. Quand il arrive à terme, le PJ coche tous ses PB. Le compte à rebours cesse si Adonix subit des dégâts Graves. Vous ne pouvez avoir qu'un seul compte à rebours de condamnation actif en même temps.",
         },
         {
           nom: "Armageddon",
           tag: "réaction",
           texte:
-            "Quand Adonix est de nouveau vaincu, il déchaîne une tempête de réalité qui secoue les royaumes jusqu'à leurs fondations. Lancez un d6. Sur un résultat de 5-6, chaque PJ doit faire une action de mort.",
+            "Lorsqu'Adonix est à nouveau vaincu, il libère une tempête de réalité qui ébranle les royaumes jusqu'à leurs fondations. Lancez un d6. Sur un résultat de 5 ou 6, chaque PJ doit effectuer un acte de mort.",
         },
       ],
     },
@@ -11161,10 +11181,10 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Sbire",
       categorie: "Draconien",
-      nom: "Vouivre démoniaque",
+      nom: "Fiélwyrm",
       description:
-        "Un bipède reptilien créé par une ancienne et mystérieuse magie draconique. Les Vouivre démoniaque existent davantage comme des extensions de la volonté de leur maître draconique que comme des êtres individuels.",
-      motivation: "Tenir la ligne, se sacrifier, servir, pulluler",
+        "Un reptile bipède né d'une mystérieuse et ancienne magie draconique. Les Fiélwyrms sont davantage le prolongement de la volonté de leur maître draconique que des êtres à part entière.",
+      motivation: "grouiller, se sacrifier, servir, tenir la position",
       difficulte: 17,
       seuilMineur: null,
       seuilMajeur: null,
@@ -11178,19 +11198,19 @@ const BESTIAIRE_DATA = {
           nom: "Sbire (13)",
           tag: "passive",
           texte:
-            "Le Vouivre démoniaque est vaincu dès que il subit des dégâts. Pour chaque tranche de 13 dégâts qu'un PJ inflige au Vouivre démoniaque, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "Le Fiélwyrm est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 13 dégâts infligés au Fiélwyrm, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Morsure venimeuse",
           tag: "action",
           texte:
-            "Dépensez une Peur pour faire une attaque contre un PJ au Corps à corps. En cas de succès, infligez 4d4+4 dégâts physiques et Empoisonnez la cible jusqu'à ce qu'elle réussisse un jet de Force (20). Tant qu'elle est Empoisonnée, la cible doit lancer un d6 avant de faire un jet d'action. Sur un résultat de 4 ou moins, la cible doit marquer un Stress.",
+            "Dépensez une Peur pour effectuer une attaque contre une cible en Mêlée. Sur un succès, infligez 4d4+4 dégâts physiques et Empoisonnez la cible jusqu'à ce qu'elle réussisse un jet de Force (20). Tant qu'elle est Empoisonnée, une cible doit lancer un d6 avant d'effectuer un jet d'action. Sur un résultat inférieur ou égal à 4, elle doit cocher un Stress.",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Vouivre démoniaque à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 11 dégâts physiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Fiélwyrms à Courte portée de celle-ci. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 11 dégâts physiques. Combinez ces dégâts.",
         },
       ],
     },
@@ -11200,48 +11220,48 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Standard",
       categorie: "Draconien",
-      nom: "Dragon de rubis",
+      nom: "Dragon rubis",
       description:
-        "Un énorme dragon ailé dont des flammes visibles brillent sous les écailles incrustées de gemmes étincelantes. La chaleur de son corps fait fondre la pierre.",
-      motivation: "Fendre la terre, faire fondre, protéger son trésor",
+        "Un immense dragon ailé avec des flammes qui couvent sous ses écailles scintillantes incrustées de pierres précieuses. La chaleur de son corps fait fondre la pierre.",
+      motivation: "faire fondre, fendre la terre, protéger le trésor",
       difficulte: 19,
       seuilMineur: 30,
       seuilMajeur: 50,
       blessure: 6,
       stress: 4,
       modAttaque: 6,
-      attaqueStandard: "Dent et griffe : courte, 4d10+8 phy",
+      attaqueStandard: "Dents et griffes : courte, 4d10+8 phy",
       experience: "Montagnes +4",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Dragon peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Dragon peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Redoutable",
           tag: "passive",
           texte:
-            "Quand le Dragon réussit une attaque contre un PJ ou qu'un PJ à longue portée échoue à un jet d'action, vous gagnez une Peur.",
+            "Lorsque le Dragon réussit une attaque contre un PJ ou qu'un PJ jusqu'à Longue portée rate un jet d'action, vous gagnez une Peur.",
         },
         {
           nom: "Souffle de fusion",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Dragon déchaîne un jet de feu sur tous les PJ devant lui à courte portée. Chaque cible doit réussir un jet de réaction d'Agilité ou subir 4d12+10 dégâts magiques et marquer un emplacement d'Armure sans en recevoir les bénéfices (elle peut tout de même utiliser son armure pour réduire les dégâts).",
+            "Dépensez une Peur pour que le Dragon crache une déflagration de flammes contre toutes les cibles situées devant lui jusqu'à Courte portée. Chaque cible doit réussir un jet de réaction d'Agilité ou subir 4d12+10 dégâts magiques et cocher un Emplacement d'armure sans en recevoir les bénéfices (elle peut toutefois cocher un autre Emplacement pour réduire les dégâts).",
         },
         {
           nom: "Fissure volcanique",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Dragon fouette le sol de sa queue et ouvre une faille de lave qui se déverse sur la zone à courte portée. Chaque PJ dans cette zone doit faire un jet de réaction d'Agilité. Les cibles qui réussissent sortent immédiatement de la zone. Les cibles qui échouent subissent 4d8+5 dégâts magiques. Jusqu'à ce que le Dragon soit vaincu, une créature qui entre dans la zone subit 4d8+5 dégâts magiques.",
+            "Dépensez une Peur pour que le Dragon claque sa queue contre le sol, ouvrant ainsi une fissure de lave qui se répand sur la zone jusqu'à Courte portée. Tous les PJ de la zone doivent faire un jet de réaction d'Agilité. Les cibles qui réussissent s'écartent immédiatement de la zone affectée. Celles qui échouent subissent 4d8+5 dégâts magiques. Tant que le Dragon n'est pas vaincu, toute créature qui pénètre dans cette zone subit 4d8+5 dégâts magiques.",
         },
         {
-          nom: "Sang chaud",
+          nom: "Sang-chaud",
           tag: "réaction",
           texte:
-            "Quand une créature réussit une attaque contre le Dragon à très courte portée, le sang du Dragon jaillit de la blessure et brûle l'attaquant, le forçant à marquer un emplacement d'Armure. S'il ne peut pas marquer d'emplacement d'Armure, il marque 1d4 PB.",
+            "Lorsqu'une créature jusqu'à Très courte portée réussit une attaque contre le Dragon, le sang de ce dernier jaillit de la blessure et la brûle, la forçant à cocher un Emplacement d'armure. Si elle ne peut pas cocher d'Emplacement d'armure, elle doit cocher 1d4 PB.",
         },
       ],
     },
@@ -11251,49 +11271,49 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Cogneur",
       categorie: "Artificielle",
-      nom: "Gardien du continuum",
+      nom: "Exécuteur temporel",
       description:
-        "Un être mécanique gigantesque venu d'une dimension hors du temps, construit par les Gardiens du Temps pour préserver le Continuum sacré.",
+        "Un être mécanique géant issu d'une dimension hors du temps, construit par les Gardiens du Temps afin de préserver le Continuum sacré.",
       motivation:
-        "Réparer la chronologie, traquer les hérétiques temporels, servir les Seigneurs de la Continuité",
+        "rétablir la ligne temporelle, servir les Seigneurs de la continuité, traquer les hérétiques temporels",
       difficulte: 20,
       seuilMineur: 42,
       seuilMajeur: 68,
       blessure: 8,
       stress: 5,
       modAttaque: 4,
-      attaqueStandard: "Marteau d'adamantium : très courte, 40 phy direct",
+      attaqueStandard: "Marteau d'adamantine : très courte, 40 phy directs",
       experience: "Anomalies temporelles +3",
       aptitudes: [
         {
           nom: "Impitoyable (2)",
           tag: "passive",
           texte:
-            "Le gardien peut être mis en avant jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "L'Exécuteur peut être mis en avant jusqu'à deux fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
-          nom: "Boucleur de temps",
+          nom: "Boucle temporelle",
           tag: "passive",
           texte:
-            "Compte à rebours (Boucle 2d6). Quand le gardien apparaît pour la première fois, activez le compte à rebours. Il avance quand l'Exécuteur est mis en avant. Quand il arrive à terme, le gardien efface tous ses PB, son Stress et ses conditions. Relancez le compte à rebours quand le gardien subit des dégâts Grave.",
+            "Compte à rebours (Boucle 2d6). Quand l'Exécuteur apparaît pour la première fois, activez le compte à rebours. Il diminue quand l'Exécuteur est mis en avant. Quand il arrive à terme, l'Exécuteur efface ses PB, son Stress et ses états. Relancez le compte à rebours quand l'Exécuteur subit des dégâts Graves.",
         },
         {
-          nom: "Passer d'un instant à l'autre",
+          nom: "Déplacement temporel",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le gardien se téléporte à un point à très longue portée, puis mettez-le de nouveau en avant.",
+            "Cochez un Stress pour que l'Exécuteur se téléporte vers un point jusqu'à Très longue portée, puis mettez-le à nouveau en avant.",
         },
         {
           nom: "Retour en arrière instantané",
           tag: "réaction",
           texte:
-            "Quand le gardien échoue à une attaque, vous pouvez dépenser une Peur pour relancer le dé.",
+            "Lorsque l'Exécuteur rate une attaque, vous pouvez dépenser une Peur pour relancer le dé.",
         },
         {
           nom: "Inversion de polarité",
           tag: "réaction",
           texte:
-            "Jusqu'à trois fois par scène, vous pouvez dépenser une Peur pour retourner un dé lancé sur sa face opposée. Cet effet ne peut pas être utilisé pour modifier un succès critique.",
+            "Jusqu'à trois fois par scène, vous pouvez dépenser une Peur pour retourner n'importe quel dé lancé sur sa face opposée. Cet effet ne peut pas modifier un succès critique.",
         },
       ],
     },
@@ -11305,28 +11325,28 @@ const BESTIAIRE_DATA = {
       categorie: "Monstre",
       nom: "Griffon",
       description:
-        "Une grande créature léonine à la tête, aux serres et aux ailes d'aigle.",
-      motivation: "Chasser, chercher une ouverture, fondre en piqué",
+        "Une grande créature ressemblant à un lion avec la tête, les serres et les ailes d'un aigle.",
+      motivation: "attaquer en piqué, chasser, chercher une ouverture",
       difficulte: 18,
       seuilMineur: 30,
       seuilMajeur: 45,
       blessure: 6,
       stress: 4,
       modAttaque: 4,
-      attaqueStandard: "Bec et serres : très courte, 4d8+4 phy",
-      experience: "Richesses +5, Sens aiguisés +3",
+      attaqueStandard: "Bec & serres : très courte, 4d8+4 phy",
+      experience: "Richesses +5, Sens affûtés +3",
       aptitudes: [
         {
-          nom: "Accapareur de trésors",
+          nom: "Accumulateur de trésors",
           tag: "passive",
           texte:
-            "Quand un PJ devrait marquer un nombre quelconque de PB à cause de l'attaque du Griffon, le PJ peut choisir de donner au Griffon un nombre égal de sacs d'or à la place.",
+            "Lorsqu'un PJ coche n'importe quel nombre de PB à cause de l'attaque du Griffon, il peut choisir à la place de donner au Griffon un nombre équivalent de sacs d'or.",
         },
         {
-          nom: "Entaille en piqué",
+          nom: "Lacération en piqué",
           tag: "action",
           texte:
-            "Déplacez-vous jusqu'à longue portée et faites une attaque standard contre une cible en chemin.",
+            "Déplacez le Griffon jusqu'à Longue portée et effectuez une attaque standard contre une cible se trouvant sur la trajectoire.",
         },
       ],
     },
@@ -11336,36 +11356,36 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Horde",
       categorie: "Mort-vivant",
-      nom: "Légion spectrale (10/PB)",
+      nom: "Légion effroyable (10/PB)",
       description:
-        "Une armée grouillante de fantômes tirés d'un sommeil sans rêves pour accomplir leur serment ancien.",
-      motivation: "Submerger, servir, pulluler",
+        "Une armée innombrable de fantômes qui a été réveillée d'un sommeil sans rêves pour honorer un serment ancestral.",
+      motivation: "grouiller, servir, submerger",
       difficulte: 17,
       seuilMineur: 25,
       seuilMajeur: 45,
       blessure: 8,
       stress: 5,
       modAttaque: 2,
-      attaqueStandard: "Armes spectrales : courte, 4d6+10 mag",
-      experience: "Tactique +2",
+      attaqueStandard: "Armements spectraux : courte, 4d6+10 mag",
+      experience: "Tactiques +2",
       aptitudes: [
         {
           nom: "Horde (2d6+5)",
           tag: "passive",
           texte:
-            "Quand la Légion a marqué la moitié ou plus de ses PB, son attaque standard inflige 2d6+5 dégâts magiques à la place.",
+            "Lorsque la Légion a coché au moins la moitié de ses PB, son attaque standard n'inflige plus que 2d6+5 dégâts magiques.",
         },
         {
           nom: "Nécroplasmique",
           tag: "passive",
           texte:
-            "La Légion est immunisée contre les dégâts physiques et subit le double des dégâts magiques.",
+            "La Légion est immunisée contre les dégâts physiques et subit le double de dégâts magiques.",
         },
         {
-          nom: "Dernier acte",
+          nom: "Acte final",
           tag: "réaction",
           texte:
-            "Quand la Légion est vaincue, elle fait une attaque standard contre toutes les cibles à courte portée avant d'être dissipée.",
+            "Lorsque la Légion est vaincue, elle effectue une attaque standard contre toutes les cibles situées à Courte portée avant d'être dissipée.",
         },
       ],
     },
@@ -11375,10 +11395,10 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Solo",
       categorie: "Artificielle",
-      nom: "Machine de guerre gigantesque",
+      nom: "Machine de guerre gargantuesque",
       description:
-        "Un construct d'adamantium de trente mètres de haut aux yeux de pierres précieuses, alimenté par un creuset de flammes élémentaires dans sa poitrine.",
-      motivation: "Écraser, détruire",
+        "Une créature artificielle en adamantine de 30 m de haut avec des yeux en pierres précieuses et qui est alimentée par un creuset de flammes élémentaires situé dans sa poitrine.",
+      motivation: "broyer, détruire",
       difficulte: 20,
       seuilMineur: 48,
       seuilMajeur: 88,
@@ -11386,37 +11406,37 @@ const BESTIAIRE_DATA = {
       stress: 6,
       modAttaque: 7,
       attaqueStandard: "Poings de fer : courte, 4d12+10 phy",
-      experience: "Incassable +3",
+      experience: "Indestructible +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "La Machine peut être mise en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour la mettre en avant.",
+            "La Machine peut être mise en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Taille impressionnante",
           tag: "passive",
           texte:
-            "Quand la Machine entre sur le champ de bataille, chaque PJ doit soit perdre un Espoir, soit marquer 1d4 Stress.",
+            "Lorsque la Machine entre sur le champ de bataille, chaque PJ doit soit perdre un Espoir, soit cocher 1d4 Stress.",
         },
         {
-          nom: "Poing-fusée",
+          nom: "Coup de poing fusée",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre un PJ à courte portée. En cas de succès, la cible subit 4d12+10 dégâts physiques directs et marque 2 emplacements d'Armure sans en recevoir les bénéfices.",
+            "Cochez un Stress pour effectuer une attaque contre une cible à Courte portée. Sur un succès, la cible subit 4d12+10 dégâts physiques directs et coche 2 Emplacements d'armure sans bénéficier de leurs avantages.",
         },
         {
           nom: "Piétinement fracassant",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir un point à courte portée et faire un jet d'attaque contre tous les ennemis à courte portée de ce point. Les cibles contre lesquelles l'attaque réussit subissent 4d12 dégâts physiques directs et sont Vulnérables jusqu'à ce qu'elles prennent la mise en avant. De plus, toute la zone devient un amas de gravats, et un PJ doit réussir un jet de réaction d'Agilité (16) pour la traverser.",
+            "Dépensez une Peur pour choisir un point situé à Courte portée et effectuez un jet d'attaque contre tous les ennemis se trouvant à Courte portée de ce point. Les cibles contre lesquelles l'attaque réussit subissent 4d12 dégâts physiques directs et sont Vulnérables jusqu'à ce qu'elles soient mises en avant. De plus, la zone affectée devient un terrain accidenté et un PJ doit réussir un jet de réaction d'Agilité (16) pour pouvoir la traverser.",
         },
         {
-          nom: "Surchargée",
+          nom: "Suralimenté",
           tag: "réaction",
           texte:
-            "Compte à rebours (Boucle 2d6). Quand la Machine est mise en avant pour la première fois, activez le compte à rebours. Il avance chaque fois que la Machine est mise en avant. Quand il arrive à terme, placez un jeton sur ce bloc de stats tandis que le creuset de la poitrine de la Machine s'embrase d'une flamme magique. Pour chaque jeton sur ce bloc de stats, la Machine gagne un bonus de +1 à sa Difficulté et à ses jets d'attaque, et son attaque standard inflige 1d12 dégâts supplémentaires. Retirez un jeton quand la Machine subit des dégâts Grave.",
+            "Compte à rebours (Boucle 2d6). Activez ce compte à rebours quand vous mettez la Machine en avant pour la première fois. Il diminue chaque fois que la Machine est mise en avant. Quand il arrive à terme, placez un jeton sur ce bloc de stats tandis que le creuset sur la poitrine de la Machine s'embrase d'une flamme magique. Pour chaque jeton sur ce bloc de stats, la Machine bénéficie d'un bonus de +1 à sa Difficulté et à ses jets d'attaque, et son attaque standard inflige 1d12 dégâts supplémentaires. Retirez un jeton quand la Machine subit des dégâts Graves.",
         },
       ],
     },
@@ -11426,11 +11446,11 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Solo",
       categorie: "Monstre",
-      nom: "Mère des eaux",
+      nom: "Mère de l'eau",
       description:
-        "Un serpent colossal couvert de fourrure qui chasse dans les grandes étendues d'eau.",
+        "Un serpent gigantesque recouvert de fourrure qui chasse dans de vastes étendues d'eau.",
       motivation:
-        "Étreindre le monde, contrôler le champ de bataille, attirer ses ennemis dans l'eau",
+        "attirer les ennemis dans l'eau, contrôler le champ de bataille, écraser le monde",
       difficulte: 20,
       seuilMineur: 40,
       seuilMajeur: 70,
@@ -11444,25 +11464,25 @@ const BESTIAIRE_DATA = {
           nom: "Segmentée",
           tag: "passive",
           texte:
-            "Le corps de la Mère des eaux est divisé en trois segments : Tête, Centre et Queue. La Mère des eaux se déplace toujours en commençant par la Tête, tirant le Centre puis la Queue derrière elle. Une créature peut cibler la Mère des eaux avec une attaque tant qu'au moins un de ses segments est à portée, mais la Mère des eaux ne peut faire une attaque standard que contre une cible à portée de sa Tête. Si une attaque inflige des dégâts à la Mère des eaux et que sa Tête est à portée, l'attaque inflige 1d10 dégâts supplémentaires.",
+            "Le corps de la Mère de l'eau est divisé en trois segments : la Tête, le Centre et la Queue. La Mère de l'eau se déplace toujours en commençant par la Tête, entraînant le Centre puis la Queue dans son sillage. Une créature peut attaquer la Mère de l'eau à condition qu'au moins un de ses segments se trouve à portée. Cependant, la Mère de l'eau ne peut effectuer une attaque standard que contre une cible se trouvant à portée de sa Tête. Si une attaque inflige des dégâts à la Mère de l'eau et que sa Tête se trouve à portée, l'attaque inflige 1d10 dégâts supplémentaires.",
         },
         {
-          nom: "Manger le monde",
+          nom: "Mange le monde",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que la Mère des eaux inspire brusquement. Chaque PJ à courte portée de sa Tête doit réussir un jet de réaction de Force ou marquer un Stress et être attiré au Corps à corps de la Tête. La Mère des eaux fait alors une attaque standard contre toutes les cibles au Corps à corps de sa Tête.",
+            "Dépensez une Peur pour que la Mère de l'eau inspire brusquement. Chaque PJ à Courte portée de sa Tête doit réussir un jet de réaction de Force ou cocher un Stress et être attiré à portée de Mêlée de la Tête. Puis la Mère de l'eau effectue une attaque standard contre toutes les cibles situées à portée de Mêlée de sa Tête.",
         },
         {
           nom: "Constriction",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre toutes les cibles au Corps à corps du segment Centre. Les cibles contre lesquelles l'attaque réussit subissent 4d8+8 dégâts physiques et sont temporairement Bloquées. Au début de chaque tour du MJ, vous pouvez marquer un Stress pour forcer toutes les cibles Bloquées par la Mère des eaux à marquer un PB.",
+            "Cochez un Stress pour effectuer une attaque contre toutes les cibles à portée de Mêlée du segment du Centre. Les cibles contre lesquelles l'attaque réussit subissent 4d8+8 dégâts physiques et sont temporairement Bloquées. Au début de chaque tour de MJ, vous pouvez cocher un Stress pour forcer toutes les cibles Bloquées par de la Mère de l'eau à cocher un PB.",
         },
         {
-          nom: "Poussée de venin",
+          nom: "Afflux de venin",
           tag: "réaction",
           texte:
-            "Quand la Mère des eaux réussit une attaque standard, vous pouvez dépenser une Peur pour rendre la cible Vulnérable jusqu'à la fin de la scène.",
+            "Lorsque la Mère de l'eau réussit une attaque standard, vous pouvez dépenser une Peur pour rendre la cible Vulnérable jusqu'à la fin de la scène.",
         },
       ],
     },
@@ -11472,55 +11492,55 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Solo",
       categorie: "Draconien",
-      nom: "Mère-dragon Mitera",
+      nom: "Mère-dragon Mitéra",
       description:
-        "Une dragone gigantesque à sept têtes, aux écailles de diamant éblouissantes qui brillent de toutes les couleurs de l'arc-en-ciel.",
+        "Un dragon gigantesque à sept têtes, aux écailles de diamant éblouissantes qui scintillent de toutes les couleurs de l'arc-en-ciel.",
       motivation:
-        "Enfanter la destruction, contrôler le champ de bataille, voler, repousser les envahisseurs, utiliser toutes les options disponibles",
+        "contrôler le champ de bataille, repousser les envahisseurs, semer la destruction, utiliser toutes les options disponibles, voler",
       difficulte: 16,
       seuilMineur: 35,
       seuilMajeur: 65,
       blessure: 12,
       stress: 10,
       modAttaque: 8,
-      attaqueStandard: "Morsure et entaille : courte, 4d10+10 phy",
-      experience: "Ancienne +5",
+      attaqueStandard: "Morsure & lacération : courte, 4d10+10 phy",
+      experience: "Antique +5",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Mitera peut être mise en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour la mettre en avant.",
+            "Mitéra peut être mise en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
           nom: "Peau de diamant",
           tag: "passive",
           texte:
-            "Compte à rebours (7). Quand Mitera apparaît pour la première fois, activez le compte à rebours. Mitera gagne un bonus à sa Difficulté égal à la valeur actuelle du dé du compte à rebours. Il avance grâce à l'aptitude « Sept têtes » de Mitera. Quand le compte à rebours arrive à terme, Mitera devient Vulnérable et gagne un bonus de +2 aux jets d'attaque.",
+            "Compte à rebours (7). Quand Mitéra apparaît pour la première fois, activez le compte à rebours. Mitéra gagne un bonus à sa Difficulté égal à la valeur actuelle du dé de compte à rebours. Il diminue en fonction de l'aptitude « Sept-Têtes » de Mitéra. Quand le compte à rebours arrive à son terme, Mitéra devient Vulnérable et gagne un bonus de +2 à ses jets d'attaque.",
         },
         {
           nom: "Souffle élémentaire",
           tag: "action",
           texte:
-            "Marquez un Stress pour que Mitera libère de l'énergie élémentaire depuis une tête de votre choix : 1. Feu. Infligez 4d12 dégâts magiques à 1d4+1 cibles à courte portée. Les cibles qui subissent des dégâts doivent marquer un emplacement d'Armure ou 2 PB supplémentaires. 2. Foudre. Infligez 4d12 dégâts magiques à 1d6 cibles à longue portée, tant que chaque cible après la première est à courte portée de la précédente. 3. Acide. Chaque PJ devant Mitera à courte portée doit faire un jet de réaction d'Agilité. Les cibles qui échouent doivent marquer 2 emplacements d'Armure et 2 PB. Les cibles qui réussissent doivent marquer un emplacement d'Armure et un PB. 4. Poison. Un miasme de gaz de marais toxique Rend Nauséeuses toutes les cibles à courte portée de Mitera. Tant qu'elle est Nauséeuse, une cible a le désavantage aux jets d'action jusqu'à ce qu'elle marque 1d4 Stress pour lever la condition. 5. Glace. Chaque cible devant Mitera à courte portée subit 4d8+8 dégâts magiques et est Bloquée par la glace jusqu'à ce qu'elle se libère avec un jet de Force réussi. De plus, cette zone gèle et un PJ doit réussir un jet de réaction d'Agilité pour la traverser. 6. Ténèbres. Un nuage d'ombre magique remplit une zone à courte portée. Les créatures à l'intérieur du nuage, sauf Mitera, sont Vulnérables et ont le désavantage aux jets d'action qui reposent sur la vue. Le nuage se dissipe quand cette option de Souffle élémentaire est retirée par l'aptitude « Sept têtes » de Mitera. 7. Lumière. Un rayon d'énergie lumineuse pure inflige 28 dégâts magiques directs à chaque créature sur une ligne à très longue portée.",
+            "Cochez un Stress pour que Mitéra libère de l'énergie élémentaire par l'une de ses têtes de votre choix : 1. Feu. Infligez 4d12 dégâts magiques à 1d4+1 cibles jusqu'à Courte portée. Les cibles qui subissent des dégâts doivent cocher un Emplacement d'armure ou cocher 2 PB de plus. 2. Foudre. Infligez 4d12 dégâts magiques à 1d6 cibles jusqu'à Longue portée, à condition que chaque cible au-delà de la première se trouve à Courte portée de la précédente. 3. Acide. Chaque PJ à Courte portée devant Mitéra doit faire un jet de réaction d'Agilité. Les cibles qui échouent doivent cocher 2 Emplacements d'armure et 2 PB. Les cibles qui réussissent doivent cocher 1 Emplacement d'armure et 1 PB. 4. Poison. Un miasme de gaz toxique provenant des marais rend Malades toutes les cibles situées à Courte portée de Mitéra. Tant qu'elle est Malade, une cible a un désavantage aux jets d'action jusqu'à ce qu'elle coche 1d4 Stress pour se débarrasser de cet état. 5. Glace. Chaque cible située devant Mitéra à Courte portée subit 4d8+8 dégâts magiques et est Bloquée par la glace jusqu'à ce qu'elle parvienne à se libérer en réussissant un jet de Force. De plus, cette zone est recouverte de glace et un PJ doit réussir un jet de réaction d'Agilité pour pouvoir la traverser. 6. Ténèbres. Un nuage d'ombres magiques envahit une zone à Courte portée. Les créatures à l'intérieur du nuage, à l'exception de Mitéra, sont Vulnérables et ont un désavantage pour les jets d'action qui dépendent de la vue. Le nuage se dissipe lorsque cette option de Souffle élémentaire est supprimée par l'aptitude « Sept-têtes » de Mitéra. 7. Lumière. Un rayon de pure énergie lumineuse inflige 28 dégâts magiques directs à chaque créature se trouvant sur une ligne s'étendant jusqu'à Très longue portée.",
         },
         {
-          nom: "Coup de queue",
+          nom: "Balayage de queue",
           tag: "action",
           texte:
-            "Dépensez une Peur pour attaquer toutes les cibles à courte portée. Les cibles contre lesquelles cette attaque réussit subissent 2d20+10 dégâts physiques et sont repoussées à longue portée. Les cibles qui marquent des PB à cause de cette attaque deviennent Vulnérables jusqu'à ce qu'elles effacent un PB. Les cibles contre lesquelles cette attaque a échoué doivent marquer un Stress.",
+            "Dépensez une Peur pour attaquer toutes les cibles situées à Courte portée. Les cibles touchées par cette attaque subissent 2d20+10 dégâts physiques et sont repoussées à Longue portée. Les cibles qui cochent des PB à cause de cette attaque sont Vulnérables jusqu'à ce qu'elles effacent un PB. Les cibles contre lesquelles cette attaque a échoué doivent cocher un Stress.",
         },
         {
           nom: "Redoutable",
           tag: "réaction",
           texte:
-            "Quand Mitera réussit un jet d'attaque contre un PJ ou qu'un PJ échoue à un jet à longue portée, vous gagnez une Peur.",
+            "Lorsque Mitéra réussit un jet d'attaque contre un PJ ou qu'un PJ jusqu'à Longue portée rate un jet, vous gagnez une Peur.",
         },
         {
-          nom: "Sept têtes",
+          nom: "Sept-Têtes",
           tag: "réaction",
           texte:
-            "Quand Mitera subit des dégâts, lancez un d8. Retirez définitivement l'option de « Souffle élémentaire » correspondant au résultat. Sur un résultat de 8, ou si l'option correspondante a déjà été retirée, faites avancer le compte à rebours de Peau de diamant (voir « Peau de diamant »).",
+            "Quand Mitéra subit des dégâts, lancez un d8. Supprimez définitivement l'option de Souffle élémentaire correspondant au résultat. Sur un résultat de 8, ou si l'option correspondante a déjà été supprimée, diminuer de 1 le compte à rebours de Peau de diamant (voir « Peau de diamant »).",
         },
       ],
     },
@@ -11530,10 +11550,10 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Soutien",
       categorie: "Cavaliers de l'Apocalypse",
-      nom: "Messager de la Famine",
+      nom: "Héraut de la famine",
       description:
-        "Une carcasse desséchée chevauchant un cheval blanc étique. Elle est couverte de bouches et entourée d'un essaim de mouches.",
-      motivation: "Drainer, appauvrir, affaiblir, flétrir",
+        "Un corps desséché chevauchant un cheval blanc flétri. Il est couvert de bouches et entouré d'un essaim de mouches.",
+      motivation: "affaiblir, appauvrir, drainer, flétrir",
       difficulte: 18,
       seuilMineur: 26,
       seuilMajeur: 42,
@@ -11547,37 +11567,37 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (2)",
           tag: "passive",
           texte:
-            "Le Messager peut être mis en avant jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Héraut peut être mis en avant jusqu'à deux fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Monture",
           tag: "passive",
           texte:
-            "Tant que le Messager est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand le Messager subit des dégâts Grave, il est désarçonné. Si le Messager est à pied, sa monture disparaît jusqu'à ce que vous marquiez un Stress pour la convoquer de nouveau.",
+            "Quand le Héraut est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand il subit des dégâts Graves, il est désarçonné. Si le Héraut est désarçonné, sa monture disparaît jusqu'à ce que vous cochiez un Stress pour l'invoquer à nouveau.",
         },
         {
           nom: "Fringales",
           tag: "passive",
           texte:
-            "Compte à rebours (décroissant 6). Quand le Messager apparaît, activez le compte à rebours. Il avance quand le Messager est mis en avant. Quand il arrive à terme, tous les PJ à longue portée marquent un Stress et deviennent Affamés. Tant qu'il est Affamé, un PJ ne peut pas dépenser d'Espoir jusqu'à ce qu'il lève la condition avec un jet d'Instinct réussi.",
+            "Compte à rebours (Décroissant 6). Quand le Héraut apparaît pour la première fois, activez le compte à rebours. Il diminue quand le Héraut est mis en avant. Quand il arrive à terme, tous les PJ jusqu'à Longue portée cochent un Stress et sont Affamés. Tant qu'il est Affamé, un PJ ne peut dépenser de l'Espoir tant qu'il ne se débarrasse pas de cet état en réussissant un jet d'Instinct.",
         },
         {
-          nom: "Drainer l'essence",
+          nom: "Drainage d'essence",
           tag: "action",
           texte:
             "Dépensez une Peur pour choisir jusqu'à trois PJ. Chaque cible subit 4d6 dégâts magiques.",
         },
         {
-          nom: "Trop de bouches",
+          nom: "Bien trop de bouches",
           tag: "action",
           texte:
-            "Marquez un Stress pour attaquer un PJ au Corps à corps. En cas de succès, le Messager saisit la cible et la mord, lui infligeant 4d6 dégâts physiques et l'Entravant jusqu'à ce qu'elle se libère avec un jet de Force réussi.",
+            "Cochez un Stress pour attaquer un PJ en Mêlée. Sur un succès, le Héraut agrippe la cible et la mord, lui infligeant 4d6 dégâts physiques. De plus, la cible est Bloquée jusqu'à ce qu'elle parvienne à se libérer en réussissant un jet de Force.",
         },
         {
           nom: "Toucher flétrissant",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Messager caresse le visage d'un PJ Bloqué au Corps à corps. La cible marque 2 Stress et perd un Espoir ou marque 1d4 PB.",
+            "Dépensez une Peur pour que le Héraut caresse le visage d'un PJ Bloqué en Mêlée. La cible coche 2 Stress et soit elle perd un Espoir, soit elle coche 1d4 PB.",
         },
       ],
     },
@@ -11587,49 +11607,49 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Cogneur",
       categorie: "Cavaliers de l'Apocalypse",
-      nom: "Messager de la Guerre",
+      nom: "Héraut de la guerre",
       description:
-        "Un guerrier vêtu d'une armure noire et d'un casque à cornes, portant une bannière ensanglantée.",
+        "Un guerrier en armure noire avec un casque à cornes et brandissant une bannière ensanglantée.",
       motivation:
-        "Détruire totalement, combattre avec honneur, savourer le combat, frapper du bouclier, frapper avec puissance",
+        "détruire totalement, frapper avec son bouclier, porter des coups puissants, savourer les combats, se battre avec honneur",
       difficulte: 21,
       seuilMineur: 40,
       seuilMajeur: 70,
       blessure: 9,
       stress: 4,
       modAttaque: 5,
-      attaqueStandard: "Hache de bataille : très courte, 4d20 phy",
+      attaqueStandard: "Hache de combat : très courte, 4d20 phy",
       experience: "Armure lourde +3",
       aptitudes: [
         {
           nom: "Impitoyable (2)",
           tag: "passive",
           texte:
-            "Le Messager peut être mis en avant jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Héraut peut être mis en avant jusqu'à deux fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Monture",
           tag: "passive",
           texte:
-            "Tant que le Messager est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand le Messager subit des dégâts Grave, il est désarçonné. Si le Messager est à pied, sa monture disparaît jusqu'à ce que vous marquiez un Stress pour la convoquer de nouveau.",
+            "Quand le Héraut est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand il subit des dégâts Graves, il est désarçonné. Si le Héraut est désarçonné, sa monture disparaît jusqu'à ce que vous cochiez un Stress pour l'invoquer à nouveau.",
         },
         {
-          nom: "Dés de fer",
+          nom: "Dé de fer",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Messager tente une attaque tout-en-un risquée. Faites une attaque standard avec avantage. En cas de succès, la cible marque 1 PB supplémentaire. En cas d'échec, le Messager devient Vulnérable jusqu'à ce qu'il subisse ou inflige des dégâts.",
+            "Cochez un Stress pour que le Héraut tente une attaque totale et risquée. Effectuez une attaque standard avec un avantage. Sur un succès, la cible coche un PB de plus. Sur un échec, le Héraut devient Vulnérable jusqu'à ce qu'il subisse des dégâts ou en inflige.",
         },
         {
           nom: "Commandant suprême",
           tag: "action",
           texte:
-            "Une fois par scène, dépensez une Peur pour invoquer 1d6 Soldats sanctifiés à courte portée et en mettre un immédiatement en avant.",
+            "Une fois par scène, dépensez une Peur pour invoquer 1d6 Soldats saints jusqu'à Courte portée et mettez immédiatement l'un d'entre eux en avant.",
         },
         {
           nom: "Bélier",
           tag: "réaction",
           texte:
-            "Quand un PJ échoue à un jet d'action à courte portée, vous pouvez dépenser une Peur pour vous déplacer au Corps à corps du PJ et faire une attaque standard avec avantage contre lui. En cas de succès, le PJ subit les dégâts standard et est Vulnérable jusqu'à ce qu'il prenne la mise en avant.",
+            "Lorsqu'un PJ rate un jet d'action jusqu'à Courte portée, vous pouvez dépenser une Peur pour vous déplacer à portée de Mêlée de ce PJ et effectuer une attaque standard avec avantage contre lui. Sur un succès, le PJ subit des dégâts standard et il est Vulnérable jusqu'à ce qu'il soit mis en avant.",
         },
       ],
     },
@@ -11639,11 +11659,11 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Traqueur",
       categorie: "Cavaliers de l'Apocalypse",
-      nom: "Messager de la Mort",
+      nom: "Héraut de la mort",
       description:
-        "Un cadavre desséché chevauchant un cheval squelettique. Ses yeux sont cousus et son corps est enveloppé d'un linceul de poussière et de cendres.",
+        "Un cadavre desséché chevauchant un cheval squelettique. Ses yeux sont cousus et son corps est enveloppé dans un linceul funéraire fait de poussière et de cendres.",
       motivation:
-        "Rendre le jugement, faucher, se déplacer vite, chercher sans relâche, prendre les âmes",
+        "agir rapidement, apporter le juger, faucher, prendre des âmes, traquer sans relâche",
       difficulte: 18,
       seuilMineur: 28,
       seuilMajeur: 52,
@@ -11657,37 +11677,37 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Le Messager peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Héraut peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Monture",
           tag: "passive",
           texte:
-            "Tant que le Messager est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand le Messager subit des dégâts Grave, il est désarçonné. Si le Messager est à pied, sa monture disparaît jusqu'à ce que vous marquiez un Stress pour la convoquer de nouveau.",
+            "Quand le Héraut est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand il subit des dégâts Graves, il est désarçonné. Si le Héraut est désarçonné, sa monture disparaît jusqu'à ce que vous cochiez un Stress pour l'invoquer à nouveau.",
         },
         {
-          nom: "Craignez la Faucheuse",
+          nom: "Craignez le faucheuse",
           tag: "passive",
           texte:
-            "Quand une créature est vaincue à longue portée du Messager, vous gagnez une Peur.",
+            "Lorsqu'une créature est vaincue jusqu'à Longue portée du Héraut, vous gagnez une Peur.",
         },
         {
           nom: "Décapiter",
           tag: "action",
           texte:
-            "Dépensez 2 Peur pour que le Messager fasse un jet d'attaque contre un PJ au Corps à corps. En cas de succès, lancez un d6. Sur un résultat de 6, la cible marque tous ses PB et doit faire une action de mort.",
+            "Dépensez 2 Peurs pour que le Héraut effectue un jet d'attaque contre un PJ jusqu'à Courte portée. Sur un succès, lancez un d6. Sur un résultat de 6, la cible coche tous ses PB et doit effectuer un acte de mort.",
         },
         {
-          nom: "Réveiller les déchus",
+          nom: "Réveiller les morts",
           tag: "action",
           texte:
-            "Dépensez une Peur et marquez n'importe quel nombre de Stress pour que le Messager ressuscite un allié vaincu à longue portée. L'allié ressuscité efface un nombre de PB égal au nombre de Stress marqués. Mettez immédiatement l'allié en avant.",
+            "Dépensez une Peur et cochez autant de Stress que vous le souhaitez pour que le Héraut ressuscite un allié vaincu jusqu'à Longue portée. L'allié ressuscité efface un nombre de PB égal au nombre de Stress cochés. L'allié est immédiatement mis en avant.",
         },
         {
-          nom: "Cendres aux cendres, poussière à la poussière",
+          nom: "De la cendre à la cendre, de la poussière à la poussière",
           tag: "réaction",
           texte:
-            "Quand le Messager devrait marquer des PB, vous pouvez marquer un Stress pour qu'un allié à longue portée marque les PB à la place.",
+            "Lorsque le Héraut coche des PB, vous pouvez cocher un Stress pour qu'un allié jusqu'à Longue portée coche ces PB à sa place.",
         },
       ],
     },
@@ -11697,12 +11717,12 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Meneur",
       categorie: "Cavaliers de l'Apocalypse",
-      nom: "Messager de la Peste",
+      nom: "Héraut de la pestilence",
       description:
-        "Un amas boursouflé et pourrissant d'insectes grouillants et de limaces formant une seule masse humanoïde, chevauchant un cheval rongé par les vers.",
+        "Un amas gonflé et putride d'insectes et de limaces grouillantes ayant une forme humanoïde et chevauchant un cheval rongé par les vers.",
       motivation:
-        "Corrompre les purs, infecter les faibles, invoquer fléaux et maladies",
-      difficulte: 18,
+        "corrompre la pureté, infecter les faibles, répandre la peste et les maladies",
+      difficulte: 20,
       seuilMineur: 37,
       seuilMajeur: 70,
       blessure: 7,
@@ -11715,31 +11735,31 @@ const BESTIAIRE_DATA = {
           nom: "Halo de contagion",
           tag: "passive",
           texte:
-            "Le Messager est Contagieux. Quand un PJ à très courte portée d'une créature Contagieuse agit, il lance un d6. Sur un résultat de 1, le PJ devient Contagieux. Tant qu'il est Contagieux, un PJ a le désavantage aux jets d'action jusqu'à ce qu'il dépense 3 Espoir pour lever la condition. Les adversaires Contagieux ne sont pas affectés par la condition.",
+            "Le Héraut est Contagieux. Quand un PJ à Courte portée d'une créature Contagieuse effectue une action, il lance un d6. Sur un résultat de 1, le PJ devient Contagieux. Tant qu'il est Contagieux, un PJ a un désavantage aux jets d'action jusqu'à ce qu'il dépense 3 Espoirs pour se débarrasser de cet état. Les adversaires Contagieux ne sont pas affectés par cet état.",
         },
         {
           nom: "Monture",
           tag: "passive",
           texte:
-            "Tant que le Messager est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand le Messager subit des dégâts Grave, il est désarçonné. Si le Messager est à pied, sa monture disparaît jusqu'à ce que vous marquiez un Stress pour la convoquer de nouveau.",
+            "Quand le Héraut est sur sa monture, il gagne un bonus de +2 à sa Difficulté. Quand il subit des dégâts Graves, il est désarçonné. Si le Héraut est désarçonné, sa monture disparaît jusqu'à ce que vous cochiez un Stress pour l'invoquer à nouveau.",
         },
         {
           nom: "Nuée de sauterelles",
           tag: "action",
           texte:
-            "Dépensez 2 Peur pour que le Messager conjure une nuée de sauterelles en un point à très longue portée. Chaque PJ à courte portée de ce point doit soit marquer un emplacement d'Armure, soit subir 4d10 dégâts physiques directs et lancer un d6. Sur un résultat de 1-2, le PJ devient Contagieux.",
+            "Dépensez 2 Peurs pour que le Héraut invoque une nuée de sauterelles en un point jusqu'à Longue portée. Chaque PJ jusqu'à Courte portée de ce point doit soit cocher un Emplacement d'armure, soit subir 4d10 dégâts physiques directs et lancer un d6. Sur un résultat de 1 ou 2, le PJ devient Contagieux.",
         },
         {
-          nom: "Engeance de grenouilles",
+          nom: "Éclosion de grenouilles",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Messager conjure une couvée de grenouilles malades dans la bouche d'un maximum de trois PJ à courte portée. Chaque PJ doit réussir un jet de réaction de Présence ou subir 4d12 dégâts magiques et lancer un d6. Sur un résultat de 1-3, le PJ devient Contagieux.",
+            "Dépensez une Peur pour que le Héraut fasse apparaître une couvée de grenouilles malades dans la bouche de trois PJ jusqu'à Courte portée. Chaque PJ doit réussir un jet de réaction de Présence ou subir 4d12 dégâts magiques et lancer un d6. Sur un résultat de 1 à 3, le PJ devient Contagieux.",
         },
         {
-          nom: "Semeur de peste",
+          nom: "Porteur de peste",
           tag: "action",
           texte:
-            "Marquez n'importe quel nombre de Stress jusqu'au nombre de PJ dans la scène. Pour chaque Stress marqué, le Messager invoque 1d4 Légions de zombies Contagieux à longue portée et met immédiatement l'une d'elles en avant.",
+            "Cochez autant de Stress que vous le souhaitez, dans la limite du nombre de PJ présents dans la scène. Pour chaque Stress coché, le Héraut invoque 1d4 Légions de zombis Contagieux jusqu'à Longue portée et l'une d'elles est immédiatement mise en avant.",
         },
       ],
     },
@@ -11749,10 +11769,10 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Sbire",
       categorie: "céphilith",
-      nom: "Larve céphilith",
+      nom: "Céphilith (rejeton)",
       description:
-        "Un parasite semblable à un calmar qui s'accroche au crâne de sa proie et baigne le cerveau de la victime de neurotoxines extradimensionnelles.",
-      motivation: "Grimper, se nourrir, éclore, engourdir, trottiner",
+        "Un parasite ressemblant à un calmar qui s'accroche au crâne de sa proie, inondant le cerveau de la victime de neurotoxines extradimensionnelles.",
+      motivation: "décamper, engourdir, grimper, incuber, se nourrir",
       difficulte: 18,
       seuilMineur: null,
       seuilMajeur: null,
@@ -11766,19 +11786,19 @@ const BESTIAIRE_DATA = {
           nom: "Sbire (12)",
           tag: "passive",
           texte:
-            "Le Nouveau-né est vaincu dès que il subit des dégâts. Pour chaque tranche de 12 dégâts qu'un PJ inflige au Nouveau-né, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "Le Rejeton est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 12 dégâts infligés au Rejeton, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Plonger dans le coma",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Nouveau-né s'accroche à la tête d'un PJ au Corps à corps. Le PJ doit marquer un Stress tandis que le Nouveau-né injecte des produits psycho-chimiques dans son cerveau, et il doit marquer un Stress supplémentaire chaque fois qu'un PJ échoue à un jet avec Peur. Le PJ peut retirer le Nouveau-né en dépensant un nombre d'Espoir égal au nombre de Stress qu'il a marqués. Si un PJ marque son dernier Stress alors que le Nouveau-né est accroché, il doit faire une action de mort. Si le PJ meurt, vous pouvez dépenser une Peur pour le ressusciter en Novice céphilith.",
+            "Dépensez une Peur pour que le Rejeton s'accroche à la tête d'un PJ en Mêlée. Le PJ doit cocher un Stress alors que le Rejeton injecte dans son cerveau des substances psycho-chimiques. Il doit cocher un Stress supplémentaire chaque fois qu'un PJ rate un jet avec Peur. Le PJ peut se débarrasser du Rejeton en dépensant un nombre d'Espoirs égal au nombre de Stress qu'il a cochés. Si un PJ coche son dernier Stress alors que le Rejeton est accroché à lui, il doit effectuer un acte de mort. Si le PJ meurt, vous pouvez dépenser une Peur pour le réanimer sous forme de Novice céphilith.",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Nouveau-nés céphiliths à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 9 dégâts physiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Rejetons céphiliths à Courte portée de cette dernière. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 9 dégâts physiques. Combinez ces dégâts.",
         },
       ],
     },
@@ -11788,37 +11808,37 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Sbire",
       categorie: "céphilith",
-      nom: "Novice céphilith",
+      nom: "Céphilith (novice)",
       description:
-        "Une lumière du Royaume mortel qui a donné son esprit à des entités extradimensionnelles en échange de capacités occultes.",
+        "Une personnalité du Royaume mortel qui a cédé son esprit à des entités extradimensionnelles en échange de pouvoirs surnaturels.",
       motivation:
-        "Aider les autres à voir la Vérité, ouvrir la voie à Elle, chercher le savoir interdit",
+        "aider les autres à voir la Vérité, chercher des connaissances interdites, ouvrir la voie à la Vérité",
       difficulte: 16,
       seuilMineur: null,
       seuilMajeur: null,
       blessure: 1,
       stress: 1,
       modAttaque: 2,
-      attaqueStandard: "Puissance occulte : mêlée, 12 phy",
+      attaqueStandard: "Puissance surnaturelle : mêlée, 12 phy",
       experience: "Visions +2",
       aptitudes: [
         {
           nom: "Sbire (12)",
           tag: "passive",
           texte:
-            "Le Novice est vaincu dès que il subit des dégâts. Pour chaque tranche de 12 dégâts qu'un PJ inflige au Novice, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "Le Novice est vaincu dès qu'il subit des dégâts. Pour chaque tranche de 12 dégâts infligés au Novice, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Novices céphiliths à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 12 dégâts physiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Novices céphiliths à Courte portée de cette dernière. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacun inflige 12 dégâts physiques. Combinez ces dégâts.",
         },
         {
-          nom: "Se sacrifier",
+          nom: "Sacrifice de soi",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Novice se jette sur une cible à longue portée et se fonde en elle. Infligez 12 dégâts magiques directs à la cible et vainquez le Novice.",
+            "Dépensez une Peur pour que le Novice charge une cible jusqu'à Longue portée et se fonde à elle. Infligez 12 dégâts magiques directs à la cible et le Novice est vaincu. 8 À 10)",
         },
       ],
     },
@@ -11828,11 +11848,11 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Sbire",
       categorie: "Esprit",
-      nom: "Ombre séparée",
+      nom: "Ombre dissociée",
       description:
-        "Une ombre vivante à deux dimensions, liée aux surfaces et aux plans plats.",
+        "Une ombre vivante en deux dimensions liée à des surfaces planes.",
       motivation:
-        "Maudire la lumière, se glisser dans les interstices, se diviser et se reformer",
+        "maudire la lumière, se diviser et se reformer, se glisser entre les fissures",
       difficulte: 19,
       seuilMineur: null,
       seuilMajeur: null,
@@ -11846,19 +11866,19 @@ const BESTIAIRE_DATA = {
           nom: "Sbire (12)",
           tag: "passive",
           texte:
-            "L'Ombre est vaincue dès que elle subit des dégâts. Pour chaque tranche de 12 dégâts qu'un PJ inflige à l'Ombre, il vainc un Sbire supplémentaire à portée contre lequel l'attaque aurait réussi.",
+            "L'Ombre est vaincue dès qu'elle subit des dégâts. Pour chaque tranche de 12 dégâts infligés à l'Ombre, le PJ triomphe d'un Sbire de plus (qui doit se trouver à portée de l'attaque).",
         },
         {
-          nom: "Étreinte d'ombre",
+          nom: "Empoignade des ombres",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre une cible à courte portée. En cas de succès, la cible devient Vulnérable et doit marquer un Stress quand elle agit jusqu'à ce que l'Ombre soit vaincue.",
+            "Cochez un Stress pour effectuer une attaque contre une cible jusqu'à Courte portée. Sur un succès, la cible est Vulnérable et doit cocher un Stress lorsqu'elle effectue une action, jusqu'à ce que l'Ombre soit vaincue.",
         },
         {
           nom: "Attaque de groupe",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible et mettre en avant tous les Ombres séparées à courte portée de celle-ci. Ces Sbires se déplacent au Corps à corps de la cible et font un seul jet d'attaque partagé. En cas de succès, ils infligent chacun 10 dégâts magiques. Additionnez ces dégâts.",
+            "Dépensez une Peur pour choisir une cible et mettre en avant toutes les Ombres dissociées à Courte portée de cette dernière. Ces Sbires approchent de la cible jusqu'à être en Mêlée avec elle et font un jet d'attaque commun. Sur un succès, chacune inflige 10 dégâts magiques. Combinez ces dégâts.",
         },
       ],
     },
@@ -11868,11 +11888,11 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Meneur",
       categorie: "Royaume extérieurs",
-      nom: "Prêtre céphilith",
+      nom: "Céphilith (prêtre)",
       description:
-        "Un humanoïde sans visage, perpétuellement humide, venu des Royaumes extérieurs, aux doigts allongés et à la peau translucide sous laquelle on voit grouiller des vers.",
+        "Un humanoïde originaire des Royaumes extérieurs, perpétuellement humide et sans visage. Il a des doigts allongés et une peau translucide sous laquelle on peut apercevoir grouiller des vers.",
       motivation:
-        "Briser l'esprit des mécréants, préparer ce monde à l'arrivée du Titan céphilith, chanter ses louanges",
+        "briser les esprits des mécréants, chanter ses louanges, préparer ce monde à l'arrivée du titan céphilith",
       difficulte: 20,
       seuilMineur: 37,
       seuilMajeur: 70,
@@ -11883,22 +11903,22 @@ const BESTIAIRE_DATA = {
       experience: "Royaumes extérieurs +4",
       aptitudes: [
         {
-          nom: "Explosion psychique",
+          nom: "Déflagration psychique",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir jusqu'à trois PJ à courte portée et les forcer à faire un jet de réaction de Connaissance. Les cibles qui réussissent subissent 2d10+5 dégâts magiques directs. Les cibles qui échouent subissent 4d10+10 dégâts magiques directs et sont Vulnérables jusqu'à ce qu'elles prennent la mise en avant.",
+            "Dépensez une Peur pour choisir jusqu'à trois PJ jusqu'à Courte portée et les forcer à effectuer un jet de réaction de Savoir. Les cibles qui réussissent subissent 2d10+5 dégâts magiques directs. Celles qui ratent subissent 4d10+10 dégâts magiques directs et sont Vulnérables jusqu'à ce qu'elles soient mises en avant.",
         },
         {
           nom: "Incursion cérébrale",
           tag: "action",
           texte:
-            "Dépensez une Peur pour choisir une cible Vulnérable au Corps à corps. Le Prêtre l'attrape et lui insère ses doigts allongés dans les oreilles, le nez et la bouche. La cible doit réussir un jet de réaction de Force ou marquer 1d6 Stress, et le Prêtre efface un nombre égal de Stress.",
+            "Dépensez une Peur pour choisir une cible Vulnérable en Mêlée. Le prêtre saisit sa victime et enfonce ses doigts allongés dans ses oreilles, son nez et sa bouche. La cible doit réussir un jet de réaction de Force ou cocher 1d6 Stress, et le Prêtre efface un nombre équivalent de Stress.",
         },
         {
           nom: "Emprise télékinétique",
           tag: "réaction",
           texte:
-            "Quand le Prêtre réussit une attaque standard contre un PJ, vous pouvez marquer un Stress pour Entraver la cible jusqu'à ce qu'elle dépense un Espoir.",
+            "Lorsque le Prêtre réussit une attaque standard contre un PJ, vous pouvez cocher un Stress pour Bloquer sa cible jusqu'à ce qu'elle dépense un Espoir.",
         },
       ],
     },
@@ -11908,11 +11928,11 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Meneur",
       categorie: "Géant",
-      nom: "Seigneur de guerre titan de feu",
+      nom: "Titan de feu seigneur de guerre",
       description:
-        "Un colosse fumant obsédé par la bataille, vêtu d'une armure sur mesure et brandissant un énorme maillet.",
+        "Un colosse incandescent, obsédé par le combat, revêtu d'une armure personnalisée et brandissant un énorme maillet.",
       motivation:
-        "Rivaliser avec ses rivaux, conquérir les faibles, fabriquer de colossales machines de guerre",
+        "affronter ses rivaux, construire des machines de guerre colossales, dominer les plus faibles",
       difficulte: 21,
       seuilMineur: 33,
       seuilMajeur: 66,
@@ -11920,37 +11940,37 @@ const BESTIAIRE_DATA = {
       stress: 8,
       modAttaque: 6,
       attaqueStandard: "Maillet : très courte, 4d10+10 phy",
-      experience: "Tactique +4",
+      experience: "Tactiques +4",
       aptitudes: [
         {
           nom: "Impitoyable (2)",
           tag: "passive",
           texte:
-            "Le Seigneur de guerre peut être mis en avant jusqu'à deux fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Seigneur de guerre peut être mis en avant jusqu'à deux fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
-          nom: "Créateur de colosse",
+          nom: "Colosse artisan",
           tag: "passive",
           texte:
-            "Compte à rebours (6). Quand le Seigneur de guerre entre dans la scène, activez le compte à rebours. Il avance quand le Seigneur de guerre est mis en avant. Quand il arrive à terme, invoquez la Machine de guerre gigantesque, qui apparaît au bord du champ de bataille et prend immédiatement la mise en avant.",
+            "Compte à rebours (6). Quand le Seigneur de guerre entre en scène, activez le compte à rebours. Il diminue quand le Seigneur de guerre est mis en avant. Quand il arrive à terme, invoquez la Machine de guerre gargantuesque, qui apparaît aux abords du champ de bataille et est immédiatement mise en avant.",
         },
         {
-          nom: "Lâchez les chiens",
+          nom: "Lâchez les chiens de guerre",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Seigneur de guerre invoque deux Meutes de chiens démoniaques, qui apparaissent à courte portée et prennent immédiatement la mise en avant.",
+            "Dépensez une Peur pour que le Seigneur de guerre invoque deux Meutes de molosses démoniaques, qui apparaissent à Courte portée et sont immédiatement mis en avant.",
         },
         {
           nom: "Frappe tournoyante",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque standard contre toutes les cibles à très courte portée et gagnez une Peur.",
+            "Cochez un Stress pour effectuer une attaque standard contre toutes les cibles à Très courte portée et gagner une Peur.",
         },
         {
-          nom: "Brise-sol",
+          nom: "Briseur de sol",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Seigneur de guerre fracasse la terre d'un coup de maillet vers le bas et fasse une attaque contre un groupe à courte portée. Les cibles contre lesquelles l'attaque réussit subissent 4d10+10 dégâts directs. La zone devient un terrain difficile, et un PJ doit réussir un jet de réaction d'Agilité (16) pour la traverser.",
+            "Dépensez une Peur pour que le Seigneur de guerre fende le sol d'un coup de maillet et effectuez une attaque contre un groupe situé à Courte portée. Les cibles contre lesquelles l'attaque réussie subissent 4d10+10 dégâts directs. La zone affectée devient un terrain accidenté et un PJ doit réussir un jet de réaction d'Agilité (16) pour pouvoir la traverser.",
         },
       ],
     },
@@ -11960,10 +11980,10 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Solo",
       categorie: "Déchu",
-      nom: "Seigneur-démon Berzug",
+      nom: "Seigneur démon Berzug",
       description:
-        "Le souverain d'un cercle profond des Cercles inférieurs, une énorme bête hybride à la queue de serpent, aux pattes arrière de lézard, aux bras en pinces de crabe et à la tête de loup à deux visages.",
-      motivation: "Détruire la bonté, semer le chaos, évincer ses rivaux",
+        "Le souverain d'une profonde strate des Cercles inférieurs. C'est une immense bête hybride dotée d'une queue de serpent, de pattes arrière de lézard, de bras terminés par des pinces de crabe et d'une tête de loup à deux visages.",
+      motivation: "détrôner ses rivaux, détruire la bonté, semer le chaos",
       difficulte: 20,
       seuilMineur: 35,
       seuilMajeur: 70,
@@ -11971,37 +11991,37 @@ const BESTIAIRE_DATA = {
       stress: 8,
       modAttaque: 8,
       attaqueStandard: "Griffes abyssales : courte, 4d12+10 phy",
-      experience: "Savoir infernal +3",
+      experience: "Connaissances infernales +3",
       aptitudes: [
         {
           nom: "Impitoyable (3)",
           tag: "passive",
           texte:
-            "Berzug peut être mis en avant jusqu'à trois fois par tour du MJ. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Berzug peut être mis en avant jusqu'à trois fois par tour de MJ. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
-          nom: "Fouet du chaos",
+          nom: "Frappe du chaos",
           tag: "action",
           texte:
-            "Marquez un Stress pour que Berzug fouette jusqu'à trois PJ à courte portée et force chaque cible à faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 4d20 dégâts physiques. Les cibles qui réussissent subissent la moitié des dégâts.",
+            "Cochez un Stress pour que Berzug frappe jusqu'à trois PJ jusqu'à Courte portée et oblige chaque cible à effectuer un jet de réaction d'Agilité. Les cibles qui échouent subissent 4d20 dégâts physiques. Celles qui réussissent subissent seulement la moitié des dégâts.",
         },
         {
-          nom: "Regard dans l'abîme",
+          nom: "Contempler l'abîme",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que Berzug plonge son regard dans celui d'un PJ à longue portée. La cible doit réussir un jet de réaction de Présence ou subir l'une des conditions suivantes (lancez un d6 et utilisez le résultat correspondant) : 1-2 : Hypnotisé. La cible se déplace immédiatement au Corps à corps de Berzug et est Vulnérable et Bloquée jusqu'à ce qu'elle lève la condition avec un jet d'Instinct réussi. 3-4 : Confus. La cible doit marquer un Stress chaque fois qu'elle fait un jet d'action jusqu'à ce qu'elle lève la condition avec un jet de Connaissance réussi. 5-6 : Asservi. Jusqu'à ce que le PJ réussisse un jet de Présence pour lever la condition, vous pouvez le mettre en avant pendant un tour du MJ comme s'il était un adversaire. Quand vous le faites, choisissez une cible à courte portée du PJ Asservi. Le PJ Asservi se déplace au Corps à corps de la cible et fait une attaque d'arme contre elle en utilisant un d20 au lieu des dés de Dualité.",
+            "Dépensez une Peur pour que Berzug croise le regard d'un PJ situé jusqu'à Longue portée. La cible doit réussir un jet de réaction de Présence ou subir l'un des états suivants (lancez un d6 et utilisez le résultat correspondant) : 1–2 : Médusé. La cible se déplace immédiatement à portée de Mêlée de Berzug et elle est Vulnérable et Bloquée jusqu'à ce qu'elle se débarrasse de cet état en réussissant un jet d'Instinct. 3–4 : Confus. La cible coche un Stress chaque fois qu'elle effectue un jet d'action, jusqu'à ce qu'elle se débarrasse de cet état en réussissant un jet de Savoir. 5–6 : Subjugué. Jusqu'à ce que le PJ réussisse un jet de Présence pour se débarrasser de cet état, vous pouvez le mettre en avant pendant un tour de MJ, comme s'il s'agissait d'un adversaire. Lorsque vous le faites, choisissez une cible située à Courte portée du PJ Subjugué. Le PJ Subjugué se déplace à portée de Mêlée de la cible et effectue une attaque d'arme contre celle-ci en utilisant un d20 au lieu des dés de Dualité.",
         },
         {
-          nom: "Frappe écrasante",
+          nom: "Coup écrasant",
           tag: "réaction",
           texte:
-            "Quand un PJ marque des PB à cause de l'attaque standard de Berzug, vous pouvez marquer un Stress pour le forcer à marquer un nombre de Stress égal au nombre de PB qu'il a marqués. Vous gagnez une Peur.",
+            "Lorsqu'un PJ coche des PB à cause de l'attaque standard de Berzug, vous pouvez cocher un Stress pour le forcer à cocher le même nombre de Stress. Vous gagnez une Peur.",
         },
         {
           nom: "Horrifiant",
-          tag: "réaction",
+          tag: "passive",
           texte:
-            "Quand un PJ échoue à une attaque contre Berzug, vous gagnez une Peur.",
+            "Quand un PJ rate un jet d'attaque contre Berzug, vous gagnez une Peur.",
         },
       ],
     },
@@ -12011,47 +12031,47 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Soutien",
       categorie: "Monstre",
-      nom: "Chouette maudite",
+      nom: "Chouette ensorceleuse",
       description:
-        "Une chouette effraie géante et vengeresse, d'une envergure de quatre mètres cinquante et au visage humain.",
-      motivation: "Consumer l'essence, maudire, prédire la mort",
+        "Une chouette effraie géante et vengeresse avec une envergure de 4,5 m et un visage humain.",
+      motivation: "dévorer l'essence, maudire, prédire la mort",
       difficulte: 19,
       seuilMineur: 27,
       seuilMajeur: 47,
       blessure: 4,
       stress: 3,
       modAttaque: 7,
-      attaqueStandard: "Serres rasoirs : très courte, 4d8+5 phy",
-      experience: "Magie +2, Rôdeuse nocturne +2",
+      attaqueStandard: "Serres acérées : très courte, 4d8+5 phy",
+      experience: "Magie +2, Traqueur nocturne +2",
       aptitudes: [
         {
           nom: "Mauvais présage",
           tag: "passive",
           texte:
-            "Quand un PJ à courte portée fait un jet d'action, son dé de Peur gagne un bonus égal à la quantité de Peur que vous avez.",
+            "Lorsqu'un PJ à Courte portée effectue un jet d'action, son dé de Peur gagne un bonus égal au total de la Peur dont vous disposez.",
         },
         {
-          nom: "Barrière de sorcière",
+          nom: "Barrière ensorcelée",
           tag: "passive",
-          texte: "La Chouette maudite a une résistance aux dégâts magiques.",
+          texte: "La Chouette ensorceleuse est résistante aux dégâts magiques.",
         },
         {
           nom: "Imitation de voix",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que la Chouette maudite appelle, avec la voix d'une personne chère, une créature à portée de voix. La cible doit réussir un jet de réaction d'Instinct ou se déplacer jusqu'à longue portée vers la Chouette maudite.",
+            "Dépensez une Peur pour que la Chouette, d'une voix ressemblant à celle d'un être cher, appelle une créature se trouvant à portée de voix. La cible doit réussir un jet de réaction d'Instinct ou se déplacer jusqu'à Longue portée en direction de la Chouette.",
         },
         {
           nom: "Regard cauchemardesque",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que la Chouette maudite Afflige un PJ à longue portée de cauchemars éveillés, à moins que la cible ne réussisse un jet de réaction de Connaissance. Tant qu'elle est Affligée, la cible ne peut pas effacer de PB ni de Stress. La condition est levée quand un autre PJ utilise une action de temps mort pour réconforter la créature Affligée.",
+            "Dépensez une Peur pour que la Chouette Afflige de cauchemars éveillés un PJ jusqu'à Longue portée, à moins que la cible ne réussisse un jet de réaction de Savoir. Tant qu'elle est Affligée, la cible ne peut pas effacer de PB ou de Stress. La cible peut se débarrasser de cet état si un autre PJ utilise un acte de pause pour réconforter la créature Affligée.",
         },
         {
           nom: "Visions d'une fin violente",
           tag: "réaction",
           texte:
-            "Quand la Chouette maudite est ciblée par une attaque, vous pouvez dépenser une Peur pour forcer l'attaquant à faire un jet de réaction de Présence. En cas d'échec, il doit marquer 1d4 Stress tandis que son esprit est inondé d'images déchirantes.",
+            "Lorsque la Chouette ensorceleuse est la cible d'une attaque, vous pouvez dépenser une Peur pour obliger l'attaquant à effectuer un jet de réaction de Présence. En cas d'échec, il coche 1d4 Stress, car son esprit est submergé d'images angoissantes.",
         },
       ],
     },
@@ -12061,11 +12081,11 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Solo",
       categorie: "céphilith",
-      nom: "Titan céphilith",
+      nom: "Céphilith (titan)",
       description:
-        "Une entité transdimensionnelle sous la forme d'un humanoïde ailé d'une taille improbable, à la tête de pieuvre et aux rangées d'yeux luisants.",
+        "Une entité transdimensionnelle ayant la forme d'un humanoïde ailé impossiblement grand, doté d'une tête en forme de pieuvre et de rangées d'yeux lumineux.",
       motivation:
-        "Appeler et consumer ses fidèles, corrompre la réalité, envahir le Royaume mortel, déverser le chaos",
+        "convoquer et dévorer les adeptes, déverser le chaos, pervertir la réalité, envahir le Royaume mortel",
       difficulte: 20,
       seuilMineur: 38,
       seuilMajeur: 68,
@@ -12079,37 +12099,37 @@ const BESTIAIRE_DATA = {
           nom: "Impitoyable (X)",
           tag: "passive",
           texte:
-            "Le Titan peut être mis en avant jusqu'à X fois par tour du MJ, où X est égal au nombre de PJ dans la scène. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Le Titan peut être mis en avant jusqu'à X fois par tour de MJ, X correspondant au nombre de PJ présents dans la scène. Vous devez dépenser de la Peur normalement pour le mettre en avant.",
         },
         {
           nom: "Terrifiant",
           tag: "passive",
           texte:
-            "Quand le Titan réussit une attaque, tous les PJ à courte portée perdent un Espoir et vous gagnez une Peur.",
+            "Lorsque le Titan réussit une attaque, tous les PJ à Courte portée perdent un Espoir et vous gagnez une Peur.",
         },
         {
-          nom: "Simple projection",
+          nom: "Une simple projection",
           tag: "passive",
           texte:
-            "Le Titan apparaît dans le Royaume mortel sous la forme d'une projection psychique approchant sa véritable forme. Il est immunisé contre les dégâts physiques et a une résistance aux dégâts magiques.",
+            "Le Titan apparaît dans le Royaume mortel sous la forme d'une projection psychique évoquant sa véritable apparence. Il est immunisé contre les dégâts physiques et résistant aux dégâts magiques.",
         },
         {
-          nom: "Hurlement psychique",
+          nom: "Cri psychique",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Titan déchaîne un flot de visions cauchemardesques des Royaumes extérieurs qui fracasse l'esprit. Chaque PJ à longue portée doit faire un jet de réaction d'Instinct (22). Les cibles qui échouent subissent 4d12 dégâts magiques directs. Les cibles qui réussissent doivent marquer un Stress.",
+            "Dépensez une Peur pour que le Titan projette un déferlement de visions cauchemardesques des Royaumes extérieurs capables de briser l'esprit. Tous les PJ jusqu'à Longue portée doivent faire un jet de réaction de Présence (22). Les cibles qui échouent subissent 4d12 dégâts magiques directs. Les cibles qui réussissent doivent cocher un Stress.",
         },
         {
-          nom: "Invoquer les fidèles",
+          nom: "Invoquer des adorateurs",
           tag: "action",
           texte:
-            "Dépensez une Peur pour invoquer 1d4 Abominations des Royaumes extérieurs, qui apparaissent à longue portée, puis choisissez-en une pour la mettre immédiatement en avant.",
+            "Dépensez une Peur pour invoquer 1d4 Abominations céphilithes, qui apparaissent jusqu'à Longue portée, puis choisissez-en une à mettre immédiatement en avant.",
         },
         {
           nom: "« Il est là… »",
           tag: "évolution",
           texte:
-            "Quand le Titan a marqué la moitié de ses PB, il se manifeste sous sa forme complète, efface tous ses PB et perd l'aptitude « Simple projection ». Tant que le Titan est sous cette forme, une créature qui marque des PB à cause de l'attaque standard du Titan doit marquer 1 PB supplémentaire.",
+            "Lorsque le Titan a coché la moitié de ses PB, il se manifeste complètement, efface ses PB et perd l'aptitude « Une simple projection ». Tant qu'il est sous cette forme, une créature qui coche des PB à cause de l'attaque standard du Titan doit cocher un PB de plus",
         },
       ],
     },
@@ -12121,53 +12141,54 @@ const BESTIAIRE_DATA = {
       categorie: "Géant",
       nom: "Titan des nuages",
       description:
-        "Un colosse à la peau bleue d'une beauté extraordinaire, vêtu des plus fines soieries et ruisselant de bijoux. Il savoure les belles choses et vit dans un palais céleste rempli de trésors.",
+        "Un géant à la peau bleue, d'une inconcevable beauté, vêtu des plus belles soieries et couvert de bijoux. Il se délecte des plaisirs raffinés et vit dans un palais céleste regorgeant de trésors.",
       motivation:
-        "Acquérir des objets rares et précieux, célébrer la beauté, ne jamais refuser un pari intéressant",
+        "acquérir des objets rares et précieux, célébrer la beauté, ne jamais laisser passer un pari intéressant",
       difficulte: 18,
       seuilMineur: 26,
       seuilMajeur: 42,
       blessure: 6,
       stress: 5,
       modAttaque: 3,
-      attaqueStandard: "Lame sertie de joyaux : très courte, 4d6+8 phy",
+      attaqueStandard:
+        "Lame sertie de pierres précieuses : très courte, 4d6+8 phy",
       experience: "Luxe +3, Noblesse +3",
       aptitudes: [
         {
-          nom: "Éclair foudroyant",
+          nom: "Frappe foudroyante",
           tag: "action",
           texte:
-            "Marquez un Stress pour faire une attaque contre une cible à longue portée. En cas de succès, infligez 4d10+14 dégâts magiques et lancez un d6. Sur un résultat de 4 ou plus, la foudre rebondit et le Titan fait cette attaque contre une cible différente à très courte portée de la précédente. Chaque fois que la foudre rebondit, diminuez ses dégâts de 1d10.",
+            "Cochez un Stress pour porter une attaque contre une cible jusqu'à Longue portée. Sur un succès, infligez 4d10+4 dégâts magiques et lancez un d6. Sur un résultat supérieur ou égal à 4, l'éclair rebondit et le Titan lance cette attaque contre une autre cible jusqu'à Très courte portée de la première. Chaque fois que la foudre rebondit, réduisez les dégâts qu'elle inflige de 1d10.",
         },
         {
           nom: "Tisseur de brume",
           tag: "action",
           texte:
-            "Dépensez une Peur et choisissez un point à longue portée. Le Titan conjure un épais brouillard sur la zone à courte portée de ce point. Le Titan est Caché aux ennemis dans le brouillard et de l'autre côté, et a l'avantage aux attaques contre les créatures à l'intérieur. Le brouillard dure jusqu'à ce que le Titan marque des PB.",
+            "Dépensez une Peur et choisissez un point à Longue portée. Le Titan invoque un épais brouillard dans la zone jusqu'à Courte portée de ce point. Le Titan est Caché pour les ennemis se trouvant à l'intérieur et de l'autre côté du brouillard, et a un avantage pour ses attaques contre les créatures qui s'y trouvent. Le brouillard persiste jusqu'à ce que le Titan coche un PB.",
         },
         {
           nom: "Transformation nébuleuse",
           tag: "action",
           texte:
-            "Marquez un Stress pour que le Titan se transforme en un nuage de brume qui remplit une zone à très courte portée. Sous cette forme, le Titan subit le double des dégâts magiques et est immunisé contre les dégâts physiques. Cette forme dure jusqu'à ce que le Titan décide d'en sortir ou subisse des dégâts Grave.",
+            "Cochez un Stress pour que le Titan se transforme en un nuage brumeux qui envahit une zone à Très courte portée. Sous cette forme, le Titan subit le double de dégâts magiques et est immunisé contre les dégâts physiques. Cette forme perdure jusqu'à ce que le Titan décide d'y renoncer ou subisse des dégâts Graves.",
         },
         {
           nom: "Libérer la ménagerie",
           tag: "action",
           texte:
-            "Une fois par scène, marquez n'importe quel nombre de Stress pour invoquer un nombre égal de Griffons, qui apparaissent à courte portée.",
+            "Une fois par scène, cochez autant de Stress que vous le souhaitez pour invoquer un nombre équivalent de Griffons, qui apparaissent à Courte portée.",
         },
         {
-          nom: "Ouvrier du vent",
+          nom: "Manipulateur du vent",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que le Titan souffle un vent violent sur une cible à courte portée. La cible subit 4d6+8 dégâts physiques et est repoussée à longue portée de sa position actuelle.",
+            "Dépensez une Peur pour que le Titan projette un souffle de vent sur une cible à Courte portée. La cible subit 4d6+8 dégâts physiques et est repoussée à Longue portée depuis sa position actuelle.",
         },
         {
           nom: "Quitte ou double",
           tag: "réaction",
           texte:
-            "Quand vous gagneriez une Peur à cause d'une attaque contre le Titan, vous pouvez lancer un d6. Sur un résultat impair, vous ne gagnez pas la Peur. Sur un résultat pair, vous gagnez 2 Peur au lieu de 1.",
+            "Quand vous gagnez de la Peur en raison d'une attaque contre le Titan, vous pouvez lancer un d6. Sur un résultat impair, vous ne gagnez pas de Peur. Sur un résultat pair, vous gagnez 2 Peurs au lieu d'une seule.",
         },
       ],
     },
@@ -12177,36 +12198,36 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Horde",
       categorie: "Draconien",
-      nom: "Dragonnet (3/PB)",
+      nom: "Jeunes wyrms (3/PB)",
       description:
-        "Une couvée de dragons nouvellement éclos. Nouveau-nés, ils sont furieux, affamés et stupides.",
-      motivation: "Consumer, déchiqueter, pulluler",
+        "Une couvée de dragons qui viennent d'éclore. À leur naissance, ils sont furieux, affamés et stupides.",
+      motivation: "déchirer, dévorer, grouiller",
       difficulte: 17,
       seuilMineur: 25,
       seuilMajeur: 45,
       blessure: 8,
       stress: 5,
       modAttaque: 2,
-      attaqueStandard: "Minuscules mâchoires et griffes : mêlée, 4d6+10 phy",
+      attaqueStandard: "Minuscules griffes & mâchoires : mêlée, 4d6+10 phy",
       experience: "Lien draconique +2",
       aptitudes: [
         {
           nom: "Horde (2d6+5)",
           tag: "passive",
           texte:
-            "Quand les Dragonnet ont marqué la moitié ou plus de leurs PB, leur attaque standard inflige 2d6+5 dégâts physiques à la place.",
+            "Lorsque les Jeunes wyrms ont coché au moins la moitié de leurs PB, leur attaque standard n'inflige plus que 2d6+5 dégâts physiques.",
         },
         {
-          nom: "Vorace",
+          nom: "Affamés",
           tag: "réaction",
           texte:
-            "Une fois par tour du MJ, quand un PJ marque un PB à cause d'une attaque des Dragonnet , vous pouvez dépenser une Peur pour mettre de nouveau les Dragonnet en avant.",
+            "Une fois par tour de MJ, lorsqu'un PJ coche un PB à la suite d'une attaque des Fiélwyrms, vous pouvez dépenser une Peur pour mettre à nouveau les Fiélwyrms en avant.",
         },
         {
           nom: "Submerger",
           tag: "réaction",
           texte:
-            "Quand les Dragonnet subissent des dégâts Mineurs d'une attaque au Corps à corps, vous pouvez marquer un Stress pour faire une attaque standard avec avantage contre l'attaquant.",
+            "Quand les Fiélwyrms subissent des dégâts Mineurs à la suite d'une attaque en Mêlée, vous pouvez cocher un Stress pour effectuer une attaque standard avec un avantage contre leur assaillant.",
         },
       ],
     },
@@ -12216,54 +12237,54 @@ const BESTIAIRE_DATA = {
       palier: 4,
       type: "Solo",
       categorie: "Déchu",
-      nom: "Xero le destructeur de châteaux",
-      description: "Un reptile bipède de la taille d'un château.",
+      nom: "Xéro, le tueur de châteaux",
+      description: "Un reptile bipède aussi grand qu'un château.",
       motivation:
-        "Laisser un sillage de destruction, raser les bâtiments, piétiner les colonies",
+        "laisser un sillage de destruction, piétiner des communautés, raser des bâtiments",
       difficulte: 20,
       seuilMineur: 35,
       seuilMajeur: 70,
       blessure: 12,
       stress: 10,
       modAttaque: 8,
-      attaqueStandard: "Coup de queue : courte, 4d12+6 phy",
+      attaqueStandard: "Balayage de queue : courte, 4d12+6 phy",
       experience: "Destruction +5",
       aptitudes: [
         {
           nom: "Impitoyable (X)",
           tag: "passive",
           texte:
-            "Xero peut être mis en avant jusqu'à X fois par tour du MJ, où X est le nombre de PJ dans la scène. Dépensez de la Peur comme d'habitude pour le mettre en avant.",
+            "Xéro peut être mis en avant jusqu'à X fois par tour du MJ, X correspondant au nombre de PJ présents dans la scène. Vous devez dépenser de la Peur normalement pour chaque mise en avant.",
         },
         {
-          nom: "Dégâts collatéraux",
+          nom: "Dommages collatéraux",
           tag: "passive",
           texte:
-            "Le déplacement de Xero ne peut être ni gêné, ni Bloqué, ni affecté par autre chose que le terrain naturel. Tous les obstacles et éléments de terrain destructibles sur le chemin de Xero sont détruits quand il les traverse.",
+            "Rien, à l'exception du relief naturel, ne peut entraver, ralentir ou affecter les déplacements de Xéro. Tous les éléments de terrain ou obstacles destructibles se trouvant sur le chemin de Xéro sont détruits lorsque celui-ci les traverse.",
         },
         {
-          nom: "Piétinement gigatonne",
+          nom: "Piétinement gigatonique",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que Xero abatte son pied avec force, créant un tremblement de terre localisé. Chaque PJ au Corps à corps subit 4d12 dégâts physiques et est Bloqué jusqu'à ce qu'il se dégage avec un jet de Finesse réussi. Chaque créature au-delà du Corps à corps mais à courte portée doit réussir un jet de réaction d'Instinct ou être projetée à longue portée. Si une cible est projetée, elle doit soit marquer un emplacement d'Armure, soit subir 4d12 dégâts physiques à l'atterrissage.",
+            "Dépensez une Peur pour que Xéro frappe fort du pied, provoquant un tremblement de terre localisé. Chaque PJ en Mêlée subit 4d12 dégâts physiques et est Bloqué jusqu'à ce qu'il parvienne à se dégager en réussissant un jet de Finesse. Toute créature située au-delà de la portée de Mêlée mais jusqu'à Courte portée doit réussir un jet de réaction d'Instinct ou être repoussée à Longue portée. Si une cible est repoussée, elle doit soit cocher un Emplacement d'armure, soit subir 4d12 dégâts physiques lorsqu'elle retombe.",
         },
         {
-          nom: "Dérapage",
+          nom: "Foulée puissante",
           tag: "action",
           texte:
-            "Marquez un Stress pour vous déplacer jusqu'à courte portée. Chaque PJ que Xero traverse doit réussir un jet de réaction de Force ou choisir entre marquer 2 emplacements d'Armure ou subir des dégâts Grave.",
+            "Cochez un Stress pour avancer à Courte portée. Chaque PJ dont Xéro traverse l'emplacement doit réussir un jet de réaction de Force ou soit cocher 2 Emplacements d'armure, soit subir des dégâts Graves.",
         },
         {
           nom: "Souffle radioactif",
           tag: "action",
           texte:
-            "Dépensez une Peur pour que Xero charge un rayon nucléaire. Placez un jeton sur ce bloc de stats. La prochaine fois que Xero est mis en avant, vous pouvez dépenser ce jeton et déchaîner un rayon jusqu'à très longue portée. Le rayon a une largeur de courte portée. Chaque PJ dans cette zone doit faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 4d12+12 dégâts magiques directs. Les cibles qui réussissent subissent la moitié des dégâts. Xero ne peut pas réutiliser cette aptitude avant d'avoir subi des dégâts Grave.",
+            "Dépensez une Peur pour que Xéro charge un rayon nucléaire. Placez un jeton sur ce bloc de stats. La prochaine fois que Xéro est mis en avant, vous pouvez dépenser ce jeton et projeter un rayon à Très longue portée. La largeur du rayon est de Courte portée. Tous les PJ de la zone doivent faire un jet de réaction d'Agilité. Les cibles qui échouent subissent 4d12+12 dégâts magiques directs. Celles qui réussissent subissent seulement la moitié des dégâts. Xéro ne peut plus utiliser cette aptitude jusqu'à ce qu'il subisse des dégâts Graves.",
         },
         {
           nom: "Régénération",
           tag: "action",
           texte:
-            "Jusqu'à trois fois par scène, dépensez n'importe quel nombre de Peur pour effacer un nombre égal de PB.",
+            "Jusqu'à trois fois par scène, dépensez autant de Peur que vous le souhaitez pour effacer le même nombre de PB.",
         },
       ],
     },
@@ -12368,7 +12389,8 @@ const BESTIAIRE_DATA = {
         {
           nom: "Volante",
           tag: "passive",
-          texte: " En vol, Tristane bénéficie d’un bonus de +3 à sa Difficulté.",
+          texte:
+            " En vol, Tristane bénéficie d’un bonus de +3 à sa Difficulté.",
         },
         {
           nom: "Terrifiante",
