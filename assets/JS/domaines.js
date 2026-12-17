@@ -53,8 +53,8 @@ const DOMAINES_DATA = {
     },
     {
       "source": "Espoir et Peur (2027)",
-      "nom": "Peur",
-      "description": "La Peur est l’apanage des cauchemars et de l'effroi. Ceux qui empruntent cette voie peuvent invoquer des monstruosités, affaiblir leurs ennemis et canaliser une magie terrifiante pour anéantir leurs adversaires. La peur confère à ses adeptes un pouvoir sur des forces que bien des gens craindraient d’employer."
+      "nom": "Effroi",
+      "description": "L'Effroi est l’apanage des cauchemars et de l'effroi. Ceux qui empruntent cette voie peuvent invoquer des monstruosités, affaiblir leurs ennemis et canaliser une magie terrifiante pour anéantir leurs adversaires. L'effroi confère à ses adeptes un pouvoir sur des forces que bien des gens craindraient d’employer."
     }
     
   ]

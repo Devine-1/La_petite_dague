@@ -1,7 +1,7 @@
 // Donnees des environnements Daggerheart (genere depuis ENVIRONNEMENTS.ods).
 // Champs : id, nom, palier, type, description, impulsions, difficulte, adversaires,
 // aptitudes [{nom, tag, texte, questions}], source.
-// Dans "texte", chaque ligne est un paragraphe ; une ligne qui commence par "- " est une puce.
+// Dans "texte", chaque ligne est un paragraphe ; une ligne qui commence par "- "est une puce.
 var ENVIRONNEMENTS_DATA = {
   version: 1,
   source: "ENVIRONNEMENTS.ods",
@@ -1003,7 +1003,7 @@ var ENVIRONNEMENTS_DATA = {
         "rassembler tout le monde, célébrer un événement mémorable, encourager l’exubérance festive",
       difficulte: 11,
       adversaires:
-        " Apprenti assassin, Garde, Marchand, Noble mesquin, Mercenaire, Espion",
+        "Apprenti assassin, Garde, Marchand, Noble mesquin, Mercenaire, Espion",
       aptitudes: [
         {
           nom: "Bavardages et amitiés rapides",
@@ -1017,7 +1017,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Divertissements de la soirée",
           tag: "Action",
           texte:
-            " L’hôte du banquet donne le coup d’envoi des divertissements de la soirée. Chaque PJ peut effectuer un jet d’action pour initier un spectacle, une compétition ou toute autre distraction ludique. Un PJ qui réussit devient un Invité d’honneur. Jusqu’à la fin du festin, un Invité d’honneur peut réclamer un présent à l’hôte, puis effacer cet état.",
+            "L’hôte du banquet donne le coup d’envoi des divertissements de la soirée. Chaque PJ peut effectuer un jet d’action pour initier un spectacle, une compétition ou toute autre distraction ludique. Un PJ qui réussit devient un Invité d’honneur. Jusqu’à la fin du festin, un Invité d’honneur peut réclamer un présent à l’hôte, puis effacer cet état.",
           questions:
             "Qu’est-ce que l’hôte souhaite voir ou entendre par-dessus tout ? Que peut-il offrir aux PJ en échange ?",
         },
@@ -1051,7 +1051,7 @@ var ENVIRONNEMENTS_DATA = {
         "corrompre, accentuer la putréfaction, révéler ce qui est perverti et contre nature, écœurer",
       difficulte: 11,
       adversaires:
-        " n’importe quel mort-vivant (Squelette, Zombi, Gardien spectral), Rat géant, Viscosité verte, Ronces enchevêtrées",
+        "n’importe quel mort-vivant (Squelette, Zombi, Gardien spectral), Rat géant, Viscosité verte, Ronces enchevêtrées",
       aptitudes: [
         {
           nom: "Maladie du marais",
@@ -1096,7 +1096,7 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Un dédale sinueux de tunnels abandonnés, creusés dans la roche par une société minière vouée à disparaître.",
       impulsions:
-        " empoisonner le groupe avec des gaz mortels, provoquer des secousses et des effondrements, diviser le groupe, le faire s’égarer",
+        "empoisonner le groupe avec des gaz mortels, provoquer des secousses et des effondrements, diviser le groupe, le faire s’égarer",
       difficulte: 11,
       adversaires:
         "Araignées tramesombres (Rampant tramesombre, Fileur tramesombre, Nuée de tramesombres), Fantômes de mineurs (Poltergeist, Feux follets)",
@@ -1208,7 +1208,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "« Je n’échouerai pas ! »",
           tag: "Passive",
           texte:
-            " Lorsque la première vague d’adversaires apparaît, placez un compte à rebours de résolution à côté du Protégé, dont la valeur est égale au nombre de PJ présents dans la scène. Quand un adversaire effectue une attaque contre le Protégé, elle réussit automatiquement et diminue de 1 le compte à rebours de résolution. Quand il arrive à son terme, le Protégé fuit, meurt ou est neutralisé.",
+            "Lorsque la première vague d’adversaires apparaît, placez un compte à rebours de résolution à côté du Protégé, dont la valeur est égale au nombre de PJ présents dans la scène. Quand un adversaire effectue une attaque contre le Protégé, elle réussit automatiquement et diminue de 1 le compte à rebours de résolution. Quand il arrive à son terme, le Protégé fuit, meurt ou est neutralisé.",
           questions:
             "Pourquoi cette tâche est-elle tellement importante pour le Protégé ? Qu’est-ce qui peut briser sa résolution ?",
         },
@@ -1256,7 +1256,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "« Voulez-vous danser ? »",
           tag: "Passive",
           texte:
-            " En dansant, un PJ peut effectuer un jet d’Agilité à la place d’un jet de Présence pour influencer les autres.",
+            "En dansant, un PJ peut effectuer un jet d’Agilité à la place d’un jet de Présence pour influencer les autres.",
           questions:
             "Qu’est-ce qui caractérise ou rend uniques les danses qui sont à la mode ici ? Où les PJ les ont-ils apprises ?",
         },
@@ -1290,13 +1290,13 @@ var ENVIRONNEMENTS_DATA = {
         "leur faire peur, les retenir jusqu’au retour de la sorcière, les enfermer à l’intérieur, les emmener ailleurs, les attirer avec des curiosités magiques",
       difficulte: 14,
       adversaires:
-        " Cabane aux pattes de poulet, Défenses enchantées (Gargouille, Simulacre vorace, Épouvantail), Valdenhax, les victimes de la sorcière (Citrouilles-lanternes, Bonnets-rouges mordeurs)",
+        "Cabane aux pattes de poulet, Défenses enchantées (Gargouille, Simulacre vorace, Épouvantail), Valdenhax, les victimes de la sorcière (Citrouilles-lanternes, Bonnets-rouges mordeurs)",
       aptitudes: [
         {
           nom: "Plus grande à l'intérieur",
           tag: "Passive",
           texte:
-            " Bien que de l’extérieur la cabane ressemble à une simple chaumière rustique d’une seule pièce, l’intérieur est un domaine en constante évolution, d’une splendeur envoûtante, regorgeant de nombreuses chambres, bibliothèques et jardins intérieurs, entre autres installations mystérieuses.",
+            "Bien que de l’extérieur la cabane ressemble à une simple chaumière rustique d’une seule pièce, l’intérieur est un domaine en constante évolution, d’une splendeur envoûtante, regorgeant de nombreuses chambres, bibliothèques et jardins intérieurs, entre autres installations mystérieuses.",
           questions:
             "Y a-t-il une certaine logique dans la façon dont la cabane se réorganise ? Quel est l’endroit le plus surprenant que les PJ pourraient découvrir ici ?",
         },
@@ -1335,7 +1335,7 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Le groupe doit accéder à un lieu caché ou bien protégé pour mettre la main sur les informations ou les objets qui s’y trouvent.",
       impulsions:
-        " pousser les PJ à se préparer et à se séparer, les confronter à des obstacles, les piéger à l’intérieur, épuiser leurs ressources",
+        "pousser les PJ à se préparer et à se séparer, les confronter à des obstacles, les piéger à l’intérieur, épuiser leurs ressources",
       difficulte: 14,
       adversaires:
         "Chef de la garde, Minotaure démolisseur, Gardien des secrets, Gardien spectral",
@@ -1376,7 +1376,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Donner l’alerte",
           tag: "Réaction",
           texte:
-            " Lorsque le compte à rebours de conséquence arrive à son terme, le groupe est découvert et ce lieu est désormais en Alerte maximale. Invoquez dans la scène un nombre d’adversaires de palier 2 égal au nombre de PJ et mettez-en un en avant immédiatement. Tant que cet environnement est en Alerte maximale, tous les adversaires gagnent un bonus de +1 à leur Difficulté.",
+            "Lorsque le compte à rebours de conséquence arrive à son terme, le groupe est découvert et ce lieu est désormais en Alerte maximale. Invoquez dans la scène un nombre d’adversaires de palier 2 égal au nombre de PJ et mettez-en un en avant immédiatement. Tant que cet environnement est en Alerte maximale, tous les adversaires gagnent un bonus de +1 à leur Difficulté.",
           questions:
             "En quoi ces adversaires sont-ils particulièrement efficaces pour défendre cet endroit ? Que savent-ils sur cet endroit qui leur donne un avantage ?",
         },
@@ -1416,7 +1416,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Monstre errant",
           tag: "Réaction",
           texte:
-            " Lorsque le groupe pénètre dans une nouvelle zone du donjon, vous pouvez dépenser une Peur pour invoquer jusqu’à Longue portée 1d4 adversaires d’un palier inférieur ou égal à celui du groupe, puis lancer un d6. Sur un résultat de 1 ou 2, les PJ remarquent des signes avant-coureurs et peuvent se préparer à la rencontre ; le premier PJ à effectuer un jet d’action bénéficie d’un avantage pour ce jet. Sur un résultat de 3 ou 4, le combat se déroule comme d’habitude. Sur un résultat de 5 ou 6, les adversaires prennent l’avantage sur les PJ et sont immédiatement mis en avant, et vous gagnez une Peur.",
+            "Lorsque le groupe pénètre dans une nouvelle zone du donjon, vous pouvez dépenser une Peur pour invoquer jusqu’à Longue portée 1d4 adversaires d’un palier inférieur ou égal à celui du groupe, puis lancer un d6. Sur un résultat de 1 ou 2, les PJ remarquent des signes avant-coureurs et peuvent se préparer à la rencontre ; le premier PJ à effectuer un jet d’action bénéficie d’un avantage pour ce jet. Sur un résultat de 3 ou 4, le combat se déroule comme d’habitude. Sur un résultat de 5 ou 6, les adversaires prennent l’avantage sur les PJ et sont immédiatement mis en avant, et vous gagnez une Peur.",
           questions:
             "Comment ces créatures se sont-elles retrouvées ici ? Que faisaient elles lorsque les PJ les ont rencontrées ?",
         },
@@ -1455,7 +1455,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Force relative",
           tag: "Passive",
           texte:
-            " La Difficulté de cet environnement est égale à celle de l’adversaire qui a lancé le défi.",
+            "La Difficulté de cet environnement est égale à celle de l’adversaire qui a lancé le défi.",
           questions: "QQui a lancé le défi ? Pour quoi se bat-il ?",
         },
         {
@@ -1493,7 +1493,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Repos & relaxation",
           tag: "Passive",
           texte:
-            " Le groupe se retrouve dans un lieu où les soucis et les conflits du monde extérieur s’évanouissent. Lorsque les PJ se reposent ici, ils gagnent un acte de pause supplémentaire, le MJ ne gagne pas de Peur et aucun compte à rebours à long terme ne progresse.",
+            "Le groupe se retrouve dans un lieu où les soucis et les conflits du monde extérieur s’évanouissent. Lorsque les PJ se reposent ici, ils gagnent un acte de pause supplémentaire, le MJ ne gagne pas de Peur et aucun compte à rebours à long terme ne progresse.",
           questions:
             "Qu’est-ce qui rend cet endroit si relaxant ? Est-ce qu’il vous rappelle un endroit où vous êtes déjà allé ?",
         },
@@ -1517,7 +1517,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Défilé de mode",
           tag: "Réaction",
           texte:
-            " Alors que le groupe se prépare pour sa première journée à la plage, demandez à chaque joueur de décrire comment son PJ modifie sa tenue pour qu’elle soit plus adaptée à cet environnement. Le MJ donne au PJ qui a la tenue la plus appropriée un dé de Fraîcheur (d6), qui peut s’ajouter à n’importe quel jet d’action ou de réaction.",
+            "Alors que le groupe se prépare pour sa première journée à la plage, demandez à chaque joueur de décrire comment son PJ modifie sa tenue pour qu’elle soit plus adaptée à cet environnement. Le MJ donne au PJ qui a la tenue la plus appropriée un dé de Fraîcheur (d6), qui peut s’ajouter à n’importe quel jet d’action ou de réaction.",
           questions:
             "Quelle est la mode locale ? Où les PJ se procurent-ils leurs nouveaux articles et accessoires sur le thème de la plage ?",
         },
@@ -1532,10 +1532,10 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Une étendue aride de dunes de sable, de salines désolées et de formations rocheuses sculptées par le vent.",
       impulsions:
-        " déshydrater, révéler une beauté désolée, présager d’un danger à l’horizon",
+        "déshydrater, révéler une beauté désolée, présager d’un danger à l’horizon",
       difficulte: 14,
       adversaires:
-        " Tunnelier acide, Pillards du désert (Bandits du Couteau sinueux), Requin terrestre, Wyrm des sables",
+        "Tunnelier acide, Pillards du désert (Bandits du Couteau sinueux), Requin terrestre, Wyrm des sables",
       aptitudes: [
         {
           nom: "Sables sans fin",
@@ -1588,7 +1588,7 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Pour atteindre une destination lointaine, les PJ acceptent de travailler à bord d’un navire.",
       impulsions:
-        " dévoiler ce qui se cache sous les vagues, les détourner de leur route, faire couler le navire, épuiser leurs ressources",
+        "dévoiler ce qui se cache sous les vagues, les détourner de leur route, faire couler le navire, épuiser leurs ressources",
       difficulte: 14,
       adversaires:
         "Habitants des abysses (Anguilles électriques, Kraken, Requin, Sirène), Pirates (Capitaine pirate, Pirates pillards)",
@@ -1702,13 +1702,13 @@ var ENVIRONNEMENTS_DATA = {
       impulsions:
         "les attirer vers les profondeurs, les noyer, dévoiler des merveilles anciennes",
       difficulte: 16,
-      adversaires: " Ondin maudit, Guetteur des profondeurs, Plésiosaure",
+      adversaires: "Ondin maudit, Guetteur des profondeurs, Plésiosaure",
       aptitudes: [
         {
           nom: "Environnement sous-marin",
           tag: "Passive",
           texte:
-            " Cet environnement est sous-marin (voir les règles « Se déplacer et se battre sous l’eau » page 168 du livre de règles). \nEn plus de ces règles, une créature qui respire de l’air doit utiliser un compte à rebours de réserve d’air. Sa valeur initiale est égale à 3 + son palier, et il diminue chaque fois qu’elle effectue une action. Si un PJ rate un jet d’action ou effectue un jet avec Peur, vous pouvez utiliser un acte de MJ pour diminuer de 1 de plus son compte à rebours. Si le jet est un échec avec Peur, vous pouvez le diminuer de 2 de plus. Une fois que le compte à rebours arrive à son terme, un PJ doit cocher un Stress chaque fois qu’il effectue une action sous l’eau tant qu’il n’est pas remonté à l’air libre.",
+            "Cet environnement est sous-marin (voir les règles « Se déplacer et se battre sous l’eau » page 168 du livre de règles). \nEn plus de ces règles, une créature qui respire de l’air doit utiliser un compte à rebours de réserve d’air. Sa valeur initiale est égale à 3 + son palier, et il diminue chaque fois qu’elle effectue une action. Si un PJ rate un jet d’action ou effectue un jet avec Peur, vous pouvez utiliser un acte de MJ pour diminuer de 1 de plus son compte à rebours. Si le jet est un échec avec Peur, vous pouvez le diminuer de 2 de plus. Une fois que le compte à rebours arrive à son terme, un PJ doit cocher un Stress chaque fois qu’il effectue une action sous l’eau tant qu’il n’est pas remonté à l’air libre.",
           questions:
             "Avez-vous déjà connu quelqu’un qui s’est noyé ? Que pensez-vous qu’il faille faire pour garder son calme et économiser son air ?",
         },
@@ -1716,7 +1716,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Poches d'air",
           tag: "Passive",
           texte:
-            " Un PJ peut réinitialiser son compte à rebours de réserve d’air à sa valeur initiale en localisant une poche d’air en réussissant un jet de Savoir ou d’Instinct.",
+            "Un PJ peut réinitialiser son compte à rebours de réserve d’air à sa valeur initiale en localisant une poche d’air en réussissant un jet de Savoir ou d’Instinct.",
           questions:
             "Quels signes ou structures recherchez-vous ? Qu’est-ce que cela vous fait de savoir que cela pourrait être votre dernière goulée d’air ?",
         },
@@ -1724,7 +1724,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Technologie perdue",
           tag: "Passive",
           texte:
-            " Les ruines sont gravées d’étranges runes magiques et jonchées de vestiges d’une technologie perdue. Un PJ peut effectuer un jet de Savoir pour obtenir des informations utiles sur cette civilisation disparue à partir des runes ou des objets qu’il trouve.",
+            "Les ruines sont gravées d’étranges runes magiques et jonchées de vestiges d’une technologie perdue. Un PJ peut effectuer un jet de Savoir pour obtenir des informations utiles sur cette civilisation disparue à partir des runes ou des objets qu’il trouve.",
           questions:
             "Qui a autrefois vécu ici ? Comment fonctionnait leur technologie ? Pourquoi ont-ils fini par être anéantis et précipités dans les profondeurs ?",
         },
@@ -1732,7 +1732,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Habitants des profondeurs",
           tag: "Action",
           texte:
-            " Dépensez une Peur pour invoquer jusqu’à deux Guetteurs des profondeurs et 1d6 Ondins maudits qui tenteront de soumettre les PJ à leur volonté. Ces adversaires apparaissent à Courte portée d’un PJ, puis l’un d’entre eux est immédiatement mis en avant.",
+            "Dépensez une Peur pour invoquer jusqu’à deux Guetteurs des profondeurs et 1d6 Ondins maudits qui tenteront de soumettre les PJ à leur volonté. Ces adversaires apparaissent à Courte portée d’un PJ, puis l’un d’entre eux est immédiatement mis en avant.",
           questions:
             "Pourquoi ces créatures restent-elles ici, au milieu des ruines ? Ne veulent-elles pas ou ne peuvent-elles pas faire renaître cette civilisation autrefois prospère ?",
         },
@@ -1756,7 +1756,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Terrain instable",
           tag: "Passive",
           texte:
-            " Le terrain ici est accidenté. Il bouge constamment et est susceptible de s’effondrer à tout moment. Les PJ qui ratent un jet d’Agilité pour se déplacer doivent coche un PB et sont temporairement Bloqués.",
+            "Le terrain ici est accidenté. Il bouge constamment et est susceptible de s’effondrer à tout moment. Les PJ qui ratent un jet d’Agilité pour se déplacer doivent coche un PB et sont temporairement Bloqués.",
           questions:
             "Quelles formes et couleurs étranges les personnages discernent-ils dans la lave refroidie ? Comment les gens de la région parviennent-ils à garder l’équilibre sur cette surface lisse et brillante ?",
         },
@@ -1787,9 +1787,9 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Un phénomène météorologique extrême survient soudainement, obligeant le groupe à trouver un équilibre entre sa propre survie et la sécurité des autres.",
       impulsions:
-        " faire souffler des vents violents, provoquer des coulées de boue, faire s’effondrer des bâtiments, inonder, projeter des débris, illuminer le ciel",
+        "faire souffler des vents violents, provoquer des coulées de boue, faire s’effondrer des bâtiments, inonder, projeter des débris, illuminer le ciel",
       difficulte: 16,
-      adversaires: " Élémentaire d’eau supérieur, Titan des tempêtes",
+      adversaires: "Élémentaire d’eau supérieur, Titan des tempêtes",
       aptitudes: [
         {
           nom: "Front orageux",
@@ -1803,7 +1803,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Conditions dangereuses",
           tag: "Passive",
           texte:
-            " En raison des vents violents, du brouillard et de la couverture nuageuse de la méga-tempête, il est extrêmement difficile de s’orienter et de se déplacer dans cette région. Les PJ ne peuvent pas se déplacer dans le cadre d’un jet d’action sans réussir un jet de réaction d’Agilité.",
+            "En raison des vents violents, du brouillard et de la couverture nuageuse de la méga-tempête, il est extrêmement difficile de s’orienter et de se déplacer dans cette région. Les PJ ne peuvent pas se déplacer dans le cadre d’un jet d’action sans réussir un jet de réaction d’Agilité.",
           questions:
             "Qui d’autre s’est perdu dans la tourmente ? Comment pouvez-vous les évacuer de la zone ?",
         },
@@ -1827,7 +1827,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Panique dans les rues",
           tag: "Action",
           texte:
-            " La méga-tempête sème la terreur et le chaos parmi les habitants. Décrivez comment elle met un PNJ en danger. Si le prochain PJ à être mis en avant n’utilise pas son action pour sauver le PNJ en danger, vous gagnez une Peur.",
+            "La méga-tempête sème la terreur et le chaos parmi les habitants. Décrivez comment elle met un PNJ en danger. Si le prochain PJ à être mis en avant n’utilise pas son action pour sauver le PNJ en danger, vous gagnez une Peur.",
           questions:
             "Qui profite de cette situation ? Qui sont censés être les dirigeants, et qu’est-ce qui leur est arrivé ?",
         },
@@ -1842,7 +1842,7 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Des amas d’or de bijoux et d’objets anciens au cœur d’un volcan en activité.",
       impulsions:
-        " les attirer dans les niveaux inférieurs, les empêcher de fuir, les attirer avec des trésors, réveiller le dragon",
+        "les attirer dans les niveaux inférieurs, les empêcher de fuir, les attirer avec des trésors, réveiller le dragon",
       difficulte: 16,
       adversaires: "Sbires du dragon (Drake, Vouivre), Jeune dragon de feu",
       aptitudes: [
@@ -1888,7 +1888,7 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Un univers psychique d’énergie et d’émotions, où ceux qui ont un esprit fort peuvent redéfinir les règles de la réalité.",
       impulsions:
-        " Attaquer leur psychisme, faire resurgir leurs peurs inconscientes, fausser leur perception des choses",
+        "Attaquer leur psychisme, faire resurgir leurs peurs inconscientes, fausser leur perception des choses",
       difficulte: 16,
       adversaires:
         "Démon du désespoir, Étincelle élémentaire, Prêtre de la douleur, Vampires psychiques (Chef vampire, Enfant de la nuit)",
@@ -1905,7 +1905,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Manifestations mentales",
           tag: "Passive",
           texte:
-            " En réussissant un jet de Savoir, les PJ peuvent modifier l’environnement psychique, par exemple en inversant la gravité ou en faisant apparaître un escalier qui s’assemble instantanément. Un PJ peut utiliser une manifestation mentale une fois par scène pour obtenir un avantage lors d’un jet pour s’orienter dans le Royaume Astral.",
+            "En réussissant un jet de Savoir, les PJ peuvent modifier l’environnement psychique, par exemple en inversant la gravité ou en faisant apparaître un escalier qui s’assemble instantanément. Un PJ peut utiliser une manifestation mentale une fois par scène pour obtenir un avantage lors d’un jet pour s’orienter dans le Royaume Astral.",
           questions:
             "Ce que vous manifestez est-il un souvenir tiré de la vie réelle ou le fruit de votre imagination ? Sur quel détail essentiel vous concentrezvous pour le rendre plus stable ?",
         },
@@ -1953,7 +1953,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Anomalies gravitationnelles",
           tag: "Action",
           texte:
-            " Le panorama est parsemé de phénomènes étranges et localisés qui déforment les distances et les directions. Dépensez une Peur pour modifier la gravité à un endroit donné. Chaque cible à Courte portée de cet endroit doit effectuer un jet de réaction de Savoir pour définir sa nouvelle trajectoire. Les cibles qui ratent leur jet subissent 3d8+4 dégâts physiques et sont projetées en l’air et au loin. Les cibles qui réussissent doivent cocher un Stress ou subir la moitié des dégâts.",
+            "Le panorama est parsemé de phénomènes étranges et localisés qui déforment les distances et les directions. Dépensez une Peur pour modifier la gravité à un endroit donné. Chaque cible à Courte portée de cet endroit doit effectuer un jet de réaction de Savoir pour définir sa nouvelle trajectoire. Les cibles qui ratent leur jet subissent 3d8+4 dégâts physiques et sont projetées en l’air et au loin. Les cibles qui réussissent doivent cocher un Stress ou subir la moitié des dégâts.",
           questions:
             "Que ressent-on lorsque son corps et son esprit luttent pour retrouver leur équilibre ? Y a-t-il un moyen d’en tirer profit ?",
         },
@@ -2088,10 +2088,10 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Les ruines mystérieuses, lumineuses et isolées d’un royaume lunaire disparu depuis longtemps, où résonnent encore la magie oubliée et la technologie antique.",
       impulsions:
-        " brouiller la frontière entre rêve et réalité, laisser la conscience aller et venir comme la marée, murmurer les échos d’une ancienne opulence",
+        "brouiller la frontière entre rêve et réalité, laisser la conscience aller et venir comme la marée, murmurer les échos d’une ancienne opulence",
       difficulte: 20,
       adversaires:
-        " Faune locale (Cryptipyrale, Yufo), Esprit de la Souveraine de la lune (Archinécromancien), Reliques réactivées (Créature artificielle, Garde caveau)",
+        "Faune locale (Cryptipyrale, Yufo), Esprit de la Souveraine de la lune (Archinécromancien), Reliques réactivées (Créature artificielle, Garde caveau)",
       aptitudes: [
         {
           nom: "Atmosphère onirique",
@@ -2136,7 +2136,7 @@ var ENVIRONNEMENTS_DATA = {
       description:
         "Une étendue d’eau paisible, apparemment infinie, dépourvue de couleur et de rires.",
       impulsions:
-        " noyer dans le désespoir, absorber la vie, entraîner dans un sommeil sans fin",
+        "noyer dans le désespoir, absorber la vie, entraîner dans un sommeil sans fin",
       difficulte: 20,
       adversaires: "Tous (voir « Habitants marqués par la mort »)",
       aptitudes: [
@@ -2168,7 +2168,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "La froideur de la mort",
           tag: "Action",
           texte:
-            " Dépensez une Peur pour forcer un PJ à effectuer un jet de réaction de Présence alors que la Mer de pénombre aspire la chaleur de son sang et de ses os. Sur un échec, il subit 4d10 dégâts magiques directs. Sur un succès, il doit cocher un Stress.",
+            "Dépensez une Peur pour forcer un PJ à effectuer un jet de réaction de Présence alors que la Mer de pénombre aspire la chaleur de son sang et de ses os. Sur un échec, il subit 4d10 dégâts magiques directs. Sur un succès, il doit cocher un Stress.",
           questions:
             "Qu’est-ce que cela fait de sentir sa volonté de vivre être lentement aspirée ? Comment se concentrer malgré le désespoir ?",
         },
@@ -2199,7 +2199,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Hors du temps",
           tag: "Passive",
           texte:
-            " Le procès se déroule dans une dimension de poche qui existe au-delà de l’influence des autres royaumes. Ici, les PJ ne peuvent pas utiliser leurs aptitudes ou capacités. Chaque joueur doit ranger ses cartes de domaine dans son caveau.",
+            "Le procès se déroule dans une dimension de poche qui existe au-delà de l’influence des autres royaumes. Ici, les PJ ne peuvent pas utiliser leurs aptitudes ou capacités. Chaque joueur doit ranger ses cartes de domaine dans son caveau.",
           questions:
             "À part la salle d’audience, qu’y a-t-il d’autre dans cette dimension de poche ? Quelles puissances maintiennent la barrière universelle qui protège cet endroit ?",
         },
@@ -2223,7 +2223,7 @@ var ENVIRONNEMENTS_DATA = {
           nom: "Avocat de l'accusation",
           tag: "Action",
           texte:
-            " L’accusation présente un élément de preuve accablant (tel qu’un témoignage oculaire, des résultats d’analyses ou une pièce à conviction prélevée sur les lieux du crime), et vous gagnez un dé de Jugement (d6). Un PJ peut cocher un Stress pour tenter de réfuter un élément de preuve à l’aide d’un jet de réaction de Savoir, d’Instinct ou de Présence. Sur un succès, le groupe gagne le dé de Jugement à votre place. Sur un échec, vous gagnez un dé de Jugement supplémentaire (d6).",
+            "L’accusation présente un élément de preuve accablant (tel qu’un témoignage oculaire, des résultats d’analyses ou une pièce à conviction prélevée sur les lieux du crime), et vous gagnez un dé de Jugement (d6). Un PJ peut cocher un Stress pour tenter de réfuter un élément de preuve à l’aide d’un jet de réaction de Savoir, d’Instinct ou de Présence. Sur un succès, le groupe gagne le dé de Jugement à votre place. Sur un échec, vous gagnez un dé de Jugement supplémentaire (d6).",
           questions:
             "Qui dirige l’accusation, et quel est son lien avec le Conseil du Temps ? Sur quelle forme de magie ou de technologie ce tribunal s’appuie-t-il pour présenter et enregistrer les éléments de preuve ?",
         },

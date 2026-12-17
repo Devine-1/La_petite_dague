@@ -12298,7 +12298,7 @@ const BESTIAIRE_DATA = {
       description:
         "Majestueuse sous sa forme de faune, d’une beauté grotesque sous sa forme de dragon aux écailles pourpres, la reine drakanthrope utilise la magie pour vaincre tous ceux qui menacent son règne.",
       motivation:
-        " apprendre de nouveaux sorts, atteindre les étoiles, régner par la terreur, se transformer",
+        "apprendre de nouveaux sorts, atteindre les étoiles, régner par la terreur, se transformer",
       difficulte: null,
       seuilMineur: null,
       seuilMajeur: null,
@@ -12351,7 +12351,7 @@ const BESTIAIRE_DATA = {
           nom: "Téléportation de combat",
           tag: "passive",
           texte:
-            " Avant ou après avoir effectué une attaque standard, vous pouvez cocher un Stress pour que Tristane se téléporte en un point jusqu’à Longue portée.",
+            "Avant ou après avoir effectué une attaque standard, vous pouvez cocher un Stress pour que Tristane se téléporte en un point jusqu’à Longue portée.",
         },
         {
           nom: "Ronces",
@@ -12390,7 +12390,7 @@ const BESTIAIRE_DATA = {
           nom: "Volante",
           tag: "passive",
           texte:
-            " En vol, Tristane bénéficie d’un bonus de +3 à sa Difficulté.",
+            "En vol, Tristane bénéficie d’un bonus de +3 à sa Difficulté.",
         },
         {
           nom: "Terrifiante",
@@ -12402,7 +12402,7 @@ const BESTIAIRE_DATA = {
           nom: "Souffle",
           tag: "action",
           texte:
-            " Dépensez 2 Peurs pour que Tristane exhale un nuage d’énergie magique qui se répand dans une zone à Courte portée. Toutes les cibles de la zone doivent faire un jet de réaction de Présence. Sur un échec, la cible doit cocher 3 Stress ou être victime de la Malédiction du drake-garou. Tant qu’elle est sous l’effet de la Malédiction du drake-garou, la cible lâche son équipement et son butin, puis se transforme en un adversaire Drake-garou sous le contrôle du MJ. Une fois débarrassée de cet état, la cible ne conserve aucun souvenir de la période passée en tant que drake-garou.",
+            "Dépensez 2 Peurs pour que Tristane exhale un nuage d’énergie magique qui se répand dans une zone à Courte portée. Toutes les cibles de la zone doivent faire un jet de réaction de Présence. Sur un échec, la cible doit cocher 3 Stress ou être victime de la Malédiction du drake-garou. Tant qu’elle est sous l’effet de la Malédiction du drake-garou, la cible lâche son équipement et son butin, puis se transforme en un adversaire Drake-garou sous le contrôle du MJ. Une fois débarrassée de cet état, la cible ne conserve aucun souvenir de la période passée en tant que drake-garou.",
         },
         {
           nom: "Balayage de queue",

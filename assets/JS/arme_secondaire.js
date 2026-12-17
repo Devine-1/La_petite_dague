@@ -1252,7 +1252,7 @@ const ARME_SECONDAIRE_DATA = {
       aptitude: {
         nom: "Doubler",
         description:
-          " Lorsque vous réussissez une attaque avec votre arme principale, vous pouvez infliger les mêmes dégâts à une autre cible en Mêlée.",
+          "Lorsque vous réussissez une attaque avec votre arme principale, vous pouvez infliger les mêmes dégâts à une autre cible en Mêlée.",
       },
     },
     {

@@ -1701,196 +1701,196 @@ const CARTE_DATA = {
       "description": "Quand vous devriez cocher une Case d’Armure, lancez un nombre de D6 égal à votre Maîtrise. Si au moins un dé donne 6, vous réduisez la sévérité des dégâts d’un seuil sans cocher de Case d’Armure.",
       "cout_rappel": 1
     },
-/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 1,
       "type": "sort",
-      "nom": "Invocation des peurs",
-      "description": "Effectuez un jet d'incantation contre une cible à portée Lointaine. En cas de réussite:\nAvec Espoir: vous infligez 1d6+1 dégâts magiques, en utilisant votre bonus de maîtrise.\nAvec Peur: vous infligez 1d10+1 dégâts magiques, en utilisant votre bonus de maîtrise.\nLa prochaine attaque réussie de la cible inflige la moitié des dégâts.\nEn échec, vous devez dépenser 1 Espoir ou marquer 1 Stress.",
+      "nom": "Frappe flétrissante",
+      "description": "Effectuez un jet d’Incantation contre une cible à Longue portée. Si vous réussissez :\n• Avec un jet avec Espoir, vous infligez d6+1 dégâts magiques basés sur votre Compétence. Avec un jet avec Peur, vous infligez d10+1 dégâts magiques basés sur votre Compétence.\n• La prochaine attaque réussie de la cible inflige la moitié des dégâts.\nEn cas d’échec, vous devez dépenser un Espoir ou cocher un Stress.",
       "cout_rappel": 1
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 1,
       "type": "sort",
-      "nom": "Bouclier d’Ombres",
-      "description": "Une fois par repos, vous pouvez marquer 1 Stress pour vous envelopper d’énergie ombreuse. Lorsque vous le faites, placez sur cette carte un nombre de jetons égal au nombre de Peur dans le Compteur du MJ.\nAprès qu’un jet d’attaque ait été effectué contre vous, vous pouvez dépenser n’importe quel nombre de jetons pour imposer un malus de -1 au résultat par jeton dépensé.\nÀ la fin de la scène, retirez tous les jetons non dépensés.",
+      "nom": "Voile obscur",
+      "description": "Une fois par repos, vous pouvez cocher un Stress pour vous envelopper d’une énergie ténébreuse. Lorsque vous le faites, placez sur cette carte un nombre de jetons égal au nombre de Peurs présentes dans la réserve du MJ. Une fois qu’un jet d’attaque a été effectué contre vous, vous pouvez dépenser autant de jetons que vous le souhaitez pour appliquer un malus de −1 au résultat par jeton dépensé. À la fin de chaque session, les jetons non dépensés sont perdus",
       "cout_rappel": 1
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 1,
       "type": "sort",
-      "nom": "Voix de la Terreur",
-      "description": "Vous pouvez, à distance visible, parler magiquement à une créature et la tourmenter par vos mots. Effectuez un jet de Lancer d'incantation contre elle. En cas de réussite, elle doit marquer un Stress et est figée par la terreur, ce qui lui confère l'état Bloqué temporairement.",
-      "cout_rappel": 1
-    },
-    {
-      "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
-      "niveau": 2,
-      "type": "sort",
-      "nom": "Châtiment hideux",
-      "description": "Lorsque un allié dans la Portée Proche subit des dégâts infligés par une cible que vous pouvez voir, vous pouvez effectuer un jet de réaction contre cette cible en utilisant votre trait d'incantation. En cas de réussite, vous marquez 1 Stress et infligez 1d6 dégâts magiques en utilisant votre Compétence.",
-      "cout_rappel": 2
-    },
-    {
-      "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
-      "niveau": 2,
-      "type": "sort",
-      "nom": "Drain d’Essence",
-      "description": "Lancez un jet de Lancer d'incantation contre une cible à Portée Très Proche. Une fois par repos long, en cas de réussite, la cible subit 1d12+4 dégâts magiques en utilisant votre Compétence. En cas de réussite avec Peur, vous gagnez un bonus de +1 à votre Compétence pour cette attaque.\nVous restaurez un nombre de Points de blessure égal au nombre de PB que la cible a perdus lors de cette attaque.",
-      "cout_rappel": 1
-    },
-    {
-      "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
-      "niveau": 3,
-      "type": "sort",
-      "nom": "Traumatisme partagé",
-      "description": "Vous pouvez transférer la souffrance d’une créature à une autre. Une fois par repos, vous pouvez marquer un nombre quelconque de Points de blessure sur une créature consentante dans la portée de mêlée pour retirer un nombre égal de Points de blessure sur une autre créature consentante dans la portée de mêlée.",
-      "cout_rappel": 1
-    },
-    {
-      "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
-      "niveau": 3,
-      "type": "sort",
-      "nom": "Terrifier",
-      "description": "Effectuez un jet d'incantation contre une cible à Portée Proche. En cas de réussite, la cible Marque 1d4 Stress et peut être forcée à fuir d’un pas (par exemple, de Très proche à proche, ou de Proche à Lointain). En cas de réussite avec Peur, la cible devient aussi temporairement Vulnérable.",
-      "cout_rappel": 1
-    },
-    {
-      "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
-      "niveau": 4,
-      "type": "sort",
-      "nom": "Invocation d’Horreur",
-      "description": "Une fois par scène, marquez 1 Stress pour invoquer une créature d’un autre monde qui inflige d8+1 dégâts magiques à une cible à Portée Lointaine en utilisant votre trait d'incantation. Si la cible marque des Points de blessure avec cette attaque, elle doit réussir un jet de Réaction (12) pour se résister à l’horreur ou marquer un nombre égal de Stress.\nAprès avoir effectué l’attaque, la créature se dissipe.",
-      "cout_rappel": 2
-    },
-    {
-      "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
-      "niveau": 4,
-      "type": "sort",
-      "nom": "Chaînes d’Affliction",
-      "description": "Marquez 2 Stress pour enchaîner temporairement une cible dans la Portée Proche. Lorsque la créature enchaînée inflige des dégâts, la cible de son attaque subit un malus équivalent à un point de blessure en moins que d’habitude. Vous ne pouvez pas avoir plus d’une créature enchaînée à la fois.",
-      "cout_rappel": 2
-    },
-    {
-      "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
-      "niveau": 5,
-      "type": "sort",
-      "nom": "Coup Funeste",
-      "description": "Lorsque une cible marque un quelconque nombre de Points de blessure suite à une attaque que vous portez, vous pouvez dépenser 1 Espoir pour drainer leur puissance. Le Maître du Jeu perd 1 Peur.",
-      "cout_rappel": 2
-    },
-    {
-      "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
-      "niveau": 5,
-      "type": "sort",
-      "nom": "Brume Spectrale",
-      "description": "Dépensez 2 Espoir pour invoquer une brume étrange qui rend vous et les alliés de votre choix à Portée Proche momentanément incorporels. Tant qu’ils restent incorporels, ils peuvent traverser les objets solides et sont Immunisés contre les dégâts physiques. Ils redeviennent corporel après avoir traversé un objet solide ou après avoir effectué un jet d’action. Sinon, cet effet dure jusqu’à la fin de la scène.",
+      "nom": "Voix de l’effroi",
+      "description": "Vous pouvez magiquement parler à une créature que vous voyez, et la tourmenter avec vos paroles. Effectuez un jet d’Incantation contre elle. En cas de succès, elle doit cocher un Stress et elle est paralysée par la peur, ce qui la rend temporairement Bloquée.",
       "cout_rappel": 0
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
+      "niveau": 2,
+      "type": "sort",
+      "nom": "Châtiment effroyable",
+      "description": "Lorsqu’un allié à Courte portée subit des dégâts à cause d’une cible que vous pouvez voir, vous pouvez effectuer un jet de réaction contre cette cible utilisant votre trait d’Incantation. En cas de succès, cochez un Stress pour infliger d6 dégâts magiques basés sur votre Compétence.",
+      "cout_rappel": 2
+    },
+    {
+      "source": "Espoir et Peur (2027)",
+      "domaine": "Effroi",
+      "niveau": 2,
+      "type": "sort",
+      "nom": "Siphonner l’essence",
+      "description": "Effectuez un jet d’Incantation contre une cible à Très courte portée. Une fois par long repos en cas de succès, la cible subit d12+4 dégâts magiques, basés sur votre Compétence. Pour un succès avec Peur, vous bénéficiez d’un bonus de +1 à votre Compétence pour cette attaque. \nVous effacez un nombre de points de Blessure égal au nombre de points de Blessure que la cible a cochés à cause de cette attaque.  ",
+      "cout_rappel": 1
+    },
+    {
+      "source": "Espoir et Peur (2027)",
+      "domaine": "Effroi",
+      "niveau": 3,
+      "type": "sort",
+      "nom": "Traumatisme partagé",
+      "description": "Vous pouvez transférer la souffrance d’un être à un autre. Une fois par repos, cochez autant de points de Blessure que vous le souhaitez à une créature consentante en Mêlée afin d’en effacer un nombre équivalent à une autre créature consentante également en mêlée.",
+      "cout_rappel": 1
+    },
+    {
+      "source": "Espoir et Peur (2027)",
+      "domaine": "Effroi",
+      "niveau": 3,
+      "type": "sort",
+      "nom": "Terrifier",
+      "description": "Effectuez un jet d’Incantation contre une cible à Courte portée. Sur un succès, la cible coche 1d4 Stress, et vous pouvez la faire fuir d’une portée de vous (par exemple, de Très courte à Courte ou de Courte à Longue). Sur un succès avec Peur, la cible est également temporairement Vulnérable.",
+      "cout_rappel": 1
+    },
+    {
+      "source": "Espoir et Peur (2027)",
+      "domaine": "Effroi",
+      "niveau": 4,
+      "type": "sort",
+      "nom": "Invocquer une Horreur",
+      "description": "Une fois par scène, cochez un Stress pour invoquer une créature d’un autre monde qui inflige d8+1 dégâts magiques, utilisant votre trait d’Incantation, à une cible située jusqu’à Longue portée. Si la cible coche au moins 1 point de Blessure à la suite de cette attaque, elle doit réussir un jet de réaction (12) pour se prémunir contre l’horreur, ou cocher un nombre équivalent de Stress. \n Après avoir effectué son attaque, la créature disparaît.",
+      "cout_rappel": 2
+    },
+    {
+      "source": "Espoir et Peur (2027)",
+      "domaine": "Effroi",
+      "niveau": 4,
+      "type": "sort",
+      "nom": "Chaînes d’Affliction",
+      "description": "Cochez 2 Stress pour Enchaîner temporairement une cible jusqu’à Courte portée. Lorsqu’une créature Enchaînée inflige des dégâts, la cible de son attaque coche 1 point de Blessure de moins qu’elle n’en infligerait normalement. Vous ne pouvez avoir qu’une seule créature Enchaînée en même temps.",
+      "cout_rappel": 2
+    },
+    {
+      "source": "Espoir et Peur (2027)",
+      "domaine": "Effroi",
+      "niveau": 5,
+      "type": "sort",
+      "nom": "Frappe fatale",
+      "description": "Lorsqu’une cible coche au moins un point de Blessure à la suite d’une de vos attaques, vous pouvez dépenser un Espoir pour absorber une partie de son pouvoir. Le MJ perd une Peur.",
+      "cout_rappel": 2
+    },
+    {
+      "source": "Espoir et Peur (2027)",
+      "domaine": "Effroi",
+      "niveau": 5,
+      "type": "sort",
+      "nom": "Brume Spectrale",
+      "description": "Dépensez 2 Espoirs pour invoquer une brume surnaturelle qui vous rend, ainsi que les alliés de votre choix situés à Courte portée, momentanément intangibles. Tant qu’une créature est intangible, elle peut traverser les objets solides et est immunisée contre les dégâts physiques. Elle redevient tangible après avoir traversé un objet solide ou effectué un jet d’action. Sinon, l’effet dure jusqu’à la fin de la scène.",
+      "cout_rappel": 0
+    },
+    {
+      "source": "Espoir et Peur (2027)",
+      "domaine": "Effroi",
       "niveau": 6,
       "type": "sort",
       "nom": "Feu Sombre",
-      "description": "Une fois par scène, dépensez un nombre quelconque d’Espoir pour cibler autant d’adversaires dans la Portée Proche. Chaque cible effectue un jet de Réaction (15). Celles qui échouent subissent d8+6 dégâts magiques en utilisant votre trait d'incantation, tandis qu’elles sont enveloppées par le feu sombre. Celles qui réussissent subissent la moitié des dégâts.",
+      "description": "Une fois par scène, dépensez autant d’Espoir que vous le souhaitez pour cibler un nombre égal d’adversaires jusqu’à Courte portée. Chaque cible doit effectuer un jet de réaction (15). Enveloppées de feu sombre, les cibles qui ratent leur jet subissent d8+6 dégâts magiques utilisant votre trait d’Incantation. Celles qui réussissent subissent seulement la moitié des dégâts.",
       "cout_rappel": 2
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 6,
       "type": "sort",
-      "nom": "Sursaut terrifiant",
-      "description": "Lorsque vous infligez des dégâts magiques à une cible, vous pouvez dépenser 1 Stress pour vous téléporter en mêlée avec elle. Une fois à portée, la cible devient Temporairement Vulnérable jusqu’à ce qu’elle marque 1 PV ou plus.",
+      "nom": "Saut d’effroi",
+      "description": "Lorsque vous infligez des dégâts magiques à une cible, vous pouvez cocher un Stress pour vous téléporter à portée de Mêlée de celle-ci. Quand vous le faites, la cible est Vulnérable jusqu’à ce qu’elle coche au moins 1 point de Blessure.",
       "cout_rappel": 1
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 7,
       "type": "capacité",
-      "nom": "Touché par la terreur",
-      "description": "Lorsque 4 cartes ou plus de votre main proviennent du domaine de la Peur, vous bénéficiez des effets suivants:\nLorsque vous réussissez un jet avec Peur, vous pouvez dépenser 2 Stress pour empêcher le Maître du Jeu d’obtenir de la Peur.\nUne fois par repos, lorsque vous effectuez un jet d’action, vous pouvez gagner un bonus à ce jet égal au nombre de Peur du compteur du Maître du jeux (MJ).",
+      "nom": "Marque de l’Effroi",
+      "description": "Lorsque vous avez au moins 4 cartes du domaine de l’Effroi dans votre main, vous gagnez les avantages suivants :\n• Quand vous réussissez avec Peur, vous pouvez cocher 2 Stress pour empêcher le MJ de gagner une Peur.\n• Une fois par repos, lorsque vous effectuez un jet d’action, vous pouvez bénéficier d’un bonus égal au nombre de Peurs dans la réserve du MJ.",
       "cout_rappel": 2
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 7,
       "type": "sort",
-      "nom": "Mur de la famine",
-      "description": "Lancez un jet de Lancer d'incantation (10). En cas de réussite, vous pouvez dépenser 1 Espoir pour créer un mur visible d’énergie nécrrotique entre deux points situés à Portée Lointaine. Le mur dure jusqu’à ce que vous marquiez un PB ou que vous lanciez ce sort à nouveau. Toute créature à l’intérieur du mur lors de son apparition ou qui le traverse doit marquer 2 Stress.",
+      "nom": "Mur affamé",
+      "description": "Effectuez un jet d’Incantation (10). Sur un succès, vous pouvez dépenser un Espoir pour créer un mur visible d’énergie nécrotique crépitante entre deux points situés jusqu’à Longue portée. Le mur persiste jusqu’à ce que vous cochiez un point de Blessure ou que vous relanciez ce sort. Une créature prise dans le mur quand il apparaît ou qui le traverse doit cocher 2 Stress.",
       "cout_rappel": 2
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 8,
       "type": "sort",
-      "nom": "Armée des Ténèbres",
-      "description": "Lancez un jet d'incantation (14). Une fois par repos long, en cas de réussite, vous pouvez invoquer des Monstres ou Démons qui vous entourent et se déplacent avec vous. Placez 8 jetons sur cette carte.\nLorsque vous infligez des dégâts à une cible à Portée Très Proche, vous pouvez dépenser n’importe quel nombre de jetons pour ajouter 1d8 de dégâts par jeton dépensé à votre jet de dégâts.\nDe plus, lorsque vous subissez des dégâts, vous pouvez dépenser n’importe quel nombre de jetons pour réduire les dégâts de 1d8 par jeton dépensé.\nÀ chaque dépense d’un jeton, un démon agit en votre nom, puis disparaît.\nLors d’un repos, retirez tous les jetons non dépensés.",
+      "nom": "Sombre armée",
+      "description": "Effectuez un jet d’Incantation (14). Une fois par long repos, sur un succès, vous pouvez invoquer des fiélons qui vous entourent et se déplacent avec vous. Placez 8 jetons sur cette carte. Lorsque vous infligez des dégâts à une cible située à Très courte portée, vous pouvez dépenser autant de jetons que vous le souhaitez pour ajouter 1d8 à votre jet de dégâts pour chaque jeton dépensé. De plus, lorsque vous subissez des dégâts, vous pouvez dépenser autant de jetons que vous le souhaitez pour réduire ces dégâts de 1d8 par jeton dépensé. Chaque fois que vous utilisez un jeton, un fiélon agit pour vous, puis disparaît.\nLorsque vous prenez un repos, les jetons non dépensés sont perdus.",
       "cout_rappel": 2
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 8,
       "type": "sort",
-      "nom": "Chair Eldritch",
-      "description": "Gagnez un bonus de +1 à vos seuils de dégâts pour chaque Stress que vous avez marqué. De plus, lorsque vous effectuez un jet lié à la Peur, vous pouvez dépenser 2 Espoir pour retirer un Emplacement d’Armure.",
+      "nom": "Chair surnaturelle",
+      "description": "Gagnez un bonus de +1 à vos seuils de dégâts pour chaque Stress que vous avez coché.\nDe plus, quand vous effectuez un jet avec Peur, vous pouvez dépenser 2 Espoirs pour effacer un Emplacement d’armure.",
       "cout_rappel": 1
     },
     
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 9,
       "type": "sort",
       "nom": "Damnation",
-      "description": "Lancez un jet d'incantation contre une cible à Portée Lointaine. En cas de réussite, vous pouvez marquer n’importe quel nombre de Stress pour lancer un nombre équivalent de d20 et infliger des dégâts magiques égaux au total des dés. Si cette attaque tue la cible (la porte à 0 PV), tous les adversaires dans la Portée Lointaine de la cible doivent marquer un Stress.",
+      "description": "Effectuez un jet d’Incantation contre une cible jusqu’à Longue portée. Sur un succès, cochez autant de Stress que vous le souhaitez pour lancer autant de d20, infligeant ainsi des dégâts magiques égaux au total. Si la cible est vaincue par cette attaque, tous les adversaires jusqu’à Longue portée de la cible doivent cocher un Stress.",
       "cout_rappel": 2
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 9,
       "type": "sort",
-      "nom": "Savourer l’Angoisse",
-      "description": "Lorsqu’un adversaire situé dans la Portée Proche subit des dégâts sévères, vous pouvez retirer 1 Stress.",
+      "nom": "Savourer l’angoisse",
+      "description": "Quand un adversaire jusqu’à Courte portée subit des dégâts Graves, vous pouvez effacer un Stress.",
       "cout_rappel": 1
     },
     
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 10,
       "type": "sort",
       "nom": "Avatar de Terreur",
-      "description": "Marquez 1 Stress pour vous transformer en une créature alimentée par la peur. Tant que vous êtes dans cette forme, vous gagnez un bonus de 1d6 à vos jets de dégâts pour chaque Peur dans le compteur du MJ. De plus, vous gagnez 1 Espoir lorsque le Maître du Jeu dépense une Peur pour mettre en lumière un adversaire situé à Très Proche.\nAvant de réaliser un jet d’action, vous devez dépenser 1 Espoir. Si vous ne pouvez pas, vous revenez à votre forme normale.",
+      "description": "Cochez un Stress pour vous transformer en une créature de pure terreur. Sous cette forme, vous bénéficiez d’un bonus de 1d6 à vos jets de dégâts pour chaque Peur dans la réserve du MJ. De plus, vous gagnez un Espoir lorsque le MJ dépense une Peur pour mettre en avant un adversaire situé à Très courte portée.\nVous devez dépenser un Espoir avant de faire un jet d’action. Si vous ne le pouvez pas, vous reprenez votre forme normale.",
       "cout_rappel": 2
     },
     {
       "source": "Espoir et Peur (2027)",
-      "domaine": "Peur",
+      "domaine": "Effroi",
       "niveau": 10,
       "type": "sort",
-      "nom": " Invocation du Tourment",
-      "description": "Vous infligez le double de dégâts à toutes les cibles qui ont tous leurs Stress marqués.\nDe plus, lorsqu’un adversaire dans la Portée Proche est vaincu alors qu’il a tous ses Stress marqués, vous gagnez 1 Espoir.",
+      "nom": "Invocation du Tourment",
+      "description": "Vous infligez le double de dégâts aux cibles dont tous les Stress sont cochés.\nDe plus, lorsqu’un adversaire situé jusqu’à Courte portée est vaincu alors que tous ses Stress sont cochés, vous gagnez un Espoir.",
       "cout_rappel": 2
     }
   ]

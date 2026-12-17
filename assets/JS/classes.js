@@ -60,7 +60,7 @@ const CLASSES_DATA = {
               {
                 nom: "Virtuose",
                 description:
-                  "Vous faites partie des plus grands artiste et votre talent est sans limites. vous pouvez interpréter chaque chant de l'ap^titude \"Artiste talentueux\" deux fois par long repos au lieu d'une seule.",
+                  "Vous faites partie des plus grands artiste et votre talent est sans limites. vous pouvez interpréter chaque chant de l'ap^titude \"Artiste talentueux\"deux fois par long repos au lieu d'une seule.",
               },
             ],
           },
@@ -608,7 +608,7 @@ const CLASSES_DATA = {
               {
                 nom: "Dévot",
                 description:
-                  'Lorsque vous lancez vos dés de Prières, vous pouvez lancer un dé de lus et éliminer celui qui a donnéle résultat le plus bas. de plus vous pouvez utiliser "Contact salvateur" deux fois par Long repos au lieu d\'une seule.',
+                  'Lorsque vous lancez vos dés de Prières, vous pouvez lancer un dé de lus et éliminer celui qui a donnéle résultat le plus bas. de plus vous pouvez utiliser "Contact salvateur"deux fois par Long repos au lieu d\'une seule.',
               },
             ],
             maitrise: [
@@ -1083,7 +1083,7 @@ const CLASSES_DATA = {
               {
                 nom: "Embuscade",
                 description:
-                  " La première fois que vous réussissez une attaque au cours d’une scène, vous infligez le double de dégâts.",
+                  "La première fois que vous réussissez une attaque au cours d’une scène, vous infligez le double de dégâts.",
               },
               {
                 nom: "Première frappe",
@@ -1095,24 +1095,24 @@ const CLASSES_DATA = {
               {
                 nom: "Frappe Mortelle",
                 description:
-                  " Lorsque vous infligez des dégâts Graves à une cible, vous pouvez cocher un Stress pour l’obliger à cocher un point de Blessure supplémentaire.",
+                  "Lorsque vous infligez des dégâts Graves à une cible, vous pouvez cocher un Stress pour l’obliger à cocher un point de Blessure supplémentaire.",
               },
               {
                 nom: "Prestance du scorpion",
                 description:
-                  " Vous gagnez un bonus de +2 à votre Esquive contre les attaques effectuées par une créature que vous avez Condamnée à mort.",
+                  "Vous gagnez un bonus de +2 à votre Esquive contre les attaques effectuées par une créature que vous avez Condamnée à mort.",
               },
             ],
             maitrise: [
               {
                 nom: "Frappe précise",
                 description:
-                  " Une fois par long repos, lorsque vous ratez une attaque, vous pouvez dépenser un Espoir pour la transformer en coup réussi.",
+                  "Une fois par long repos, lorsque vous ratez une attaque, vous pouvez dépenser un Espoir pour la transformer en coup réussi.",
               },
               {
                 nom: "Coup dans le dos",
                 description:
-                  " Votre aptitude « Condamné à mort » utilise des d8 au lieu de d6.",
+                  "Votre aptitude « Condamné à mort » utilise des d8 au lieu de d6.",
               },
             ],
           },
@@ -1196,7 +1196,7 @@ const CLASSES_DATA = {
               {
                 nom: "Plaisir de la dérouille",
                 description:
-                  " Lorsque vous obtenez un succès critique à une attaque avec une arme de Mêlée, vous gagnez un Espoir supplémentaire, vous effacez un Stress supplémentaire et vous gagnez un bonus de +1 à votre Compétence pour cette attaque.",
+                  "Lorsque vous obtenez un succès critique à une attaque avec une arme de Mêlée, vous gagnez un Espoir supplémentaire, vous effacez un Stress supplémentaire et vous gagnez un bonus de +1 à votre Compétence pour cette attaque.",
               },
               {
                 nom: "C’est pas terminé",
@@ -1223,12 +1223,12 @@ const CLASSES_DATA = {
               {
                 nom: "Défenses acharnées",
                 description:
-                  " Lorsque vous êtes la cible d’une attaque, vous pouvez dépenser une Concentration pour obtenir contre cette attaque un bonus à votre Esquive égal à votre palier.",
+                  "Lorsque vous êtes la cible d’une attaque, vous pouvez dépenser une Concentration pour obtenir contre cette attaque un bonus à votre Esquive égal à votre palier.",
               },
               {
                 nom: "Parangon de concentration",
                 description:
-                  " Dépensez une Concentration pour effectuer un jet d’Instinct contre un adversaire situé jusqu’à Longue portée. Si vous réussissez, vous infligez d20+3 dégâts magiques basés sur votre Compétence.",
+                  "Dépensez une Concentration pour effectuer un jet d’Instinct contre un adversaire situé jusqu’à Longue portée. Si vous réussissez, vous infligez d20+3 dégâts magiques basés sur votre Compétence.",
               },
             ],
             maitrise: [
@@ -1252,11 +1252,11 @@ const CLASSES_DATA = {
       nom: "Démoniste",
       description:
         "Les démonistes sont des individus qui explorent les mystères cachés de l'univers, souvent en étudiant des arts ésotériques, des rituels anciens et des connaissances interdites. Ils cherchent à comprendre et à manipuler les forces invisibles qui régissent le monde, allant de la magie noire aux secrets de l'alchimie. Les démonistes peuvent être des chercheurs solitaires, des membres de sociétés secrètes ou des conseillers pour ceux qui cherchent à exploiter le pouvoir occulte. Leur quête de savoir peut les amener à franchir des limites morales et éthiques, mais leur expertise dans les arts occultes en fait des alliés précieux et redoutables.",
-      domaines: ["Peur", "Grâce"],
+      domaines: ["Effroi", "Grâce"],
       aptitude_espoir: {
         nom: "Bénédiction du Protecteur",
         description:
-          " Lorsque vous ratez un jet, vous pouvez dépenser 3 Espoirs pour relancer le dé avec un avantage.",
+          "Lorsque vous ratez un jet, vous pouvez dépenser 3 Espoirs pour relancer le dé avec un avantage.",
       },
       aptitudes_classe: [
         {
@@ -1385,12 +1385,12 @@ const CLASSES_DATA = {
       nom: "Sorcier",
       description:
         "Les sorciers sont des pratiquants de la magie qui communient avec les forces de la nature et les entités issues d’autres mondes.",
-      domaines: ["Sagesse", "Peur"],
+      domaines: ["Sagesse", "Effroi"],
       trait_incantation: null,
       aptitude_espoir: {
         nom: "Charme du sorcier",
         description:
-          " Lorsque vous ou un allié jusqu’à Longue portée échouez à un jet d’action, vous pouvez dépenser 3 Espoirs pour transformer cet échec en succès avec Peur.",
+          "Lorsque vous ou un allié jusqu’à Longue portée échouez à un jet d’action, vous pouvez dépenser 3 Espoirs pour transformer cet échec en succès avec Peur.",
       },
       aptitudes_classe: [
         {
@@ -1446,7 +1446,7 @@ const CLASSES_DATA = {
               {
                 nom: "Voyage entre les mondes",
                 description:
-                  " Lors d’un moment de calme, effectuez un jet d’Incantation (13). Une fois par repos, sur un succès, vous pouvez cocher un Stress pour franchir le voile de la mort et dialoguer avec n’importe quel esprit se trouvant à proximité. Placez sur cette carte un nombre de jetons égal à votre trait d’Incantation et retirez-en un chaque fois qu’un esprit répond à une question. Lorsque le dernier jeton est retiré ou à la fin de la scène, vous revenez dans le Royaume mortel, à l’endroit même où vous l’aviez quitté.",
+                  "Lors d’un moment de calme, effectuez un jet d’Incantation (13). Une fois par repos, sur un succès, vous pouvez cocher un Stress pour franchir le voile de la mort et dialoguer avec n’importe quel esprit se trouvant à proximité. Placez sur cette carte un nombre de jetons égal à votre trait d’Incantation et retirez-en un chaque fois qu’un esprit répond à une question. Lorsque le dernier jeton est retiré ou à la fin de la scène, vous revenez dans le Royaume mortel, à l’endroit même où vous l’aviez quitté.",
               },
               {
                 nom: "MImprécation irritante",
