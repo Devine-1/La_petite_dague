@@ -1,10 +1,10 @@
-// Pugiliste - sous-classe Artiste martial : postures de combat et compteur Focus.
+// Pugiliste - sous-classe Artiste martial : postures martiales et compteur de Concentration.
 // Chargé par index.html via <script src="assets/JS/artiste_martiale.js"></script>
 const ARTISTE_MARTIALE_DATA = {
-  sous_classe: "Artiste martial",
+  sous_classe: "Artiste Martial", // même graphie que dans classes.js (réajustée automatiquement plus bas)
   classe: "Pugiliste",
 
-  // Compteur "Focus" : limité de 0 à 6
+  // Compteur de Concentration (clé technique "focus") : limité de 0 à 6
   focus: { min: 0, max: 6 },
 
   regles: {
@@ -149,3 +149,19 @@ const ARTISTE_MARTIALE_DATA = {
     },
   ],
 };
+
+// Le nom de la sous-classe doit être strictement identique à celui de classes.js pour que l'onglet
+// « Postures martiales » apparaisse. On le recale ici sur classes.js (majuscules et accents ignorés),
+// pour que renommer la sous-classe dans classes.js ne casse plus l'onglet.
+(function () {
+  try {
+    var norm = function (t) {
+      return String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
+    };
+    var classe = CLASSES_DATA.classes.find(function (c) { return c.nom === ARTISTE_MARTIALE_DATA.classe; });
+    var sc = classe && (classe.sous_classes || []).find(function (s) {
+      return norm(s.nom) === norm(ARTISTE_MARTIALE_DATA.sous_classe);
+    });
+    if (sc) ARTISTE_MARTIALE_DATA.sous_classe = sc.nom;
+  } catch (e) { /* classes.js non chargé : on garde la valeur ci-dessus */ }
+})();

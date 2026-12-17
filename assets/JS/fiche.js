@@ -4088,7 +4088,74 @@
       function cibleMessage() {
         return location.origin === "null" ? "*" : location.origin;
       }
+      // Canal entre onglets du même navigateur : la carte (MJ) y reçoit le résumé,
+      // et y envoie les cases cochées sur la carte (sens carte -> fiche).
+      let canalCartes = null;
+      try {
+        canalCartes = new BroadcastChannel("dh-fiche-sync");
+        canalCartes.onmessage = function (e) {
+          if (e.data && e.data.t === "dh-cases") appliquerCasesCarte(e.data);
+        };
+      } catch (e) {}
+      function nomDeLaFiche() {
+        const el = document.querySelector('.header-block input[type="text"]');
+        return (el && el.value.trim()) || "";
+      }
+      // Met une piste à n cases cochées en ne touchant que ce qui change
+      function ajusterPiste(boites, n) {
+        n = Math.max(0, Math.min(boites.length, n));
+        let cur = boites.filter(function (b) {
+          return b.classList.contains("filled");
+        }).length;
+        if (cur === n) return false;
+        if (cur < n) {
+          for (let i = 0; i < boites.length && cur < n; i++) {
+            if (!boites[i].classList.contains("filled")) {
+              boites[i].classList.add("filled");
+              cur++;
+            }
+          }
+        } else {
+          for (let i = boites.length - 1; i >= 0 && cur > n; i--) {
+            if (boites[i].classList.contains("filled")) {
+              boites[i].classList.remove("filled");
+              cur--;
+            }
+          }
+        }
+        return true;
+      }
+      function appliquerCasesCarte(m) {
+        const nom = nomDeLaFiche();
+        if (m.nom && nom && m.nom !== nom) return; // cases d'un autre personnage
+        const actives = function (sel) {
+          return Array.from(document.querySelectorAll(sel)).filter(function (b) {
+            return !b.classList.contains("dotted");
+          });
+        };
+        let change = false;
+        if (Number.isFinite(+m.blessure))
+          change = ajusterPiste(actives("#blessure-boxes .box"), +m.blessure) || change;
+        if (Number.isFinite(+m.stress))
+          change = ajusterPiste(actives("#stress-boxes .box"), +m.stress) || change;
+        if (Number.isFinite(+m.armure))
+          change =
+            ajusterPiste(
+              Array.from(
+                document.querySelectorAll(".shield-grid-mini .shield-toggle"),
+              ),
+              +m.armure,
+            ) || change;
+        if (!change) return;
+        // Résumé à jour pour la carte, sans le lui renvoyer (évite un aller-retour)
+        DH.stockage.ecrireJSON(LS_CLE_RESUME, resumeFiche(), true);
+        planifierSauvegardeAuto();
+      }
       function envoyerResumeCarte() {
+        try {
+          if (canalCartes)
+            canalCartes.postMessage({ t: "dh-resume", resume: resumeFiche() });
+        } catch (e) {}
         if (!fenetreCarte || fenetreCarte.closed) return;
         try {
           fenetreCarte.postMessage(
@@ -4105,6 +4172,13 @@
           e.data.t === "dh-pret"
         )
           envoyerResumeCarte();
+        else if (
+          e.source === fenetreCarte &&
+          e.origin === location.origin &&
+          e.data &&
+          e.data.t === "dh-cases"
+        )
+          appliquerCasesCarte(e.data);
       });
       function ouvrirModalRejoindre() {
         document.getElementById("rejoindre-erreur").textContent = "";

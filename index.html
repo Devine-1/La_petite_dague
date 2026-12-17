@@ -28,16 +28,34 @@
     <script src="assets/JS/notes_session.js"></script>
     <script src="assets/JS/export_pdf.js"></script>
     <script>
-      // Ouverture de la page toujours tout en haut (pas de position restaurée ni de décalage dû au rendu JS)
+      // Ouverture de la page toujours tout en haut, même si un script (restauration de la
+      // fiche, focus d'un champ, scrollIntoView…) fait défiler la page pendant le chargement.
       (function () {
         if ("scrollRestoration" in history) history.scrollRestoration = "manual";
         var utilisateurAScrolle = false;
-        ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (e) {
+        ["wheel", "touchstart", "keydown", "mousedown", "pointerdown"].forEach(function (e) {
           window.addEventListener(e, function () { utilisateurAScrolle = true; }, { passive: true, once: true });
         });
         function enHaut() {
           if (location.hash || utilisateurAScrolle) return;
+          var racine = document.documentElement;
+          var defilement = document.scrollingElement || racine;
+          var corps = document.body;
+          if (!defilement.scrollTop && !window.pageYOffset && !(corps && corps.scrollTop)) return;
+          var ancien = racine.style.scrollBehavior;
+          racine.style.scrollBehavior = "auto"; // pas de défilement animé
           window.scrollTo(0, 0);
+          defilement.scrollTop = 0;
+          if (corps) corps.scrollTop = 0;
+          racine.style.scrollBehavior = ancien;
+        }
+        // Tant que l'utilisateur n'a rien touché, tout défilement automatique est annulé.
+        var surveille = true;
+        function surveiller() { if (surveille) enHaut(); }
+        window.addEventListener("scroll", surveiller, { passive: true });
+        function arreter() {
+          surveille = false;
+          window.removeEventListener("scroll", surveiller);
         }
         document.addEventListener("DOMContentLoaded", function () {
           enHaut();
@@ -47,6 +65,8 @@
         window.addEventListener("load", function () {
           enHaut();
           setTimeout(enHaut, 150);
+          setTimeout(enHaut, 800);
+          setTimeout(arreter, 3000); // fin de la surveillance 3 s après le chargement
         });
         window.addEventListener("pageshow", enHaut);
       })();
@@ -647,7 +667,7 @@
           data-clic="switchMainTab('artiste-martiale')"
           style="display: none"
         >
-          Artiste martial
+          Postures martiales
         </button>
         <button
           type="button"
@@ -2244,7 +2264,7 @@
             <div class="rodeur-instructions">
               Si vous ordonnez à votre compagnon d'attaquer, il bénéficie de
               tous les avantages qui s'appliqueraient normalement à vous (comme
-              les effets du Focus du Rôdeur). En cas de succès, son jet de
+              les effets de la Concentration du Rôdeur). En cas de succès, son jet de
               dégâts utilise votre Compétence et son dé de dégâts.
             </div>
             <div
@@ -2550,13 +2570,13 @@
 
       <div class="main-tab-panel" id="tab-artiste-martiale">
         <div class="panel">
-          <h2>Focus</h2>
+          <h2>Concentration</h2>
           <div class="am-focus-row">
             <button
               type="button"
               class="am-focus-btn"
               data-clic="changerFocus(-1)"
-              aria-label="Retirer un Focus"
+              aria-label="Retirer un point de Concentration"
             >
               −
             </button>
@@ -2565,7 +2585,7 @@
               type="button"
               class="am-focus-btn"
               data-clic="changerFocus(1)"
-              aria-label="Ajouter un Focus"
+              aria-label="Ajouter un point de Concentration"
             >
               +
             </button>
@@ -2575,7 +2595,7 @@
         </div>
 
         <div class="panel">
-          <h2>Postures de combat</h2>
+          <h2>Postures martiales</h2>
           <div class="am-compteur-connues" id="am-compteur-connues"></div>
           <div id="am-regles"></div>
           <div id="am-paliers"></div>

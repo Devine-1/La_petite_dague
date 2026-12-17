@@ -17,7 +17,7 @@
    ============================================================ */
 "use strict";
 
-var VERSION = "2026-12-06-1";
+var VERSION = "2026-12-17-2";
 var CACHE = "dh-" + VERSION;
 var DELAI_RESEAU_MS = 4000;
 

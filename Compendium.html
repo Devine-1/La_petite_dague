@@ -389,6 +389,7 @@
       <div class="champ" style="grid-column:span 2;"><label>catégorie</label><input type="text" id="edit-categorie" list="liste-categories"><datalist id="liste-categories"></datalist></div>
     </div>
     <div class="champ"><label>nom</label><input type="text" id="edit-nom"></div>
+    <div class="champ"><label>source</label><input type="text" id="edit-source" list="liste-sources" placeholder="ex : Livre de règle (2026), mon scénario…"><datalist id="liste-sources"></datalist></div>
     <div class="champ"><label>description</label><textarea id="edit-description"></textarea></div>
     <div class="champ"><label>motivation &amp; tactique</label><textarea id="edit-motivation"></textarea></div>
     <div class="ligne-4">
@@ -506,6 +507,8 @@ function peuplerFiltres(){
 
   document.getElementById('liste-types').innerHTML = types.map(t=>'<option value="'+escapeHtml(t)+'">').join('');
   document.getElementById('liste-categories').innerHTML = categories.map(c=>'<option value="'+escapeHtml(c)+'">').join('');
+  const sources = Array.from(new Set(items.map(a=>a.source).filter(Boolean))).sort();
+  document.getElementById('liste-sources').innerHTML = sources.map(c=>'<option value="'+escapeHtml(c)+'">').join('');
 }
 
 function onRechercheChange(v){ etat.recherche = v.trim().toLowerCase(); renderListe(); planifierSauvegardeAutoCompendium(); }
@@ -857,6 +860,7 @@ function ouvrirEditeur(id, dupliquer){
     document.getElementById('edit-palier').value = adv.palier || 1;
     document.getElementById('edit-type').value = adv.type || '';
     document.getElementById('edit-categorie').value = adv.categorie || '';
+    document.getElementById('edit-source').value = adv.source || '';
     document.getElementById('edit-nom').value = (adv.nom || '') + (dupliquer ? ' (copie)' : '');
     document.getElementById('edit-description').value = adv.description || '';
     document.getElementById('edit-motivation').value = adv.motivation || '';
@@ -872,7 +876,7 @@ function ouvrirEditeur(id, dupliquer){
     btnSupprimer.style.display = (!dupliquer && bestiaireCustom.some(c=>c.id===adv.id)) ? 'inline-block' : 'none';
   } else {
     document.getElementById('editeur-titre').textContent = 'Nouvel adversaire';
-    ['edit-id','edit-type','edit-categorie','edit-nom','edit-description','edit-motivation','edit-attaque-standard','edit-experience'].forEach(function(i){ document.getElementById(i).value=''; });
+    ['edit-id','edit-type','edit-categorie','edit-source','edit-nom','edit-description','edit-motivation','edit-attaque-standard','edit-experience'].forEach(function(i){ document.getElementById(i).value=''; });
     document.getElementById('edit-palier').value = 1;
     ['edit-difficulte','edit-seuil-mineur','edit-seuil-majeur','edit-mod-attaque','edit-blessure','edit-stress'].forEach(function(i){ document.getElementById(i).value=''; });
     ajouterLigneAptitude();
@@ -899,6 +903,7 @@ function validerEditeur(){
     palier: parseInt(document.getElementById('edit-palier').value,10) || 1,
     type: document.getElementById('edit-type').value.trim(),
     categorie: document.getElementById('edit-categorie').value.trim(),
+    source: document.getElementById('edit-source').value.trim(),
     nom: nom,
     description: document.getElementById('edit-description').value.trim(),
     motivation: document.getElementById('edit-motivation').value.trim(),
