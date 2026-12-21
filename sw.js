@@ -17,7 +17,7 @@
    ============================================================ */
 "use strict";
 
-var VERSION = "2026-12-21-1";
+var VERSION = "2026-12-21-7";
 var CACHE = "dh-" + VERSION;
 var DELAI_RESEAU_MS = 4000;
 
@@ -58,6 +58,7 @@ var FICHIERS = [
   "assets/JS/notes_session.js",
   "assets/JS/pdf-lib.min.js",
   "assets/JS/session.js",
+  "assets/JS/vision.js",
   "assets/JS/transformation.js",
   "assets/Font/LeagueSpartan-ExtraBold.ttf",
   "assets/Font/Merriweather-BoldItalic.ttf",
