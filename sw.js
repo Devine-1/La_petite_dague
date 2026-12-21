@@ -17,7 +17,7 @@
    ============================================================ */
 "use strict";
 
-var VERSION = "2026-12-17-2";
+var VERSION = "2026-12-21-1";
 var CACHE = "dh-" + VERSION;
 var DELAI_RESEAU_MS = 4000;
 
@@ -72,7 +72,7 @@ var FICHIERS = [
   "assets/Image/Lame.svg",
   "assets/Image/Minuit.svg",
   "assets/Image/Os.svg",
-  "assets/Image/Peur.svg",
+  "assets/Image/Effroi.svg",
   "assets/Image/Sagesse.svg",
   "assets/Image/Splendeur.svg",
   "assets/Image/Vaillance.svg",

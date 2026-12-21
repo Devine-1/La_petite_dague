@@ -471,7 +471,7 @@
         Lame: "#8a3324",
         Minuit: "#4b4a72",
         Os: "#c2b8a3",
-        Peur: "#6b2fa0",
+        Effroi: "#6b2fa0",
         Sagesse: "#4a5a45",
         Splendeur: "#b8860b",
         Vaillance: "#a13a2a",
@@ -2287,6 +2287,9 @@
       // cartesConnues = toutes les cartes apprises (caveau + main du jour confondus)
       // cartesActives = sous-ensemble de cartesConnues, la main du jour (5 max)
 
+      // Cartes dépliées par le joueur : elles le restent après un nouvel affichage
+      const cartesOuvertes = new Set();
+
       function rendreCartes() {
         const compteEl = document.getElementById("cartes-actives-compte");
         const grilleActives = document.getElementById("cartes-actives-grid");
@@ -2306,8 +2309,9 @@
             const c = getCarte(idx);
             const couleur = couleurDomaine(CARTES[idx] ? c.domaine : null);
             slot.className = "carte-slot carte-cliquable";
+            if (cartesOuvertes.has(idx)) slot.classList.add("carte-ouverte");
             if (couleur) slot.style.setProperty("--domain-color", couleur);
-            slot.onclick = (e) => toggleCarteDescription(e, slot);
+            slot.onclick = (e) => toggleCarteDescription(e, slot, idx);
             slot.innerHTML =
               '<div class="carte-icon" title="' +
               c.domaine +
@@ -2355,8 +2359,9 @@
           const couleur = couleurDomaine(estCartePerso(idx) ? null : c.domaine);
           const card = document.createElement("div");
           card.className = "carte-slot carte-slot-caveau carte-cliquable";
+          if (cartesOuvertes.has(idx)) card.classList.add("carte-ouverte");
           if (couleur) card.style.setProperty("--domain-color", couleur);
-          card.onclick = (e) => toggleCarteDescription(e, card);
+          card.onclick = (e) => toggleCarteDescription(e, card, idx);
           card.innerHTML =
             '<button type="button" class="carte-oublier" title="oublier cette carte" data-clic="oublierCarte(' +
             idx +
@@ -2412,9 +2417,10 @@
       }
 
       // Déplie/replie la description d'une carte au clic, sauf si on a cliqué sur un bouton
-      function toggleCarteDescription(event, slot) {
+      function toggleCarteDescription(event, slot, idx) {
         if (event.target.closest("button")) return;
-        slot.classList.toggle("carte-ouverte");
+        if (slot.classList.toggle("carte-ouverte")) cartesOuvertes.add(idx);
+        else cartesOuvertes.delete(idx);
       }
 
       function renvoyerAuCaveau(idx) {
@@ -4496,7 +4502,7 @@
           secondeClasseIdx = scSel.value;
           onSecondeClasseChange();
           document.getElementById("seconde-sousclasse-select").value = sousVal;
-          multiclasseDomaine = et.multiclasseDomaine || null;
+          multiclasseDomaine = (et.multiclasseDomaine === "Peur" ? "Effroi" : et.multiclasseDomaine) || null; // ancien nom du domaine
           renderDomaineMulticlasseTooltip();
           verifierAlerteMulticlasse();
         }
