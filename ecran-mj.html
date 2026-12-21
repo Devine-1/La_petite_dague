@@ -397,6 +397,7 @@
       <button type="button" class="memo-tab" data-memo="peur" data-clic="afficherMemo('peur')">Peur</button>
       <button type="button" class="memo-tab" data-memo="mort" data-clic="afficherMemo('mort')">Actes de mort</button>
       <button type="button" class="memo-tab" data-memo="bataille" data-clic="afficherMemo('bataille')">Guide bataille</button>
+      <button type="button" class="memo-tab" data-memo="regles" data-clic="afficherMemo('regles')">Règles additionnelles</button>
     </div>
 
     <!-- ÉTAT -->
@@ -529,6 +530,40 @@
     </div>
 
     <!-- ACTES DE MORT -->
+    <div class="memo-panel" id="memo-regles">
+      <div class="memo-carte">
+        <h3>Dégâts de chute</h3>
+        <ul class="memo-liste">
+          <li><b>Très courte :</b> 1d10+3 dégâts physiques</li>
+          <li><b>Courte :</b> 1d20+5 dégâts physiques</li>
+          <li><b>Longue ou très longue :</b> 1d100+15 (ou mort, à la discrétion du MJ)</li>
+        </ul>
+        <p>Une personne qui heurte un objet ou un autre personnage à une vitesse dangereuse subit 1d20+5 dégâts physiques directs.</p>
+        <p class="memo-note">Vous pouvez augmenter ou réduire le dé de dégâts pour correspondre à l'histoire. (p. 168)</p>
+      </div>
+      <div class="memo-carte">
+        <h3>Jet de destin</h3>
+        <p>Quand le MJ raconte quelque chose qui échappe à l'influence des PJ, il peut laisser le hasard décider de l'issue de l'événement. Il demande alors à un joueur de lancer son dé d'Espoir ou son dé de Peur pour connaître le résultat.</p>
+        <p>Le choix du dé n'affecte pas l'issue et le jet n'accorde ni Espoir ni Peur : le type de dé sert simplement à donner le ton du jet.</p>
+        <ul class="memo-liste">
+          <li><b>Dé d'Espoir :</b> circonstances fastes, ou pour voir si la chance sourit au groupe.</li>
+          <li><b>Dé de Peur :</b> pour déterminer si un danger entre en scène ou si une situation périlleuse se produit.</li>
+        </ul>
+        <p class="memo-note">(p. 168)</p>
+      </div>
+      <div class="memo-carte">
+        <h3>Se déplacer et se battre sous l'eau</h3>
+        <p>Un jet d'attaque sous l'eau a toujours un désavantage, à moins qu'il ne soit logique pour le personnage de se battre facilement sous l'eau.</p>
+        <p>Pour les créatures incapables de respirer sous l'eau, un compte à rebours peut créer une tension sur le temps pendant lequel elles retiennent leur souffle. Placez le dé de compte à rebours sur 3 ou plus :</p>
+        <ul class="memo-liste">
+          <li>Avancez d'une étape quand un PJ accomplit une action sous l'eau.</li>
+          <li>Sur un échec ou un jet avec Peur, vous pouvez utiliser votre acte pour avancer une fois de plus (deux étapes à la place sur un échec avec Peur).</li>
+        </ul>
+        <p>Une fois le compte à rebours terminé, un PJ encore sous l'eau doit cocher un Stress dès qu'il effectue une action.</p>
+        <p class="memo-note">(p. 168)</p>
+      </div>
+    </div>
+
     <div class="memo-panel" id="memo-mort">
       <div class="memo-carte">
         <p class="memo-intro">Vous êtes maître de choisir la mort que vous voulez. Lorsque vous devez mourir, choisissez une de ces actions mortem :</p>
