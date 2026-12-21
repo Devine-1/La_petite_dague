@@ -520,8 +520,8 @@ body.mode-joueur #tokenDetail { display:none !important; }
   <button class="toolbar-btn" id="btnZoomOut" title="Zoom −">−</button>
   <button class="toolbar-btn" id="btnReset" title="Réinitialiser (0)">⌂</button>
   <div class="toolbar-sep"></div>
-  <button class="toolbar-btn" id="btnUndo" title="Annuler (Ctrl+Z)" disabled><span class="btn-text">ANNULER</span></button>
-  <button class="toolbar-btn" id="btnRedo" title="Rétablir (Ctrl+Y)" disabled><span class="btn-text">RÉTABLIR</span></button>
+  <button class="toolbar-btn" id="btnUndo" title="Annuler (Ctrl+Z)" disabled><span class="btn-text" style="font-size:1.3em">↶</span></button>
+  <button class="toolbar-btn" id="btnRedo" title="Rétablir (Ctrl+Y)" disabled><span class="btn-text" style="font-size:1.3em">↷</span></button>
   <div class="toolbar-sep"></div>
   <button class="toolbar-btn" id="btnToggleGrid" title="Grille (G)">⊞ <span class="btn-text">GRILLE</span></button>
   <button class="toolbar-btn" id="btnChangeMap" title="Changer de carte"><span class="btn-text">CARTE</span></button>
@@ -546,6 +546,7 @@ body.mode-joueur #tokenDetail { display:none !important; }
 
 <!-- Grid settings -->
 <div class="grid-settings" id="gridSettings">
+  <label><input type="checkbox" id="gridVisible"> Afficher la grille</label>
   <label>Couleur :</label>
   <input type="color" id="gridColor" value="#d4a853">
   <label>Opacité :</label>
@@ -2153,12 +2154,12 @@ $('btnZoomOut').addEventListener('click', ()=>{ const r=mapContainer.getBounding
 $('btnReset').addEventListener('click', resetView);
 
 // Grid
-$('btnToggleGrid').addEventListener('click', ()=>{
-  state.showGrid = !state.showGrid;
-  $('btnToggleGrid').classList.toggle('active', state.showGrid);
-  $('gridSettings').classList.toggle('show', state.showGrid);
-  drawGrid(); saveToStorage();
-});
+function syncGrille(){
+  $('btnToggleGrid').classList.toggle('active', !!state.showGrid);
+  $('gridVisible').checked = !!state.showGrid;
+}
+$('btnToggleGrid').addEventListener('click', ()=>$('gridSettings').classList.toggle('show'));
+$('gridVisible').addEventListener('change', e=>{ state.showGrid = e.target.checked; syncGrille(); drawGrid(); saveToStorage(); });
 $('gridColor').addEventListener('input', e=>{ state.gridColor=e.target.value; drawGrid(); saveToStorage(); });
 $('gridOpacity').addEventListener('input', e=>{ state.gridOpacity=e.target.value/100; $('gridOpacityVal').textContent=e.target.value+'%'; drawGrid(); saveToStorage(); });
 $('gridSize').addEventListener('input', e=>{ state.gridSize=parseInt(e.target.value); $('gridSizeVal').textContent=formatGridSize(); drawGrid(); saveToStorage(); });
@@ -2605,8 +2606,7 @@ window.addEventListener('keydown', e=>{
     case 't': case 'T': setTool('token'); break;
     case 'g': case 'G':
       state.showGrid = !state.showGrid;
-      $('btnToggleGrid').classList.toggle('active', state.showGrid);
-      $('gridSettings').classList.toggle('show', state.showGrid);
+      syncGrille();
       drawGrid(); saveToStorage();
       break;
   }
@@ -2738,8 +2738,7 @@ if(!window.MODE_JOUEUR && loadFromStorage()){
   $('gridSize').value = state.gridSize;
   $('gridSizeVal').textContent = formatGridSize();
   if($('gridType')){ $('gridType').value = state.grille||'carre'; if($('gridDiag')) $('gridDiag').disabled = grilleHex(); }
-  $('btnToggleGrid').classList.toggle('active', state.showGrid);
-  $('gridSettings').classList.toggle('show', state.showGrid);
+  syncGrille();
   mapImage.onload = ()=>{
     state.mapWidth = mapImage.naturalWidth; state.mapHeight = mapImage.naturalHeight;
     gridCanvas.width = state.mapWidth; gridCanvas.height = state.mapHeight;
@@ -3581,12 +3580,12 @@ fxCss.textContent = `
 .fx-panel.show{display:flex}
 .fx-panel button,.fx-panel select,.fx-panel input{background:var(--bg);color:var(--text);border:1px solid var(--border-color);border-radius:5px;padding:.2rem .4rem;font-size:.78rem;cursor:pointer}
 .fx-panel button.on{border-color:var(--accent);color:var(--accent)}
-#gabaritSvg,#fogCanvas{position:absolute;left:0;top:0;pointer-events:none}
-#gabaritSvg{z-index:12}#fogCanvas{z-index:40}
+#gabaritSvg{position:absolute;left:0;top:0;pointer-events:none}
+#gabaritSvg{z-index:12}
 #gabaritSvg .g{pointer-events:auto;cursor:context-menu}
 `;
 document.head.appendChild(fxCss);
-['gabarit:GABARIT:Gabarit de zone (K)','brouillard:BROUILLARD:Brouillard de guerre (B)'].forEach(d=>{
+['gabarit:GABARIT:Gabarit de zone (K)'].forEach(d=>{
   if(window.MODE_JOUEUR) return;
   const [t,l,ti]=d.split(':'), b=document.createElement('button');
   b.className='toolbar-btn'; b.dataset.tool=t; b.title=ti; b.innerHTML='<span class="btn-text">'+l+'</span>';
@@ -3595,11 +3594,10 @@ document.head.appendChild(fxCss);
 const _setTool = setTool;
 setTool = function(t){ _setTool(t); fxPanel(); };
 function fxPoseCouche(){
-  mapWrapper.querySelectorAll('#gabaritSvg,#fogCanvas').forEach(e=>e.remove());
+  mapWrapper.querySelectorAll('#gabaritSvg').forEach(e=>e.remove());
   const s=document.createElementNS('http://www.w3.org/2000/svg','svg'); s.id='gabaritSvg';
   s.setAttribute('width',state.mapWidth||0); s.setAttribute('height',state.mapHeight||0); mapWrapper.appendChild(s);
-  const c=document.createElement('canvas'); c.id='fogCanvas'; c.width=state.mapWidth||1; c.height=state.mapHeight||1; mapWrapper.appendChild(c);
-  gabDessine(); fogDessine();
+  gabDessine();
 }
 const _renderMarkers = renderMarkers;
 renderMarkers = function(){ _renderMarkers(); fxPoseCouche(); };
@@ -3698,87 +3696,10 @@ function gabDessine(){
     t.setAttribute('fill','#fff'); t.setAttribute('stroke','#000'); t.setAttribute('stroke-width','.6'); t.setAttribute('font-size','16'); t.textContent=gabLabel(fxG.cur.taille); s.appendChild(t); }
 }
 
-// ---------- Brouillard ----------
-const fxB = { mode:'peindre', pinceau:1, rect:false, drag:null };
-function fogCalque(){ const b=state.brouillard; return b.calques.find(c=>c.id===b.actif)||null; }
-// Clés des cases : "i,j" (carré), "p,q,r" (hexagones pointe en haut), "f,q,r" (côté plat en haut)
-function fogType(){ return state.grille==='hexp' ? 'p' : state.grille==='hexf' ? 'f' : ''; }
-function fogTypeCle(k){ return k[0]==='p'||k[0]==='f' ? k[0] : ''; }
-// Clé de la case de type t qui contient le point (x, y)
-function fogCle(x,y,t){
-  const S=state.gridSize; if(!t) return Math.floor(x/S)+','+Math.floor(y/S);
-  const g=state.grille; state.grille='hex'+t;
-  const o=hexOrigine(), a=hexAxial(x-o.x,y-o.y), n=hexArrondi(a.q,a.r); state.grille=g;
-  return t+','+n.q+','+n.r;
-}
-// Toutes les cases de la grille actuelle qui touchent la carte, avec leur centre
-function fogToutes(){
-  const S=state.gridSize, W=state.mapWidth, H=state.mapHeight, t=fogType(), l=[];
-  if(!t){ for(let i=0;i*S<W;i++) for(let j=0;j*S<H;j++) l.push({k:i+','+j, x:(i+.5)*S, y:(j+.5)*S}); return l; }
-  const ajoute=(q,r)=>{ const c=hexCentre(q,r); if(c.x>-S/2 && c.x<W+S/2 && c.y>-S/2 && c.y<H+S/2) l.push({k:t+','+q+','+r, x:c.x, y:c.y}); };
-  const pas=S*SQ3/2;
-  if(t==='p'){ for(let r=-1;r*pas<=H+S;r++) for(let q=Math.floor(-1-r/2);q<=Math.ceil(W/S+1-r/2);q++) ajoute(q,r); }
-  else { for(let q=-1;q*pas<=W+S;q++) for(let r=Math.floor(-1-q/2);r<=Math.ceil(H/S+1-q/2);r++) ajoute(q,r); }
-  return l;
-}
-// Après un changement de type de grille, le brouillard déjà peint est reporté sur les nouvelles cases
-function fogConvertit(c){
-  const t=fogType(), cles=Object.keys(c.cases);
-  if(!state.mapWidth || cles.every(k=>fogTypeCle(k)===t)) return;
-  const types=[...new Set(cles.map(fogTypeCle))], neuf={};
-  fogToutes().forEach(h=>{ if(types.some(a=>c.cases[fogCle(h.x,h.y,a)])) neuf[h.k]=1; });
-  c.cases=neuf;
-}
-function fogChemin(x,k){
-  const S=state.gridSize, a=k.split(','), t=fogTypeCle(k);
-  if(!t){ x.rect(a[0]*S,a[1]*S,S+0.5,S+0.5); return; }
-  const g=state.grille; state.grille='hex'+t; const c=hexCentre(+a[1],+a[2]); state.grille=g;
-  const R=S/SQ3+0.5;
-  for(let n=0;n<6;n++){ const an=(60*n-(t==='p'?30:0))*Math.PI/180; x[n?'lineTo':'moveTo'](c.x+R*Math.cos(an), c.y+R*Math.sin(an)); }
-  x.closePath();
-}
-function fogDessine(){
-  const cv=$('fogCanvas'); if(!cv) return; const x=cv.getContext('2d'); x.clearRect(0,0,cv.width,cv.height);
-  const b=state.brouillard, S=state.gridSize, opaque = window.MODE_JOUEUR || b.vueJoueur;
-  b.calques.forEach(c=>{
-    if(!window.MODE_JOUEUR) fogConvertit(c);
-    if(c.revele) return;
-    x.fillStyle = opaque ? '#05060a' : (c.id===b.actif ? 'rgba(212,168,83,.55)' : 'rgba(5,6,10,.6)');
-    x.beginPath(); Object.keys(c.cases).forEach(k=>fogChemin(x,k)); x.fill();
-  });
-  const r=fxB.drag && fxB.drag.r;
-  if(r){ x.strokeStyle='#d4a853'; x.lineWidth=3;
-    if(grilleHex()) x.strokeRect(r.x0,r.y0,r.x1-r.x0,r.y1-r.y0);
-    else x.strokeRect(r.x0*S,r.y0*S,(r.x1-r.x0+1)*S,(r.y1-r.y0+1)*S); }
-}
-function fogCases(i0,j0,i1,j1,ajoute){
-  const c=fogCalque(); if(!c) return; const S=state.gridSize;
-  const maxI=Math.ceil(state.mapWidth/S)-1, maxJ=Math.ceil(state.mapHeight/S)-1;
-  for(let i=Math.max(0,Math.min(i0,i1)); i<=Math.min(maxI,Math.max(i0,i1)); i++)
-    for(let j=Math.max(0,Math.min(j0,j1)); j<=Math.min(maxJ,Math.max(j0,j1)); j++){
-      if(ajoute) c.cases[i+','+j]=1; else delete c.cases[i+','+j]; }
-}
-// Hexagones dont le centre vérifie le test
-function fogHex(test,ajoute){
-  const c=fogCalque(); if(!c) return;
-  fogToutes().forEach(h=>{ if(!test(h)) return; if(ajoute) c.cases[h.k]=1; else delete c.cases[h.k]; });
-}
-function fogRemplir(){ if(grilleHex()) fogHex(()=>true,true); else fogCases(0,0,1e4,1e4,true); }
-function fogRectangle(r,ajoute){
-  if(!grilleHex()){ fogCases(r.x0,r.y0,r.x1,r.y1,ajoute); return; }
-  fogHex(h=>h.x>=Math.min(r.x0,r.x1) && h.x<=Math.max(r.x0,r.x1) && h.y>=Math.min(r.y0,r.y1) && h.y<=Math.max(r.y0,r.y1), ajoute);
-}
-function fogPinceau(mp){
-  const S=state.gridSize, r=fxB.pinceau-1;
-  if(grilleHex()){ const p=hexAimante(mp.x,mp.y); fogHex(h=>hexNorme(h.x-p.x,h.y-p.y)<=r+0.1, fxB.mode==='peindre'); }
-  else { const i=Math.floor(mp.x/S), j=Math.floor(mp.y/S); fogCases(i-r,j-r,i+r,j+r,fxB.mode==='peindre'); }
-  fogDessine();
-}
-
 // ---------- Panneau d'outil ----------
 function fxPanel(){
   let p=$('fxPanel'); if(!p){ p=document.createElement('div'); p.id='fxPanel'; p.className='fx-panel'; document.body.appendChild(p); }
-  if(window.MODE_JOUEUR || (state.tool!=='gabarit' && state.tool!=='brouillard')){ p.classList.remove('show'); return; }
+  if(window.MODE_JOUEUR || state.tool!=='gabarit'){ p.classList.remove('show'); return; }
   p.classList.add('show'); p.innerHTML='';
   const bt=(txt,fn,on)=>{ const b=document.createElement('button'); b.textContent=txt; if(on) b.className='on'; b.onclick=fn; p.appendChild(b); return b; };
   if(state.tool==='gabarit'){
@@ -3787,33 +3708,13 @@ function fxPanel(){
     const c=document.createElement('input'); c.type='color'; c.value=fxG.couleur; c.oninput=()=>fxG.couleur=c.value; p.appendChild(c);
     bt('Tout effacer',()=>{ state.gabarits=[]; saveToStorage(); gabDessine(); });
     p.append('Glisser depuis un point (ou un token) · clic droit sur un gabarit : supprimer');
-  } else {
-    const b=state.brouillard;
-    p.append('Calque :');
-    const sel=document.createElement('select');
-    b.calques.forEach(c=>{ const o=document.createElement('option'); o.value=c.id; o.textContent=c.nom+(c.revele?' (révélé)':''); if(c.id===b.actif) o.selected=true; sel.appendChild(o); });
-    sel.onchange=()=>{ b.actif=sel.value; fogDessine(); fxPanel(); }; p.appendChild(sel);
-    bt('+ Nouveau',()=>{ const n=(prompt('Nom du calque :','Zone '+(b.calques.length+1))||'').trim(); if(!n) return;
-      const c={id:'f'+Date.now().toString(36),nom:n,cases:{},revele:false}; b.calques.push(c); b.actif=c.id; saveToStorage(); fogDessine(); fxPanel(); });
-    const c=fogCalque();
-    if(c){
-      bt(c.revele?'Masquer':'Révéler',()=>{ c.revele=!c.revele; saveToStorage(); fogDessine(); fxPanel(); },c.revele);
-      bt('Remplir',()=>{ fogRemplir(); saveToStorage(); fogDessine(); });
-      bt('Peindre',()=>{fxB.mode='peindre';fxPanel();},fxB.mode==='peindre');
-      bt('Gommer',()=>{fxB.mode='gommer';fxPanel();},fxB.mode==='gommer');
-      bt('Rectangle',()=>{fxB.rect=!fxB.rect;fxPanel();},fxB.rect);
-      const pi=document.createElement('select'); [1,2,3,5].forEach(n=>{ const o=document.createElement('option'); o.value=n; o.textContent='Pinceau '+n+'×'+n; if(n===fxB.pinceau) o.selected=true; pi.appendChild(o); });
-      pi.onchange=()=>fxB.pinceau=+pi.value; p.appendChild(pi);
-      bt('Supprimer',()=>{ if(!confirm('Supprimer le calque « '+c.nom+' » ?')) return; b.calques=b.calques.filter(x=>x!==c); b.actif=b.calques.length?b.calques[0].id:null; saveToStorage(); fogDessine(); fxPanel(); });
-    }
-    bt(b.vueJoueur?'Vue MJ':'Vue joueur',()=>{ b.vueJoueur=!b.vueJoueur; fogDessine(); fxPanel(); },b.vueJoueur);
   }
 }
 
 // ---------- Souris (capture : prioritaire sur le déplacement de carte) ----------
 mapContainer.addEventListener('mousedown',e=>{
   if(window.MODE_JOUEUR || e.button!==0) return;
-  if(state.tool!=='gabarit' && state.tool!=='brouillard') return;
+  if(state.tool!=='gabarit') return;
   e.stopImmediatePropagation(); e.preventDefault();
   const mp=screenToMap(e.clientX,e.clientY);
   if(state.tool==='gabarit'){
@@ -3821,30 +3722,21 @@ mapContainer.addEventListener('mousedown',e=>{
     if(t){ const k=state.tokens.find(k=>t.dataset.id? k.id===t.dataset.id : false); if(k) o={x:k.x,y:k.y}; }
     fxG.cur={forme:fxG.forme,couleur:fxG.couleur,x:o.x,y:o.y,angle:0,taille:state.gridSize/2};
     gabDessine();
-  } else {
-    if(!fogCalque()){ histToast('Crée d’abord un calque'); return; }
-    if(fxB.rect){ const S=state.gridSize,h=grilleHex(),i=h?mp.x:Math.floor(mp.x/S),j=h?mp.y:Math.floor(mp.y/S); fxB.drag={r:{x0:i,y0:j,x1:i,y1:j}}; fogDessine(); }
-    else { fxB.drag={}; fogPinceau(mp); }
   }
 },true);
 window.addEventListener('mousemove',e=>{
   if(fxG.cur){
     const mp=screenToMap(e.clientX,e.clientY), g=fxG.cur;
     g.angle=Math.atan2(mp.y-g.y,mp.x-g.x)*180/Math.PI; g.taille=Math.max(8,Math.hypot(mp.x-g.x,mp.y-g.y)); gabDessine();
-  } else if(fxB.drag){
-    const mp=screenToMap(e.clientX,e.clientY);
-    if(fxB.drag.r){ const S=state.gridSize; const h=grilleHex(); fxB.drag.r.x1=h?mp.x:Math.floor(mp.x/S); fxB.drag.r.y1=h?mp.y:Math.floor(mp.y/S); fogDessine(); }
-    else fogPinceau(mp);
   }
 });
 window.addEventListener('mouseup',()=>{
   if(fxG.cur){ if(fxG.cur.taille>12) state.gabarits.push(fxG.cur); fxG.cur=null; saveToStorage(); gabDessine(); }
-  if(fxB.drag){ const r=fxB.drag.r; if(r) fogRectangle(r,fxB.mode==='peindre'); fxB.drag=null; saveToStorage(); fogDessine(); }
 });
 window.addEventListener('keydown',e=>{
   if(window.MODE_JOUEUR||e.ctrlKey||e.metaKey||e.altKey) return;
   const tg=e.target.tagName; if(tg==='INPUT'||tg==='TEXTAREA'||tg==='SELECT') return;
-  const k=e.key.toLowerCase(); if(k==='k') setTool('gabarit'); else if(k==='b') setTool('brouillard');
+  const k=e.key.toLowerCase(); if(k==='k') setTool('gabarit');
 });
 fxPoseCouche(); fxPanel(); histReset();
 
@@ -4076,7 +3968,7 @@ document.addEventListener('dragstart',e=>{ e.preventDefault(); },true);
   const sel=$('gridType'); if(!sel) return;
   sel.value=state.grille;
   if($('gridDiag')) $('gridDiag').disabled=grilleHex();
-  sel.addEventListener('change',()=>{ state.grille=sel.value; if($('gridDiag')) $('gridDiag').disabled=grilleHex(); drawGrid(); fogDessine(); saveToStorage(); });
+  sel.addEventListener('change',()=>{ state.grille=sel.value; if($('gridDiag')) $('gridDiag').disabled=grilleHex(); drawGrid(); saveToStorage(); });
 })();
 // Diagonales : choix dans le panneau de la grille (synchronisé avec les joueurs par session.js)
 (function(){

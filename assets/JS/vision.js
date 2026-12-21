@@ -1,7 +1,7 @@
 // Vision dynamique : murs, portes, fenêtres, lumières. Tracés libres, indépendants de la grille.
 // Les portées sont exprimées en cases. Pénombre : 25 % au-delà de la vue claire, voile à 70 %.
 (function () {
-  var ensemble = true, mode = '', debut = null, choisi = null, apercu = '', porteeLampe = 4, couleurLampe = '#ffb060', fxLampe = 'flamme', halo, halos = [], signature = '';
+  var mode = '', debut = null, choisi = null, apercu = '', porteeLampe = 4, couleurLampe = '#ffb060', fxLampe = 'flamme', halo, halos = [], signature = '';
   var dark, traits, panneau, bouton, tmp = {};
   function V() { var b = state.brouillard; return b.vision || (b.vision = { actif: false, murs: [], lampes: [] }); }
   function portee(t) { return t.vision != null ? +t.vision : (t.owner || (t.dh && t.dh.kind === 'pj') ? 6 : 0); }
@@ -72,7 +72,7 @@
     var g = dark.getContext('2d', { willReadFrequently: true });
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, h);
     var globale = !window.MODE_JOUEUR && !apercu;   // vue d'ensemble du MJ
-    if (!v.actif || (globale && !ensemble)) return false;
+    if (!v.actif) return false;
     var loin = Math.max(state.mapWidth, state.mapHeight) * 2;
     g.globalCompositeOperation = 'source-over'; g.fillStyle = '#05060a'; g.fillRect(0, 0, w, h);
     var lumieres = v.lampes.map(function (l) { return { x: l.x, y: l.y, r: l.r }; });
@@ -128,7 +128,7 @@
       signature = '';
     }
     var v = V();
-    var sig = JSON.stringify([v, ensemble, survol, apercu, mode, debut, choisi && choisi.id, w0, h0, state.gridSize,
+    var sig = JSON.stringify([v, state.systeme, state.scale, survol, apercu, mode, debut, choisi && choisi.id, w0, h0, state.gridSize,
       state.tokens.map(function (t) { return [t.id, t.x, t.y, t.vision, t.noir, t.cache, t.owner]; })]);
     var change = sig !== signature; signature = sig;
     var k = Math.min(1, 2048 / Math.max(w0, h0)), w = Math.round(w0 * k), h = Math.round(h0 * k);
@@ -247,19 +247,26 @@
   }
 
   function el(tag, texte, parent) { var e = document.createElement(tag); if (texte) e.textContent = texte; (parent || panneau).appendChild(e); return e; }
+  // Équivalent réel d'une portée : 1,5 m par case en D&D 5e, sinon l'échelle choisie pour la carte
+  function distance(n) {
+    function fr(x) { return String(Math.round(x * 10) / 10).replace('.', ','); }
+    if (state.systeme === 'dnd5') return '= ' + fr(n * 1.5) + ' m';
+    var e = state.scale;
+    return e && e.pixelsPerUnit > 0 ? '= ' + fr(n * state.gridSize / e.pixelsPerUnit) + ' ' + (e.unitName || 'm') : '';
+  }
   function menu() {
     panneau.textContent = '';
     var v = V();
     el('button', v.actif ? 'Vision : activée' : 'Vision : désactivée').onclick = function () { v.actif = !v.actif; saveToStorage(); menu(); };
     el('button', v.jour ? 'Ambiance : plein jour' : 'Ambiance : nuit').onclick = function () { v.jour = !v.jour; saveToStorage(); menu(); };
-    var voile = el('button', ensemble ? 'Voile MJ : affiché' : 'Voile MJ : masqué');
-    voile.onclick = function () { ensemble = !ensemble; menu(); };
     [['mur', 'Mur'], ['porte', 'Porte'], ['fenetre', 'Fenêtre'], ['ouvrir', 'Ouvrir / fermer'], ['lampe', 'Lumière'], ['token', 'Régler un token'], ['effacer', 'Effacer']].forEach(function (m) {
       var b = el('button', m[1]); if (mode === m[0]) b.className = 'on';
       b.onclick = function () { mode = mode === m[0] ? '' : m[0]; debut = choisi = null; apercu = ''; menu(); };
     });
     function nombre(titre, valeur, fn) {
       var l = el('label', titre + ' '), i = el('input', '', l); i.type = 'number'; i.min = 0; i.step = 1; i.value = valeur; i.style.width = '60px';
+      var m = el('span', ' ' + distance(valeur), l);
+      i.oninput = function () { m.textContent = ' ' + distance(Math.max(0, +i.value || 0)); };
       i.onchange = function () { fn(Math.max(0, +i.value || 0)); saveToStorage(); };
     }
     if (mode === 'lampe') {

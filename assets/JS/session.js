@@ -131,39 +131,12 @@
   // ============================================================
   var hote = null, code = '', local = false, joueurs = {}, timerDiff = null, erreurSess = '', modalMJ;
 
-  // Brouillard : seules les cases encore masquées (calques non révélés) sont envoyées aux joueurs,
-  // en lignes de plages [début, fin, ...] ; jamais les calques cachés ni leurs noms.
-  function brouillardPublic() {
-    var S = state.gridSize || 100, set = {}, rows = {}, hex = [], vide = true;
-    var b = state.brouillard;
-    ((b && b.calques) || []).forEach(function (c) {
-      if (c.revele) return;
-      Object.keys(c.cases || {}).forEach(function (k) { set[k] = 1; });
-    });
-    Object.keys(set).forEach(function (k) {
-      var p = k.split(','), i = +p[0], j = +p[1];
-      if (p.length === 3) { hex.push(k); vide = false; return; }   // case hexagonale
-      (rows[j] = rows[j] || []).push(i); vide = false;
-    });
-    var out = {};
-    Object.keys(rows).forEach(function (j) {
-      var a = rows[j].sort(function (x, y) { return x - y; }), r = [], d = a[0], f = a[0];
-      for (var n = 1; n <= a.length; n++) {
-        if (n < a.length && a[n] === f + 1) { f = a[n]; continue; }
-        r.push(d, f); d = a[n]; f = a[n];
-      }
-      out[j] = r;
-    });
-    return { set: set, S: S, fog: vide ? null : { S: S, rows: out, hex: hex } };
-  }
   function etatPublic() {
-    var bp = brouillardPublic();
     // Rang de chaque token dans l'ordre d'initiative du MJ (pour que les joueurs voient exactement le même ordre)
     var rangIni = {};
     try { iniTrier(state.tokens.filter(function (t) { return t.ini; })).forEach(function (t, i) { rangIni[t.id] = i; }); } catch (e) {}
-    // Un token (hors token de joueur) situé sous le brouillard n'est pas envoyé : il ne doit pas fuiter
     var toks = state.tokens.filter(function (t) {
-      return !t.cache && (t.owner || !['', 'p', 'f'].some(function (g) { return bp.set[fogCle(t.x, t.y, g)]; }));
+      return !t.cache;
     }).map(function (t) {
       var o = { id: t.id, name: t.name, x: t.x, y: t.y, borderColor: t.borderColor, fillColor: t.fillColor, size: t.size };
       if (t.owner) o.owner = t.owner;
@@ -180,7 +153,7 @@
     var echelle = state.scale && state.scale.pixelsPerUnit > 0 ? { p: state.scale.pixelsPerUnit, u: state.scale.unitName } : null;
     var carte = { echelle: echelle, diag: state.diag || 'un', w: state.mapWidth, h: state.mapHeight, gridColor: state.gridColor, gridOpacity: state.gridOpacity, gridSize: state.gridSize, showGrid: state.showGrid, grille: state.grille || 'carre' };
     if (mapImage.src && mapImage.src.indexOf('data:') === 0) carte.key = cleImage('map', mapImage.src);
-    return { t: 'etat', tokens: toks, carte: carte, gabarits: state.gabarits || [], fog: bp.fog, vision: (state.brouillard && state.brouillard.vision) || null, systeme: state.systeme };
+    return { t: 'etat', tokens: toks, carte: carte, gabarits: state.gabarits || [], vision: (state.brouillard && state.brouillard.vision) || null, systeme: state.systeme };
   }
   function diffuser() {
     if (!hote) return;
@@ -188,7 +161,7 @@
     Object.keys(joueurs).forEach(function (pid) {
       var j = joueurs[pid]; if (!j.canal || !j.pret) return;
       // Différences seulement : si rien d'autre que des tokens existants n'a changé, on n'envoie que ces tokens
-      var reste = JSON.stringify({ c: e.carte, g: e.gabarits, f: e.fog, v: e.vision, s: e.systeme, i: e.tokens.map(function (t) { return t.id; }) });
+      var reste = JSON.stringify({ c: e.carte, g: e.gabarits, v: e.vision, s: e.systeme, i: e.tokens.map(function (t) { return t.id; }) });
       var tj = {}; e.tokens.forEach(function (t) { tj[t.id] = JSON.stringify(t); });
       var d = j.dernier, envoyes = null;
       if (d && d.reste === reste) {
@@ -360,11 +333,7 @@
     if (c.echelle && c.echelle.p > 0) { state.scale.pixelsPerUnit = +c.echelle.p; state.scale.unitName = String(c.echelle.u || ''); }
     if (m.systeme && m.systeme !== state.systeme) applySysteme(m.systeme, false);
     var cs = {};
-    if (m.fog && m.fog.rows) Object.keys(m.fog.rows).forEach(function (j) {
-      var r = m.fog.rows[j]; for (var q = 0; q + 1 < r.length; q += 2) for (var x = r[q]; x <= r[q + 1]; x++) cs[x + ',' + j] = 1;
-    });
-    if (m.fog && m.fog.hex) m.fog.hex.forEach(function (k) { cs[k] = 1; });
-    state.brouillard = { calques: Object.keys(cs).length ? [{ id: 'p', nom: '', revele: false, cases: cs }] : [], actif: null, vueJoueur: false };
+    state.brouillard = { calques: [], actif: null, vueJoueur: false };
     if (m.vision) state.brouillard.vision = m.vision;
     if (c.key && c.key !== cleCarte && imgs[c.key]) { cleCarte = c.key; mapImage.src = imgs[c.key]; }
     else { renderMarkers(); renderTokens(); }
