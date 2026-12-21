@@ -1285,7 +1285,7 @@ const CLASSES_DATA = {
           presence: "+2",
           savoir: "0",
         },
-        arme_primaire: Cimeterre,
+        arme_primaire: "Cimeterre",
         arme_secondaire: "Cape de combat",
         armure: "Robes de mage",
       },
