@@ -593,9 +593,9 @@ const CONSOMMABLE_DATA = {
       source: "Espoir et Peur (2027)",
       jet: 16,
       rarete: "Ordinaire",
-      nom: "Camp instantané",
+      nom: "Campement instantané",
       description:
-        "Vous pouvez enduire votre arme de cette huile. La prochaine attaque réussie que vous effectuez avec cette arme inflige 1d8 dégâts magiques supplémentaires et Enflamme temporairement la cible. Tant qu'elle est Enflammée, la cible subit 1d4 dégâts magiques quand elle est mise en avant.",
+        "Vous pouvez déplier ce petit coffret mécanique pour dresser une tente de camping suffisamment spacieuse pour accueillir six personnes en toute sécurité. La tente s'effondre à la fin de votre prochain long repos.",
     },
     {
       source: "Espoir et Peur (2027)",

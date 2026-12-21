@@ -1743,7 +1743,7 @@ const ARME_PRINCIPALE_DATA = {
       degats: "d10+6 mag",
       encombrement: "Une main",
       aptitude: {
-        nom: "Guérison, Pendant une pause, effacez automatiquement un point de Blessure.",
+        nom: "Guérison. Pendant une pause, effacez automatiquement un point de Blessure.",
         description: "",
       },
     },
