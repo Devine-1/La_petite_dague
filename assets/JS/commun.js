@@ -661,3 +661,28 @@
     });
   }
 })();
+
+// Stockage IndexedDB : carte courante (sans la limite de localStorage) et scènes
+(function () {
+  function ouvrir(nom, store, opt) {
+    return new Promise(function (ok, ko) {
+      var r = indexedDB.open(nom, 1);
+      r.onupgradeneeded = function () { r.result.createObjectStore(store, opt); };
+      r.onsuccess = function () { ok(r.result); }; r.onerror = ko;
+    });
+  }
+  function faire(nom, store, opt, mode, f) {
+    return ouvrir(nom, store, opt).then(function (db) {
+      return new Promise(function (ok, ko) {
+        var t = db.transaction(store, mode), r = f(t.objectStore(store));
+        t.oncomplete = function () { db.close(); ok(r && r.result); }; t.onerror = t.onabort = ko;
+      });
+    });
+  }
+  DH.base = {
+    lire: function (cle) { return faire("dh-carte", "kv", undefined, "readonly", function (s) { return s.get(cle); }); },
+    ecrire: function (cle, v) { return faire("dh-carte", "kv", undefined, "readwrite", function (s) { return v == null ? s.delete(cle) : s.put(v, cle); }); },
+    scenes: function () { return faire("dh-scenes", "s", { keyPath: "id" }, "readonly", function (s) { return s.getAll(); }); },
+    remplacerScenes: function (l) { return faire("dh-scenes", "s", { keyPath: "id" }, "readwrite", function (s) { s.clear(); l.forEach(function (x) { if (x && x.id) s.put(x); }); }); },
+  };
+})();

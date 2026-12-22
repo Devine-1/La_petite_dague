@@ -3462,5 +3462,15 @@
       }
       initialiser();
     </script>
+    <script>
+      // Peur partagée avec la carte interactive
+      window.addEventListener("load", function () {
+        const K = "dh_peur", v = localStorage.getItem(K);
+        if (v !== null) definirPeur(+v); else localStorage.setItem(K, peurNiveau);
+        const origine = renderPeur;
+        renderPeur = function () { origine(); localStorage.setItem(K, peurNiveau); };
+        window.addEventListener("storage", function (e) { if (e.key === K && +e.newValue !== peurNiveau) definirPeur(+e.newValue); });
+      });
+    </script>
   </body>
 </html>

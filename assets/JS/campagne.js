@@ -127,7 +127,7 @@
   }
 
   // ---------- export ----------
-  function exporter() {
+  async function exporter() {
     (DH.avantSauvegardeCampagne || []).forEach(function (fn) {
       try {
         fn();
@@ -135,7 +135,10 @@
         console.warn("[DH] préparation de la sauvegarde :", e);
       }
     });
+    var scenes = await DH.base.scenes().catch(function () { return []; });
+    var carte = await DH.base.lire("carte").catch(function () { return null; });
     var donnees = collecter();
+    if (!donnees.cyber_map_data && carte) donnees.cyber_map_data = carte;
     if (!Object.keys(donnees).length) {
       DH.alerte("Il n'y a encore rien à sauvegarder : créez d'abord une fiche, une carte ou un écran MJ.");
       return false;
@@ -146,6 +149,7 @@
       date: new Date().toISOString(),
       apercu: apercu(donnees),
       donnees: donnees,
+      scenes: scenes,
     };
     DH.telechargerJSON(fichier, "campagne-" + DH.dateDuJour() + ".json");
     var s = lireSuivi();
@@ -202,6 +206,8 @@
     // Plus aucune sauvegarde automatique ne doit écraser ce qu'on va écrire
     DH.ecrituresBloquees = true;
     var ancien = collecter();
+    var carteImportee = valides.cyber_map_data || null;
+    delete valides.cyber_map_data;
     try {
       Object.keys(ancien).forEach(function (k) {
         localStorage.removeItem(k);
@@ -223,6 +229,12 @@
       DH.alerte("Chargement impossible (espace de stockage insuffisant ?). Vos données précédentes ont été conservées.");
       return;
     }
+    try {
+      await DH.base.ecrire("carte", carteImportee);
+      if (Array.isArray(data.scenes)) await DH.base.remplacerScenes(data.scenes);
+    } catch (e4) {
+      DH.alerte("La carte ou les scènes n'ont pas pu être restaurées.");
+    }
     var s = lireSuivi();
     s.modifs = 0;
     s.dernierExport = Date.now();
@@ -238,6 +250,8 @@
   // ---------- rappel après X modifications ----------
   var rappelAffiche = false;
   var rappelEl = null;
+
+  DH.noterModif = function () { var s = lireSuivi(); s.modifs++; ecrireSuivi(s); afficherRappel(); };
 
   function fermerRappel() {
     if (rappelEl && rappelEl.parentNode) rappelEl.parentNode.removeChild(rappelEl);

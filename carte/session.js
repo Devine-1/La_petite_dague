@@ -15,10 +15,10 @@
   var LOCAL_URL = params.get('essai') === 'local';
   var JOUEUR = !!CODE_URL;
   var CH = 12000; // taille d'un morceau de message (caractères)
-  var PEERJS_LOCAL = 'assets/JS/peerjs.min.js';
+  var PEERJS_LOCAL = 'carte/peerjs.min.js';
   var PEERJS_CDN = 'https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js';
   var LS_RESUME = 'daggerheart-fiche-resume-v1';
-  var BUILD = 'r19'; // numéro de version affiché dans la fenêtre Session du MJ
+  var BUILD = 'r21'; // numéro de version affiché dans la fenêtre Session du MJ
 
   function el(tag, cls, txt) { var n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
   function alea(n, a) { var s = ''; for (var i = 0; i < n; i++) s += a[Math.floor(Math.random() * a.length)]; return s; }
@@ -88,7 +88,7 @@
     }
     var h = {};
     chargerPeer(function (ok) {
-      if (!ok) return surErreur('Bibliothèque PeerJS introuvable (hors ligne ?). Placez peerjs.min.js dans assets/JS.');
+      if (!ok) return surErreur('Bibliothèque PeerJS introuvable (hors ligne ?). Placez peerjs.min.js dans le dossier carte.');
       var peer = new Peer('dhcarte-' + code);
       peer.on('open', surPret);
       peer.on('connection', function (conn) { var c = canalPeer(conn); conn.on('open', function () { surCanal(c); }); });
@@ -140,7 +140,8 @@
     }).map(function (t) {
       var o = { id: t.id, name: t.name, x: t.x, y: t.y, borderColor: t.borderColor, fillColor: t.fillColor, size: t.size };
       if (t.owner) o.owner = t.owner;
-      o.vision = t.vision != null ? t.vision : (t.owner || (t.dh && t.dh.kind === 'pj') ? 6 : 0); o.noir = !!t.noir; o.fantome = !!t.fantome;
+      if (t.ctrl) o.ctrl = t.ctrl;
+      o.vision = t.vision != null ? t.vision : (t.owner || t.ctrl || (t.dh && t.dh.kind === 'pj') ? 6 : 0); o.noir = !!t.noir; o.fantome = !!t.fantome;
       // D&D : initiative visible de tous ; PV seulement pour les personnages, un monstre à terre est signalé sans autre détail
       if (t.ini) o.ini = { v: t.ini.v, tour: !!t.ini.tour, rnd: t.ini.rnd, o: rangIni[t.id] };
       if (t.dnd && t.dnd.kind === 'pj') o.dnd = { kind: 'pj', pv: t.dnd.pv, pvMax: t.dnd.pvMax, pvTemp: t.dnd.pvTemp, init: t.dnd.init };
@@ -189,7 +190,8 @@
     var t = state.tokens.find(function (x) { return x.owner === pid; });
     if (!t) {
       var n = state.tokens.filter(function (x) { return x.owner; }).length;
-      t = { id: genTokenId(), name: r.nom || (j && j.nom) || 'Joueur', x: Math.min(state.mapWidth || 200, (state.mapWidth || 200) / 2 + n * 50), y: (state.mapHeight || 200) / 2, borderColor: '#8fb4ff', fillColor: '#8fb4ff', size: 40, owner: pid, dh: dh };
+      var sp = state.brouillard && state.brouillard.vision && state.brouillard.vision.spawn, dec = [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, 1], [1, -1], [-1, -1]][n % 9], S = state.gridSize || 50;
+      t = { id: genTokenId(), name: r.nom || (j && j.nom) || 'Joueur', x: sp ? sp.x + dec[0] * S : Math.min(state.mapWidth || 200, (state.mapWidth || 200) / 2 + n * 50), y: sp ? sp.y + dec[1] * S : (state.mapHeight || 200) / 2, borderColor: '#8fb4ff', fillColor: '#8fb4ff', size: 40, owner: pid, dh: dh };
       if (j && j.avatar) t.image = j.avatar;
       state.tokens.push(t);
     } else { t.dh = dh; if (!t.name) t.name = r.nom; }
@@ -206,13 +208,15 @@
         j.canal = c; j.nom = String(m.nom || 'Joueur').slice(0, 30); j.pret = true; j.envoye = {};
         j.dernier = null; j.b = String(m.b || '').slice(0, 20); j.c = String(m.c || '').slice(0, 20);
         envoyer(c, { t: 'bienvenue', pid: pid });
+        if (window.TABLE) envoyer(c, { t: 'table', d: window.TABLE.init() });
         diffuser(); renderMJ();
       } else if (!pid) return;
+      else if (m.t === 'table') { if (window.TABLE) window.TABLE.recu(m.d, pid); }
       else if (m.t === 'fiche') appliquerFiche(pid, m.resume);
       else if (m.t === 'avatar') appliquerAvatar(pid, m.image);
       else if (m.t === 'trace') {
         // Trace de déplacement d'un joueur : affichée chez le MJ et relayée aux autres joueurs
-        var dt = m.d, tp = dt && state.tokens.find(function (x) { return x.owner === pid && x.id === dt.id; });
+        var dt = m.d, tp = dt && state.tokens.find(function (x) { return (x.owner === pid || x.ctrl === pid) && x.id === dt.id; });
         if (!tp) return;
         if (typeof traceDistant === 'function') traceDistant(dt);
         Object.keys(joueurs).forEach(function (p2) { var j2 = joueurs[p2]; if (p2 !== pid && j2.canal && j2.pret) envoyer(j2.canal, { t: 'trace', d: dt }); });
@@ -220,7 +224,7 @@
       else if (m.t === 'cases') {
         var tc = state.tokens.find(function (x) { return x.owner === pid && x.dh; });
         if (!tc) return;
-        ['blessure', 'stress', 'armure'].forEach(function (k) {
+        ['blessure', 'stress', 'armure', 'espoir'].forEach(function (k) {
           if (Array.isArray(m[k]) && Array.isArray(tc.dh[k]) && m[k].length === tc.dh[k].length) tc.dh[k] = m[k].map(Boolean);
         });
         renderTokens(); renderTokenList();
@@ -228,7 +232,7 @@
         saveToStorage();
       }
       else if (m.t === 'move') {
-        var t = state.tokens.find(function (x) { return x.owner === pid; });
+        var t = state.tokens.find(function (x) { return m.id ? x.id === m.id && (x.owner === pid || x.ctrl === pid) : x.owner === pid; });
         if (t && isFinite(m.x) && isFinite(m.y)) { t.x = clamp(+m.x, 0, state.mapWidth); t.y = clamp(+m.y, 0, state.mapHeight); renderTokens(); saveToStorage(); }
       }
     };
@@ -278,6 +282,8 @@
     var f = el('button', 'btn-danger', 'Fermer la session'); f.onclick = fermerSession; box.appendChild(f);
   }
   function initMJ() {
+    window.SESSION_JOUEURS = function () { return Object.keys(joueurs).map(function (p) { return { pid: p, nom: joueurs[p].nom }; }); };
+    window.SESSION_TABLE_MJ = function (d) { Object.keys(joueurs).forEach(function (pid) { var j = joueurs[pid]; if (j.canal && j.pret) envoyer(j.canal, { t: 'table', d: d }); }); };
     // Trace de déplacement envoyée en direct à tous les joueurs
     window.SESSION_TRACE = function (d) {
       Object.keys(joueurs).forEach(function (pid) { var j = joueurs[pid]; if (j.canal && j.pret) envoyer(j.canal, { t: 'trace', d: d }); });
@@ -347,6 +353,7 @@
       canalMJ = c;
       c.surMessage = function (m) {
         if (m.t === 'bienvenue') { monId = window.SESSION_MON_ID = m.pid; statut('Connecté (' + BUILD + ')'); }
+        else if (m.t === 'table') { if (window.TABLE) window.TABLE.recu(m.d); }
         else if (m.t === 'img') imgs[m.key] = m.data;
         else if (m.t === 'trace') { if (m.d && typeof traceDistant === 'function' && !(state.draggingTokenId && m.d.id === state.draggingTokenId)) traceDistant(m.d); }
         else if (m.t === 'delta') { appliquerDelta(m); }
@@ -362,7 +369,7 @@
   }
   // Fiche du joueur : résumé de son personnage, cases modifiables, liées à celles du MJ
   var panneauFiche = null;
-  function sigCases(t) { return ['blessure', 'stress', 'armure'].map(function (k) { return (t.dh[k] || []).filter(Boolean).length + '/' + (t.dh[k] || []).length; }).join('|'); }
+  function sigCases(t) { return ['blessure', 'stress', 'armure', 'espoir'].map(function (k) { return (t.dh[k] || []).filter(Boolean).length + '/' + (t.dh[k] || []).length; }).join('|'); }
   function majFiche() {
     var t = state.tokens.find(function (x) { return x.owner && x.owner === monId && x.dh && x.dh.kind === 'pj'; });
     if (!panneauFiche) {
@@ -376,7 +383,7 @@
         var tk = state.tokens.find(function (x) { return x.owner && x.owner === monId && x.dh; });
         if (!tk || !Array.isArray(tk.dh[b.dataset.piste])) return;
         tk.dh[b.dataset.piste][+b.dataset.i] = b.checked;
-        dire({ t: 'cases', blessure: tk.dh.blessure, stress: tk.dh.stress, armure: tk.dh.armure });
+        dire({ t: 'cases', blessure: tk.dh.blessure, stress: tk.dh.stress, armure: tk.dh.armure, espoir: tk.dh.espoir });
         sigCasesFiche = sigCases(tk);
         if (typeof dhPousserVersFiche === 'function') dhPousserVersFiche(tk);
         renderTokens();
@@ -390,16 +397,18 @@
     var f = t.dh.fiche || {}, h = '<h4></h4>';
     h += '<div class="sf-ligne"><span>Esquive <b>' + (f.esquive == null ? '-' : +f.esquive) + '</b></span>' +
       (f.seuilMineur != null || f.seuilMajeur != null ? '<span>Dommages mineurs <b>' + (f.seuilMineur == null ? '-' : +f.seuilMineur) + '</b></span><span>Dommages majeurs <b>' + (f.seuilMajeur == null ? '-' : +f.seuilMajeur) + '</b></span>' : '<span>Seuils de dommages non reçus : recharger la fiche (Ctrl+F5) et refaire Rejoindre</span>') + '</div>';
-    [['Blessure', 'blessure', 'dh-b'], ['Stress', 'stress', 'dh-s'], ['Armure', 'armure', 'dh-a']].forEach(function (p) {
+    [['Blessure', 'blessure', 'dh-b'], ['Stress', 'stress', 'dh-s'], ['Armure', 'armure', 'dh-a'], ['Espoir', 'espoir', 'dh-b']].forEach(function (p) {
       var a = t.dh[p[1]]; if (!a || !a.length) return;
       h += '<div class="dh-piste"><span class="dh-piste-label">' + p[0] + '</span><span class="dh-piste-boxes">' +
         a.map(function (v, i) { return '<input type="checkbox" class="dh-box ' + p[2] + '" data-piste="' + p[1] + '" data-i="' + i + '"' + (v ? ' checked' : '') + '>'; }).join('') + '</span></div>';
     });
+    if (typeof dhEquip === 'function') h += dhEquip(t.dh.equip);
     panneauFiche.innerHTML = h; panneauFiche.firstChild.textContent = f.nom || t.name || 'Ma fiche';
     panneauFiche.style.display = '';
   }
   function envoyerFiche(r) { if (!r) { DH.alerte('Aucune fiche trouvée.\nRejoignez plutôt la session avec le bouton « Rejoindre » de votre fiche, ou importez un fichier de fiche.'); return; } dire({ t: 'fiche', resume: r }); }
   function initJoueur() {
+    window.SESSION_TABLE = function (d) { dire({ t: 'table', d: d }); };
     window.SESSION_TRACE = function (d) { dire({ t: 'trace', d: d }); };
     document.body.classList.add('mode-joueur');
     setSidebarCollapsed(true);
@@ -473,8 +482,7 @@
     window.addEventListener('storage', function (e) { if (e.key === LS_RESUME && ficheSuivie && lireResume()) derniereRecuFiche = Date.now(); if (e.key === LS_RESUME && ficheSuivie && lireResume()) dire({ t: 'fiche', resume: lireResume() }); });
     // Le joueur ne sauvegarde rien : un glisser-déposer de son token est envoyé au MJ
     saveToStorage = function () {
-      var t = state.tokens.find(function (x) { return x.owner && x.owner === monId; });
-      if (t) dire({ t: 'move', x: t.x, y: t.y });
+      state.tokens.forEach(function (t) { if (monId && (t.owner === monId || t.ctrl === monId)) dire({ t: 'move', id: t.id, x: t.x, y: t.y }); });
       if (pending) { var p = pending; pending = null; setTimeout(function () { appliquerEtat(p); }, 250); }
     };
     connecter();

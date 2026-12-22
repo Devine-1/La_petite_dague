@@ -4086,6 +4086,27 @@
             ).length,
           },
           date: new Date().toISOString(),
+          espoir: (function () {
+            const l = Array.from(document.querySelectorAll(".espoir-toggle")).filter((e) => e.dataset.burned !== "true");
+            return { total: l.length, marques: l.filter((e) => e.dataset.filled === "true").length };
+          })(),
+          equip: equipementResume(),
+        };
+      }
+      function equipementResume() {
+        const v = function (id) {
+          const e = document.getElementById(id);
+          return e ? String(e.value !== undefined ? e.value : e.textContent).trim() : "";
+        };
+        const nom = function (p) {
+          const s = document.getElementById(p + "-select");
+          return v(p + "-nom-perso") || (s && s.value ? s.options[s.selectedIndex].text : "");
+        };
+        const arme = (p) => ({ nom: nom(p), trait: v(p + "-trait"), portee: v(p + "-portee"), degats: v(p + "-degats"), atout: v(p + "-aptitude") });
+        return {
+          principale: arme("arme-principale"),
+          secondaire: arme("arme-secondaire"),
+          armure: { nom: nom("armure"), seuils: v("armure-seuils"), score: v("armure-score"), atout: v("armure-atout") },
         };
       }
       // Carte ouverte par « Rejoindre » : elle reçoit le résumé directement (postMessage),
@@ -4152,6 +4173,13 @@
               ),
               +m.armure,
             ) || change;
+        if (m.espoir != null && Number.isFinite(+m.espoir)) {
+          const l = Array.from(document.querySelectorAll(".espoir-toggle")).filter((e) => e.dataset.burned !== "true");
+          l.forEach(function (e, i) {
+            const f = String(i < +m.espoir);
+            if ((e.dataset.filled === "true") !== (f === "true")) { e.dataset.filled = f; renderEspoir(e); change = true; }
+          });
+        }
         if (!change) return;
         // Résumé à jour pour la carte, sans le lui renvoyer (évite un aller-retour)
         DH.stockage.ecrireJSON(LS_CLE_RESUME, resumeFiche(), true);

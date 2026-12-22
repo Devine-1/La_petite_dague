@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Carte Interactive // CYBERMONDE</title>
+<title>Carte Interactive</title>
 <link rel="icon" type="image/svg+xml" href="assets/Image/onglet.svg">
 <link rel="stylesheet" href="assets/CSS/commun.css">
 <link rel="manifest" href="manifest.webmanifest">
@@ -1468,7 +1468,7 @@ function createTokenEl(token){
   el.addEventListener('mousedown', e=>{
     if(window.MODE_JOUEUR){
       // Joueur : seul son propre token se déplace ; sur les autres, le glisser déplace la carte
-      if(token.owner && token.owner===window.SESSION_MON_ID){ e.stopPropagation(); state.draggingTokenId = token.id; }
+      if(window.SESSION_MON_ID && (token.owner===window.SESSION_MON_ID || token.ctrl===window.SESSION_MON_ID)){ e.stopPropagation(); state.draggingTokenId = token.id; }
       return;
     }
     e.stopPropagation();
@@ -1798,7 +1798,17 @@ function imagesTokensRestaurer(tokens,images){
 }
 function saveToStorage(){
   let packTok; try{ packTok = imagesTokensCompacter(state.tokens); }catch(e){ packTok = { tokens:state.tokens, images:{} }; }
-  const data = {
+  const data = carteDonnees(packTok);
+  // Si l'écriture échoue (carte trop lourde, stockage plein), commun.js prévient l'utilisateur.
+  if(carteChargee && !DH.ecrituresBloquees) DH.base.ecrire('carte', JSON.stringify(data))
+    .then(()=>{ localStorage.removeItem('cyber_map_data'); if(DH.noterModif) DH.noterModif(); })
+    .catch(()=>DH.toast('Carte non enregistrée : stockage plein ou indisponible'));
+  histPush();
+}
+let carteChargee = false;
+function carteDonnees(packTok){
+  if(!packTok){ try{ packTok = imagesTokensCompacter(state.tokens); }catch(e){ packTok = { tokens:state.tokens, images:{} }; } }
+  return {
     markers:state.markers, mapImage:mapImage.src,
     mapWidth:state.mapWidth, mapHeight:state.mapHeight,
     gridColor:state.gridColor, gridOpacity:state.gridOpacity,
@@ -1813,9 +1823,6 @@ function saveToStorage(){
     theme:state.theme,
     systeme:state.systeme
   };
-  // Si l'écriture échoue (carte trop lourde, stockage plein), commun.js prévient l'utilisateur.
-  DH.stockage.ecrireJSON('cyber_map_data', data);
-  histPush();
 }
 
 // ==================== HISTORIQUE (annuler / rétablir) ====================
@@ -1885,8 +1892,8 @@ function retablir(){
   histAppliquer(snap);
   histMajBoutons(); histToast('Action rétablie');
 }
-function loadFromStorage(){
-  const raw = DH.stockage.lire('cyber_map_data');
+function loadFromStorage(brut){
+  const raw = brut || DH.stockage.lire('cyber_map_data');
   if(!raw) return false;
   try{
     const data = JSON.parse(raw);
@@ -1957,9 +1964,9 @@ function buildExportPayload(scope){
 function downloadJSON(data, filenamePrefix){
   DH.telechargerJSON(data, filenamePrefix+'_'+DH.dateDuJour()+'.json');
 }
-function exportJSON(){ downloadJSON(buildExportPayload('full'), 'carte_cyber_complet'); }
-function exportTokensJSON(){ downloadJSON(buildExportPayload('tokens'), 'carte_cyber_tokens'); }
-function exportMarkersJSON(){ downloadJSON(buildExportPayload('markers'), 'carte_cyber_points'); }
+function exportJSON(){ downloadJSON(buildExportPayload('full'), 'carte_complet'); }
+function exportTokensJSON(){ downloadJSON(buildExportPayload('tokens'), 'carte_tokens'); }
+function exportMarkersJSON(){ downloadJSON(buildExportPayload('markers'), 'carte_points'); }
 
 function importJSON(file){
   DH.lireJSONFichier(file, data=>{
@@ -2022,6 +2029,7 @@ function importJSON(file){
 function loadMapImage(file){
   const reader = new FileReader();
   reader.onload = e=>{
+    if(window.TABLE && window.TABLE.nouvelleCarte && state.mapWidth && e.target.result !== mapImage.src) window.TABLE.nouvelleCarte();
     mapImage.src = e.target.result;
     mapImage.onload = ()=>{
       state.mapWidth = mapImage.naturalWidth; state.mapHeight = mapImage.naturalHeight;
@@ -2687,7 +2695,7 @@ async function saveMapImage() {
 
   // Exporter
   const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
-  DH.telecharger(blob, 'carte_cyber_' + DH.dateDuJour() + '.png');
+  DH.telecharger(blob, 'carte_' + DH.dateDuJour() + '.png');
 }
 
 
@@ -2730,7 +2738,9 @@ renderTokenList();
 // Cacher explicitement les panneaux de détail au démarrage
 $('markerDetail').style.display = 'none';
 $('tokenDetail').style.display = 'none';
-if(!window.MODE_JOUEUR && loadFromStorage()){
+DH.base.lire('carte').catch(()=>null).then(stocke=>{
+const brut = DH.stockage.lire('cyber_map_data') || stocke;
+if(!window.MODE_JOUEUR && loadFromStorage(brut)){
   uploadOverlay.classList.add('hidden');
   $('gridColor').value = state.gridColor;
   $('gridOpacity').value = Math.round(state.gridOpacity*100);
@@ -2748,6 +2758,8 @@ if(!window.MODE_JOUEUR && loadFromStorage()){
 }
 histReset();
 setTimeout(recompresserImagesTokens, 800);
+carteChargee = true;
+});
 window.addEventListener('resize', ()=>{
   if(state.sidebarCollapsed){
     mapContainer.style.left = '0';
@@ -2820,7 +2832,7 @@ function dhSeuilsResume(r){
 }
 function dhDepuisResume(r){
   return { kind:'pj', fiche:Object.assign({ nom:String(r.nom||''), esquive:(r.esquive==null?null:r.esquive) }, dhSeuilsResume(r)),
-    blessure:dhMarques(r.blessure), stress:dhMarques(r.stress), armure:dhMarques(r.armure) };
+    blessure:dhMarques(r.blessure), stress:dhMarques(r.stress), armure:dhMarques(r.armure), espoir:dhMarques(r.espoir), equip:r.equip||null };
 }
 // ---- synchro carte <-> fiche (index.html) : cases de blessure, stress et armure ----
 // Carte -> fiche : envoyé à la fiche de ce navigateur (onglet ouvert par « Rejoindre » ou autre onglet).
@@ -2830,7 +2842,7 @@ try{ if(typeof BroadcastChannel!=='undefined') dhCanalFiche = new BroadcastChann
 function dhPousserVersFiche(token){
   if(!token || !token.dh || token.dh.kind!=='pj') return;
   const m = { t:'dh-cases', nom:String((token.dh.fiche && token.dh.fiche.nom) || ''),
-    blessure:dhCompte(token.dh.blessure), stress:dhCompte(token.dh.stress), armure:dhCompte(token.dh.armure) };
+    blessure:dhCompte(token.dh.blessure), stress:dhCompte(token.dh.stress), armure:dhCompte(token.dh.armure), espoir:token.dh.espoir && token.dh.espoir.length ? dhCompte(token.dh.espoir) : null };
   try{ if(dhCanalFiche) dhCanalFiche.postMessage(m); }catch(e){}
   try{ if(window.opener && !window.opener.closed) window.opener.postMessage(m, location.origin==='null' ? '*' : location.origin); }catch(e){}
 }
@@ -2949,6 +2961,14 @@ function dhPiste(label, cle, arr, cls){
     arr.map((v,i)=>'<input type="checkbox" class="dh-box '+cls+'" data-piste="'+cle+'" data-i="'+i+'"'+(v?' checked':'')+' title="'+label+' '+(i+1)+'">').join('')+
     '</span></div>';
 }
+function dhEquip(q){
+  if(!q) return '';
+  return [['Arme principale',q.principale],['Arme secondaire',q.secondaire],['Armure',q.armure]].map(([titre,o])=>{
+    if(!o || !o.nom) return '';
+    const infos = [o.trait, o.portee, o.degats, o.seuils && 'seuils '+o.seuils, o.score && 'score '+o.score].filter(Boolean).join(', ');
+    return '<div class="dh-atk"><b>'+titre+' :</b> '+dhEsc(o.nom)+(infos?' ('+dhEsc(infos)+')':'')+(o.atout?'<div><b>Atout :</b> '+dhEsc(o.atout)+'</div>':'')+'</div>';
+  }).join('');
+}
 function renderTokenDhSheet(token){
   const box = $('tokenDhSheet');
   if(!box) return;
@@ -2976,7 +2996,7 @@ function renderTokenDhSheet(token){
     h += '<div class="dh-esquive"><span>ESQUIVE</span><b>'+(f.esquive==null?'-':dhEsc(f.esquive))+'</b></div>';
     if(f.seuilMineur!=null || f.seuilMajeur!=null) h += '<div class="dh-stats"><div class="dh-stat"><b>'+(f.seuilMineur==null?'-':dhEsc(f.seuilMineur))+'</b><span>Dommages mineurs</span></div><div class="dh-stat"><b>'+(f.seuilMajeur==null?'-':dhEsc(f.seuilMajeur))+'</b><span>Dommages majeurs</span></div></div>';
     else h += '<div class="dh-esquive"><span>SEUILS DE DOMMAGES</span><b>non reçus de la fiche</b></div>';
-    h += dhPiste('Blessure','blessure',d.blessure,'dh-b') + dhPiste('Stress','stress',d.stress,'dh-s') + dhPiste('Armure','armure',d.armure,'dh-a');
+    h += dhPiste('Blessure','blessure',d.blessure,'dh-b') + dhPiste('Stress','stress',d.stress,'dh-s') + dhPiste('Armure','armure',d.armure,'dh-a') + dhPiste('Espoir','espoir',d.espoir,'dh-b') + dhEquip(d.equip);
     h += '<button type="button" class="dh-btn" data-act="resync" title="Relit la fiche active de ce navigateur">↻ Resynchroniser avec la fiche active</button>';
   }
   h += '</div>';
@@ -4013,8 +4033,9 @@ traceCouche();
 histReset();
 
 </script>
-<script src="assets/JS/vision.js"></script>
-<script src="assets/JS/session.js"></script>
+<script src="carte/vision.js"></script>
+<script src="carte/table.js"></script>
+<script src="carte/session.js"></script>
 </body>
 
 </html>
