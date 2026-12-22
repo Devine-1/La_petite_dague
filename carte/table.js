@@ -98,6 +98,16 @@
   }
   function revelees() { return pieges().filter(function (g) { return g.revele; }); }
   if (MJ) {
+    // Taille automatique : diamètre proportionnel à la case (côté du carré ou largeur de l'hexagone)
+    function ajusterTailles() {
+      var change = false;
+      state.tokens.forEach(function (t) {
+        if (t.tailleManuelle) return;
+        var s = Math.round(state.gridSize * (t.cases || 1) * 0.85);
+        if (t.size !== s) { t.size = s; change = true; }
+      });
+      if (change) renderTokens();
+    }
     var enregistrer = saveToStorage;
     saveToStorage = function () {
       var cle = (mapImage.src || '').length + mapImage.src.slice(-30);
@@ -113,6 +123,7 @@
         avant[t.id] = { x: t.x, y: t.y };
       });
       if (stoppe) renderTokens();
+      ajusterTailles();
       enregistrer.apply(this, arguments);
       dessinerDecor();
       var s = JSON.stringify(revelees());
@@ -127,7 +138,7 @@
       var m = porteA(versCarte(e)); if (!m) return;
       e.preventDefault(); e.stopImmediatePropagation(); m.v = !m.v; if (m.v) m.o = false; saveToStorage();
     }, true);
-    setTimeout(dessinerDecor, 1500);
+    setTimeout(function () { ajusterTailles(); dessinerDecor(); }, 1500);
   } else {
     var sigPuces = '', zPuces;
     setInterval(function () {
@@ -227,7 +238,14 @@
   }
   // Appelé avant de charger une autre image : la scène quittée est enregistrée, la nouvelle carte part vierge
   window.TABLE.nouvelleCarte = function () {
-    sauverActive(); localStorage.removeItem(LS_A); viderDecor(); renderScenes();
+    // La carte quittée est une scène : ses tokens et points y sont rangés, la nouvelle part vide (les joueurs suivent)
+    if (localStorage.getItem(LS_A)) {
+      sauverActive();
+      state.tokens = state.tokens.filter(function (t) { return t.owner; });
+      state.markers = []; state.selectedTokenId = null; hideTokenDetail(); hideMarkerDetail();
+      renderTokens(); renderTokenList();
+    }
+    localStorage.removeItem(LS_A); viderDecor(); renderScenes();
   };
   el('button', zSc, 'Vider murs, lumières et point d’apparition').onclick = function () {
     if (confirm('Effacer les murs, portes, lumières et le point d’apparition de la carte affichée ?')) { viderDecor(); saveToStorage(); }

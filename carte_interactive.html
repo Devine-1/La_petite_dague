@@ -744,7 +744,12 @@ body.mode-joueur #tokenDetail { display:none !important; }
         </div>
         <div class="form-group">
           <label>Taille</label>
-          <input type="range" id="tokenModalSize" min="20" max="200" value="40">
+          <select id="tokenModalMode" onchange="document.getElementById('tokenModalSize').disabled = false">
+            <option value="1">Automatique : 1 case</option><option value="2">Automatique : 2 cases</option>
+            <option value="3">Automatique : 3 cases</option><option value="4">Automatique : 4 cases</option>
+            <option value="manuel">Manuelle (curseur)</option>
+          </select>
+          <input type="range" oninput="document.getElementById('tokenModalMode').value='manuel'" id="tokenModalSize" min="20" max="200" value="40">
           <span id="tokenModalSizeVal" style="font-size:0.8rem; color:var(--accent);">40px</span>
         </div>
       </div>
@@ -1603,6 +1608,7 @@ function openTokenModal(isEdit, tokenOrPos){
     $('tokenModalBorderHex').textContent = token.borderColor;
     $('tokenModalFillColor').value = token.fillColor || token.borderColor;
     $('tokenModalFillHex').textContent = token.fillColor || token.borderColor;
+    $('tokenModalMode').value = token.tailleManuelle ? 'manuel' : String(token.cases||1);
     $('tokenModalSize').value = token.size;
     $('tokenModalSizeVal').textContent = token.size+'px';
     tokenModalImageData = token.image || null;
@@ -1625,6 +1631,7 @@ function openTokenModal(isEdit, tokenOrPos){
     $('tokenModalBorderHex').textContent = '#00f0ff';
     $('tokenModalFillColor').value = '#00f0ff';
     $('tokenModalFillHex').textContent = '#00f0ff';
+    $('tokenModalMode').value = '1';
     $('tokenModalSize').value = 40;
     $('tokenModalSizeVal').textContent = '40px';
     tokenModalImageData = null;
@@ -1652,6 +1659,8 @@ function saveToken(){
     if(token){
       token.name = name; token.borderColor = borderColor;
       token.fillColor = fillColor; token.size = size;
+      const mode = $('tokenModalMode').value;
+      if(mode==='manuel'){ token.tailleManuelle = true; delete token.cases; } else { delete token.tailleManuelle; token.cases = +mode; }
       if(tokenModalImageData !== undefined) token.image = tokenModalImageData;
       if(tokenModalDh) token.dh = tokenModalDh; else delete token.dh;
       if(tokenModalDnd) token.dnd = tokenModalDnd; else delete token.dnd;
@@ -1661,7 +1670,7 @@ function saveToken(){
   } else if(state.tempTokenPos){
     state.tokens.push({
       id:genTokenId(), name, x:state.tempTokenPos.x, y:state.tempTokenPos.y,
-      borderColor, fillColor, size, image:tokenModalImageData, dh:tokenModalDh||undefined, dnd:tokenModalDnd||undefined, cache:$('tokenModalCache').checked||undefined
+      borderColor, fillColor, size, tailleManuelle:$('tokenModalMode').value==='manuel'||undefined, cases:+$('tokenModalMode').value||undefined, image:tokenModalImageData, dh:tokenModalDh||undefined, dnd:tokenModalDnd||undefined, cache:$('tokenModalCache').checked||undefined
     });
     state.tempTokenPos = null;
   }
