@@ -2310,5 +2310,53 @@ var ENVIRONNEMENTS_DATA = {
       ],
       source: "La voleuse de souhaits",
     },
+    {
+      id: "chateau-de-vaudemer",
+      nom: "Château de Vaudemer",
+      palier: 2,
+      type: "Social",
+      description:
+        "Une réunion dans un château féodal et les intrigues qui s'y trament.",
+      impulsions:
+        "faire monter la tension, nouer des alliances, user la volonté de combattre",
+      difficulte: 14,
+      adversaires:
+        "Mercenaires (Lamesort, Maître d'armes, Persécuteur, Spadassin) ; Forces nobles (Chevalier du royaume, Conscrits, Escouade d'archers, Soldats d'élite)",
+      aptitudes: [
+        {
+          nom: "Entrée secrète",
+          tag: "Passive",
+          texte:
+            "Un PJ peut découvrir ou se souvenir d'un passage caché menant à l'intérieur du château avec un jet réussi d'Instinct ou de Connaissance.",
+          questions:
+            "Comment peuvent-ils s'en servir sans révéler cette voie aux assaillants ? Les défenseurs surveillent-ils déjà ce passage ?",
+        },
+        {
+          nom: "L'occasion de tous les serments",
+          tag: "Action",
+          texte:
+            "Dépensez une Peur pour offrir à un PJ une occasion en or ou la possibilité de satisfaire un objectif majeur, à condition qu'il accepte les termes d'un pacte (à votre discrétion). Le PJ doit réussir un jet de Réaction de Présence. En cas d'échec, il doit cocher 2 Stress ou accepter l'offre.",
+          questions:
+            "Que désirent les PJ avec une telle intensité qu'ils pourraient envisager de pactiser avec un pouvoir impitoyable ? Comment les nobles locaux (ou les marchands, ou la pègre) ont-ils découvert leurs désirs les plus intimes ?",
+        },
+        {
+          nom: "Question de standing",
+          tag: "Passive",
+          texte:
+            "Tant qu'un PJ se trouve dans la haute cour, et n'est pas lié à la noblesse, il subit un désavantage à ses jets de Présence pour toute action qui ne correspond pas aux traditions de Vaudemer.",
+          questions:
+            "Comment l'usage du langage rend-il difficile, même en paroles, d'imaginer d'autres manières de vivre ? Quels avantages évidents à la loyauté créent une tension dès qu'on évoque d'autres voies possibles ?",
+        },
+        {
+          nom: "Des yeux partout",
+          tag: "Réaction",
+          texte:
+            "Quand un PJ obtient un résultat avec Peur, dépensez une Peur pour qu'un loyal serviteur des complotistes (ou des Vaudemer) surprenne une conversation des PJ au château. Un PJ doit réussir un jet de Réaction d'Instinct pour remarquer que le groupe est écouté.",
+          questions:
+            "Comment les complotistes (ou les Vaudemer) ont-ils compromis ce témoin ? Qui est-il exactement ?",
+        },
+      ],
+      source: "Les serments de Vaudemer",
+    },
   ],
 };

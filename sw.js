@@ -17,7 +17,7 @@
    ============================================================ */
 "use strict";
 
-var VERSION = "2026-12-21-18";
+var VERSION = "2026-12-25-01";
 var CACHE = "dh-" + VERSION;
 var DELAI_RESEAU_MS = 4000;
 
@@ -60,6 +60,8 @@ var FICHIERS = [
   "carte/session.js",
   "carte/vision.js",
   "carte/table.js",
+  "assets/JS/export_carte.js",
+  "assets/Image/CardBackground.png",
   "assets/JS/transformation.js",
   "assets/Font/LeagueSpartan-ExtraBold.ttf",
   "assets/Font/Merriweather-BoldItalic.ttf",

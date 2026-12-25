@@ -12389,8 +12389,7 @@ const BESTIAIRE_DATA = {
         {
           nom: "Volante",
           tag: "passive",
-          texte:
-            "En vol, Tristane bénéficie d’un bonus de +3 à sa Difficulté.",
+          texte: "En vol, Tristane bénéficie d’un bonus de +3 à sa Difficulté.",
         },
         {
           nom: "Terrifiante",
@@ -12755,6 +12754,171 @@ const BESTIAIRE_DATA = {
           tag: "action",
           texte:
             "Si les PJ se retrouvent dans une position critique, faites intervenir Silen. Dans un éclat de lumière éblouissant, Silen brandit son bâton et fonce en direction de l'ennemi. Le sort qu'iel utilise est si puissant qu'il vient à bout de la menace, quelle qu'elle soit. Silen se sacrifie, mettant instantanément fin au combat, et sans autre victime. Le royaume ne sera plus jamais le même, et la reine ne le pardonnera jamais aux PJ. Ils ne pourront plus remettre un pied dans le Royaume Nymphalini (si un PJ décide d'interrompre ce sacrifice, il est lui-même sacrifié, mettant là aussi fin au combat. Aucun sort ne peut le ressusciter).",
+        },
+      ],
+    },
+    {
+      source: "Les Serments de Vaudemer (PNJ Notable)",
+      id: "capitaine-rok-brand",
+      palier: 2,
+      type: "Meneur",
+      categorie: "",
+      nom: "Capitaine Rok Brand",
+      description: "Le commandant demi-orc de la Compagnie des Rotiaux",
+      motivation: "diriger ses troupes par l'exemple",
+      difficulte: 14,
+      seuilMineur: 8,
+      seuilMajeur: 15,
+      blessure: 6,
+      stress: 3,
+      modAttaque: 3,
+      attaqueStandard: "Grande épée : Mêlée, 1d12+4 phy",
+      experience: "",
+      aptitudes: [
+        {
+          nom: "Dépassement de soi",
+          tag: "reaction",
+          texte:
+            "Chaque fois que Rok Brand perd un PB il peut cocher un Stress supplémentaire pour réaliser une contre-attaque immédiate sur celui qui vient de le blesser.",
+        },
+        {
+          nom: "Momentum",
+          tag: "reaction",
+          texte:
+            "Chaque fois que Rok Brand réussit une attaque contre un PJ, gagnez une Peur.",
+        },
+        {
+          nom: "Second souffle",
+          tag: "action",
+          texte:
+            "Une fois par scène, dépensez une Peur pour effacer 2 Stress et 2 PB.",
+        },
+      ],
+    },
+    {
+      source: "Les Serments de Vaudemer (PNJ Notable)",
+      id: "l-esprit-du-gouffre",
+      palier: 3,
+      type: "Cogneur",
+      categorie: "",
+      nom: "L'Esprit du Gouffre",
+      description: "Son pouvoir élémentaire est à la fois de pierre et d'eau",
+      motivation:
+        "écraser, faire s'abattre des trombes d'eau, noyer, renverser",
+      difficulte: 16,
+      seuilMineur: 15,
+      seuilMajeur: 32,
+      blessure: 5,
+      stress: 3,
+      modAttaque: 5,
+      attaqueStandard: "Poing de pierre : Très courte, 3d10+1 phy",
+      experience: "",
+      aptitudes: [
+        {
+          nom: "Frappe écrasante",
+          tag: "passif",
+          texte:
+            "Chaque fois que l'Esprit réussit une attaque, la cible doit cocher un Emplacement d'armure sans en recevoir les bénéfices (elle peut toujours utiliser son armure pour réduire les dégâts en cochant d'autres emplacements). Si la cible ne peut pas cocher d'Emplacement d'armure, elle doit choisir entre cocher un Stress ou un PB.",
+        },
+        {
+          nom: "Jet d'eau",
+          tag: "action",
+          texte:
+            "Cochez un Stress pour attaquer une cible à Courte portée. Sur un succès, 2d4+7 dégâts physiques sont infligés et la cible a un désavantage sur sa prochaine action. Si elle échoue, elle devra alors cocher un Stress.",
+        },
+        {
+          nom: "Momentum",
+          tag: "reaction",
+          texte:
+            "Chaque fois que l'Esprit réussit une attaque contre un PJ, gagnez une Peur.",
+        },
+        {
+          nom: "Montagne immobile",
+          tag: "passif",
+          texte:
+            "L'Esprit réduit les effets d'une attaque censée lui provoquer du recul de deux rangs de portée (par exemple, de Longue à Très Courte portée).",
+        },
+        {
+          nom: "Prise noyante",
+          tag: "action",
+          texte:
+            "Dépensez une Peur pour réaliser une attaque contre toutes les cibles à Très Courte portée. Celles qui sont touchées deviennent Bloquées et Vulnérables tandis que l'Esprit cherche à les noyer. Se libérer demande un jet de Force ou d'Instinct et permet de supprimer les deux états.",
+        },
+      ],
+    },
+    {
+      source: "Les Serments de Vaudemer (scénario 3)",
+      id: "elementaire-d-eau",
+      palier: 2,
+      type: "Cogneur",
+      categorie: "",
+      nom: "Élémentaire d'eau",
+      description:
+        "Un être humanoïde qui semble composé d'eau à demi solidifiée.",
+      motivation: "effrayer, protéger la Gorge-chant, repousser",
+      difficulte: 14,
+      seuilMineur: 7,
+      seuilMajeur: 14,
+      blessure: 3,
+      stress: 3,
+      modAttaque: 3,
+      attaqueStandard: "Eau sous pression : Courte, 1d10+4 mag",
+      experience: "",
+      aptitudes: [
+        {
+          nom: "Flot déstabilisant",
+          tag: "action",
+          texte:
+            "Cochez un Stress pour obliger toutes les cibles au contact à cocher un Stress et devenir Vulnérable jusqu'à leur prochain repos ou leur prochain gain de PB.",
+        },
+        {
+          nom: "Immunité physique",
+          tag: "passif",
+          texte: "L'Élémentaire est résistant aux dégâts physiques.",
+        },
+      ],
+    },
+    {
+      source: "Les Serments de Vaudemer",
+      id: "elementaire-de-sable-et-de-sel (scénario 3)",
+      palier: 2,
+      type: "Traqueur",
+      categorie: "",
+      nom: "Élémentaire de sable et de sel",
+      description:
+        "Un être humanoïde qui semble composé de poudre de cristaux en perpétuel mouvement.",
+      motivation: "immobiliser, protéger la Gorge-chant, submerger",
+      difficulte: 13,
+      seuilMineur: 7,
+      seuilMajeur: 14,
+      blessure: 4,
+      stress: 3,
+      modAttaque: 3,
+      attaqueStandard: "Jet de sable : Courte, 1d10+4 mag",
+      experience: "",
+      aptitudes: [
+        {
+          nom: "Composition cristalline",
+          tag: "passif",
+          texte:
+            "L'Élémentaire est rendu Vulnérable lorsqu'il est exposé à de l'eau ou du feu.",
+        },
+        {
+          nom: "Engloutir",
+          tag: "action",
+          texte:
+            "Cochez un Stress pour obliger toutes les cibles prises dans les sables mouvants à subir un PB.",
+        },
+        {
+          nom: "Immunité physique",
+          tag: "passif",
+          texte: "L'Élémentaire est résistant aux dégâts physiques.",
+        },
+        {
+          nom: "Sable mouvant",
+          tag: "action",
+          texte:
+            "Réalisez une attaque standard contre toutes les cibles en Mêlée. Sur une réussite, elles sont prises dans les sables mouvants et doivent cocher 2 Stress. Une telle cible peut cocher un Stress supplémentaire lors de sa prochaine action, et être alors libérée. Un autre personnage peut aussi leur venir en aide de la même manière et les libérer en dépensant un Espoir ou en cochant un Stress.",
         },
       ],
     },
